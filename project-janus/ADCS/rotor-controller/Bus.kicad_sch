@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "Classical CAN, temperature and watchdog")
-		(date "2026-11-22")
-		(rev "Mk 1.0")
+		(date "2026-11-27")
+		(rev "Mk 1.1")
 		(company "Stanford Student Space Initiative")
 		(comment 1 "Bleps spacecraft | ADCS")
 	)
@@ -1583,6 +1583,17 @@
 		)
 		(uuid "b4a3f687-bd92-5ca5-b945-4c9ba9ef7128")
 	)
+	(text "R24 is not fitted. Fit 120 Ω only when this node ends the bus."
+		(exclude_from_sim no)
+		(at 226.06 102.87 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d295231a-64af-40b9-9cba-7502012231f1")
+	)
 	(text "Watchdog and reset"
 		(exclude_from_sim no)
 		(at 222.25 134.62 0)
@@ -1625,6 +1636,12 @@
 		(uuid "3460767b-232b-5e37-9640-59fee58e7980")
 	)
 	(junction
+		(at 218.44 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b79e91d-f778-4380-9dab-759506fe72e3")
+	)
+	(junction
 		(at 299.72 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1659,6 +1676,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6c2b22f-f263-5e2c-80ca-ab068500fbb6")
+	)
+	(junction
+		(at 220.98 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2c308e2-9429-423a-b06e-0f7a24c83d8e")
 	)
 	(junction
 		(at 102.87 194.31)
@@ -2026,6 +2049,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 106.68) (xy 218.44 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887a94b1-74d8-4f40-b148-76b43ff0ddd9")
+	)
+	(wire
+		(pts
 			(xy 144.78 173.99) (xy 144.78 180.34)
 		)
 		(stroke
@@ -2043,6 +2076,16 @@
 			(type default)
 		)
 		(uuid "892f5ead-2c24-5126-b838-8fa052d536a8")
+	)
+	(wire
+		(pts
+			(xy 220.98 87.63) (xy 220.98 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8be8410e-b01f-4e7f-a0ee-fc03c5293669")
 	)
 	(wire
 		(pts
@@ -2223,6 +2266,16 @@
 			(type default)
 		)
 		(uuid "e752e7ca-a282-4449-8897-c61d3c5fc2d9")
+	)
+	(wire
+		(pts
+			(xy 218.44 93.98) (xy 218.44 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee65d43f-1d22-411e-bc2d-2ba1fda5765d")
 	)
 	(wire
 		(pts
@@ -3519,6 +3572,108 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/0054cda5-a3ad-4ed2-928f-bad0cadf799f"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "97fd37cf-2500-42dd-b129-d5a711e3ac77")
+		(property "Reference" "R24"
+			(at 220.98 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.11 1.11)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120"
+			(at 218.44 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.86 0.86)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 218.44 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 218.44 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "MPN" "CRCW0402120RFKED"
+			(at 218.44 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 218.44 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c085f59-db63-402b-82c4-8da5e6740821")
+		)
+		(pin "2"
+			(uuid "48262e45-b6a8-48db-b87d-b1fb6fb2b5d5")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/0054cda5-a3ad-4ed2-928f-bad0cadf799f"
+					(reference "R24")
 					(unit 1)
 				)
 			)

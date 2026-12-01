@@ -62,7 +62,8 @@ static const float two_pi = 6.28318530718f;
 static const float inv_sqrt_three = 0.57735026919f;
 static const float sqrt_three_half = 0.86602540378f;
 static const float control_dt = 1.0f / control_frequency_hz;
-static const float adc_amp_per_code = 3.3f / (4096.0f * 5.0f);
+// Mk 1.1: 0.050 ohm shunts and INA241A3 gain 50 give 2.5 V/A at the ADC.
+static const float adc_amp_per_code = 3.3f / (4096.0f * 2.5f);
 // At 40 kHz this leaves a nominal 3.4 us of all-high conduction on each
 // side of the sync edge. Keep the same absolute window when using 20 kHz.
 static const float min_duty = 0.27f * pwm_frequency_hz / 40000.0f;

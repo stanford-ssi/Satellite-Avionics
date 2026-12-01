@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "Rotor controller logic and boot memory")
-		(date "2026-11-22")
-		(rev "Mk 1.0")
+		(date "2026-11-27")
+		(rev "Mk 1.1")
 		(company "Stanford Student Space Initiative")
 		(comment 1 "Bleps spacecraft | ADCS")
 	)
@@ -4441,10 +4441,6 @@
 		(uuid "cfebe7f0-d0bc-5541-8a19-0225b8c73197")
 	)
 	(no_connect
-		(at 227.33 194.31)
-		(uuid "d06ffe30-8231-5929-9963-33c58475bf9f")
-	)
-	(no_connect
 		(at 224.79 194.31)
 		(uuid "eba27d6b-ba3a-5456-8ef1-e79a26cf5a60")
 	)
@@ -5680,6 +5676,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 194.31) (xy 227.33 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f134f4e5-5169-4db2-8d7f-18d041b2ff6a")
+	)
+	(wire
+		(pts
 			(xy 139.7 87.63) (xy 135.89 87.63)
 		)
 		(stroke
@@ -5971,6 +5977,17 @@
 			(justify left)
 		)
 		(uuid "b655fe56-cae7-56c0-8d32-479a6519f508")
+	)
+	(hierarchical_label "VM_SENSE"
+		(shape input)
+		(at 227.33 199.39 270)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "b6d65d35-a304-4b05-9240-eb5bb773154c")
 	)
 	(hierarchical_label "ISENSE_C"
 		(shape input)

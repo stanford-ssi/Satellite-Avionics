@@ -6,12 +6,135 @@
 	(paper "B")
 	(title_block
 		(title "Motor drive and rotor feedback")
-		(date "2026-11-22")
-		(rev "Mk 1.0")
+		(date "2026-11-27")
+		(rev "Mk 1.1")
 		(company "Stanford Student Space Initiative")
 		(comment 1 "Bleps spacecraft | ADCS")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1491,7 +1614,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "2610T012B motor drive"
+	(text "2610T006B motor drive"
 		(exclude_from_sim no)
 		(at 53.34 34.29 0)
 		(effects
@@ -1550,6 +1673,17 @@
 		)
 		(uuid "3a5319e8-6932-519f-8fd9-bbba2e9bbee8")
 	)
+	(text "Bus-voltage sense, 0.130 V/V.  8.4 V reads 1.10 V, 24 V reads 3.13 V.  2.9 kΩ source, no capacitor."
+		(exclude_from_sim no)
+		(at 76.2 99.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "4439ef50-43ba-4391-a4f9-e4fc1b92012a")
+	)
 	(text "3.3 V Hall supply and pull-ups (AN 163, Table 4)."
 		(exclude_from_sim no)
 		(at 133.35 199.39 0)
@@ -1572,6 +1706,17 @@
 			(justify left)
 		)
 		(uuid "4febff73-09fd-5282-8de8-4c974264bd25")
+	)
+	(text "C36 to C38 are not fitted. Their pads under J3 are the Hall probe points. Fit 1 nF if Hall edges glitch."
+		(exclude_from_sim no)
+		(at 133.35 204.47 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "5567a378-dc2a-4822-bb96-1174908e77b3")
 	)
 	(text "Phase A"
 		(exclude_from_sim no)
@@ -1596,7 +1741,7 @@
 		)
 		(uuid "611f2563-e341-53e6-be67-dfbf3897965e")
 	)
-	(text "3 mA gives 15 mV at the ADC input. Use Kelvin taps at each shunt."
+	(text "3 mA gives 7.5 mV at the ADC input (0.050 Ω × 50 V/V). Use Kelvin taps at each shunt."
 		(exclude_from_sim no)
 		(at 318.77 59.69 0)
 		(effects
@@ -1606,6 +1751,12 @@
 			(justify left)
 		)
 		(uuid "72ab7394-4373-5cd1-80ca-b928eb78639d")
+	)
+	(junction
+		(at 203.2 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0163aa83-0d0d-4742-8276-bb449e335873")
 	)
 	(junction
 		(at 158.75 68.58)
@@ -1618,6 +1769,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d11fb47-1e56-4877-aec6-296ef3562880")
+	)
+	(junction
+		(at 203.2 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20e8183e-c0fe-4805-b393-61536d778641")
 	)
 	(junction
 		(at 328.93 179.07)
@@ -1668,6 +1825,12 @@
 		(uuid "791ed5d5-e2cf-50f5-acd9-bf3ed75756b8")
 	)
 	(junction
+		(at 107.95 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "804508e1-7547-4186-8fda-b4ca5d45ca65")
+	)
+	(junction
 		(at 195.58 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1690,6 +1853,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b871c63-5260-5a05-b895-fa502d1f0144")
+	)
+	(junction
+		(at 107.95 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93b68a70-98d9-4165-b654-b6b48b50ca53")
 	)
 	(junction
 		(at 345.44 146.05)
@@ -1758,6 +1927,12 @@
 		(uuid "e95ce461-f43d-58e8-a325-e23cb91a152a")
 	)
 	(junction
+		(at 203.2 231.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec1359f7-3eff-47c1-902f-e6bbb2ff40c2")
+	)
+	(junction
 		(at 195.58 231.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1768,6 +1943,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eff9d3b3-a272-54e8-ba80-c1e60c222c05")
+	)
+	(junction
+		(at 101.6 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb42ad4f-a563-4ca7-9383-c929229f62cd")
 	)
 	(junction
 		(at 328.93 173.99)
@@ -2043,6 +2224,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 68.58) (xy 107.95 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "370deccb-56d6-497f-9a16-4e80f75457db")
+	)
+	(wire
+		(pts
 			(xy 189.23 68.58) (xy 189.23 93.98)
 		)
 		(stroke
@@ -2110,6 +2301,16 @@
 			(type default)
 		)
 		(uuid "4282f13a-7895-5433-92ad-4f5dfd37a6c9")
+	)
+	(wire
+		(pts
+			(xy 107.95 78.74) (xy 107.95 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45083882-da97-442e-b23c-3fed43ec0b47")
 	)
 	(wire
 		(pts
@@ -2343,6 +2544,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 246.38) (xy 203.2 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e7e49e7-0f56-4c71-b4ad-8af57f7a7273")
+	)
+	(wire
+		(pts
 			(xy 191.77 172.72) (xy 201.93 172.72)
 		)
 		(stroke
@@ -2363,6 +2574,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 231.14) (xy 203.2 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "607e397f-44ae-41a9-91b9-a6ef821c08bd")
+	)
+	(wire
+		(pts
 			(xy 201.93 83.82) (xy 201.93 93.98)
 		)
 		(stroke
@@ -2370,6 +2591,16 @@
 			(type default)
 		)
 		(uuid "61daefa5-1964-5974-a301-d92e4ebbbb1a")
+	)
+	(wire
+		(pts
+			(xy 107.95 88.9) (xy 107.95 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62b5ecfd-ea6a-43cc-863c-e029be76ed19")
 	)
 	(wire
 		(pts
@@ -2863,6 +3094,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 68.58) (xy 101.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1175b3c-d3aa-43a0-b171-d51a7772a01e")
+	)
+	(wire
+		(pts
 			(xy 350.52 189.23) (xy 354.33 189.23)
 		)
 		(stroke
@@ -2910,6 +3151,16 @@
 			(type default)
 		)
 		(uuid "c80c4d5d-4eb2-531e-8a32-53e69f604bbc")
+	)
+	(wire
+		(pts
+			(xy 203.2 215.9) (xy 203.2 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c93aa294-924d-4fa2-90c6-648c985be520")
 	)
 	(wire
 		(pts
@@ -2980,6 +3231,16 @@
 			(type default)
 		)
 		(uuid "d246c4a9-de0e-5229-bac5-418682db19d7")
+	)
+	(wire
+		(pts
+			(xy 107.95 80.01) (xy 96.52 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d881d6a9-a59e-4be6-9339-3be5cca35a75")
 	)
 	(wire
 		(pts
@@ -3267,6 +3528,17 @@
 		)
 		(uuid "3d42a09c-5dfd-562a-997f-8c8679ad1221")
 	)
+	(hierarchical_label "VM_SENSE"
+		(shape output)
+		(at 96.52 80.01 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "56aab569-7d2e-43e5-aaf9-b9ba4363a1d8")
+	)
 	(hierarchical_label "DRV_CS_N"
 		(shape input)
 		(at 133.35 123.19 180)
@@ -3492,6 +3764,183 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
 					(reference "#PWR0312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 107.95 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17f73e90-6106-4e55-bbc2-c48c819350c0")
+		(property "Reference" "R23"
+			(at 110.744 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.11 1.11)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3k"
+			(at 107.95 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.86 0.86)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW04023K30FKED"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 107.95 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60cc9f6c-7fdf-4194-a070-b33e8879f928")
+		)
+		(pin "2"
+			(uuid "c71c7ade-47a2-43a6-b4df-3c3d530f0288")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 240.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a445960-a7b0-4901-8a65-b3604ca20b46")
+		(property "Reference" "#PWR0352"
+			(at 203.2 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 244.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2bf0e44-e26b-46f1-af83-b51be642c8da")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0352")
 					(unit 1)
 				)
 			)
@@ -3978,6 +4427,196 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 203.2 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "38a0bd54-5dfc-437a-bd4a-ea81efbf4872")
+		(property "Reference" "C38"
+			(at 206.121 249.809 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 206.121 252.7935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 203.2 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+			(at 203.2 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM1555C1H102JA16D"
+			(at 203.2 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 203.2 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 206.121 254.643 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "f488d25c-0a1f-45f6-b4b3-7cda15e0948c")
+		)
+		(pin "2"
+			(uuid "ff9e8480-35c0-4e5c-aff6-0ac750a107f5")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 255.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38e170aa-bf8e-4489-9ead-dcd9f75f4618")
+		(property "Reference" "#PWR0353"
+			(at 203.2 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 259.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9e9b3c1-e70c-468c-8c74-900a5165dac4")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0353")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 328.93 195.58 0)
 		(unit 1)
@@ -4420,6 +5059,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 203.2 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "61c91daf-b091-406d-b448-c2b34936be8d")
+		(property "Reference" "C36"
+			(at 206.121 219.329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 206.121 222.3135 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 203.2 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+			(at 203.2 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM1555C1H102JA16D"
+			(at 203.2 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 203.2 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 206.121 224.163 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "f83cbadd-5748-42e7-88c4-8e2504b28b1d")
+		)
+		(pin "2"
+			(uuid "dba08d61-3ee0-4cca-b8fe-030867812135")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 215.9 231.14 90)
 		(unit 1)
@@ -4540,7 +5293,7 @@
 				)
 			)
 		)
-		(property "Value" "0.100 Ω"
+		(property "Value" "0.050 Ω"
 			(at 354.33 75.565 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4583,7 +5336,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSL0603R1000FEA"
+		(property "MPN" "WSL0603R0500FEA"
 			(at 354.33 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4827,6 +5580,82 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e80e7ee-d858-4f7e-9622-9084c224f128")
+		(property "Reference" "#PWR0351"
+			(at 203.2 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 229.108 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04fa001f-8a82-444f-a9eb-730a8ff42d22")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0351")
 					(unit 1)
 				)
 			)
@@ -6518,6 +7347,82 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 107.95 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5fc863e-7f8b-4ad6-8869-7a7feb0f2cdc")
+		(property "Reference" "#PWR0350"
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 95.758 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58b01c1a-afab-4f35-8386-10ce157e1981")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0350")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 392.43 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -6783,6 +7688,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c57fe10d-a9bc-401a-9747-8c6fe24c5c5e")
+		(property "Reference" "TP1"
+			(at 103.505 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VM"
+			(at 103.505 63.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, motor-facing side"
+			(at 101.6 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a39501d5-7117-44bc-95a4-05e1d7b6717b")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 168.91 224.79 90)
 		(unit 1)
@@ -6879,7 +7862,7 @@
 				)
 			)
 		)
-		(property "Value" "0.100 Ω"
+		(property "Value" "0.050 Ω"
 			(at 354.33 149.225 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6922,7 +7905,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSL0603R1000FEA"
+		(property "MPN" "WSL0603R0500FEA"
 			(at 354.33 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6976,6 +7959,221 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 107.95 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf57a259-cd69-4869-ab84-d0771fca1ae4")
+		(property "Reference" "R22"
+			(at 110.744 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.11 1.11)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22k"
+			(at 107.95 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.86 0.86)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 107.95 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 107.95 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CRCW040222K0FKED"
+			(at 107.95 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 107.95 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5893c07-3bab-404b-ae4c-8853ae285bd2")
+		)
+		(pin "2"
+			(uuid "3ee51f6e-99ee-411d-abe0-c77b8f855b99")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 203.2 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d22cfbb5-7f7e-4372-b90d-f996f4a3057a")
+		(property "Reference" "C37"
+			(at 206.121 234.569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 206.121 237.5535 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM1555C1H102JA16D"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 203.2 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 206.121 239.403 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e1d31b11-70f0-4f15-8e9c-b660cc5e0e9d")
+		)
+		(pin "2"
+			(uuid "4d0446ba-a8f3-4d70-8e30-d05e268d7d2a")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C37")
 					(unit 1)
 				)
 			)
