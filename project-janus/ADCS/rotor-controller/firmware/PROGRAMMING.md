@@ -15,7 +15,7 @@ This produces `build/bleps_wheel.bin`, `build/bleps_wheel.elf` and `build/mram_p
 
 ## First programming and recovery
 
-1. Leave J2.1 motor VBATT disconnected. Supply regulated 3.3 V to J2.4 with return to J2.2 or J2.5. With logic power off and the motor detached, solder-bridge the normally open rear JP1 (marked WD) to inhibit the external watchdog. Seat a TC2030-CTX-NL cable on J1 on the rear of the bare board. Use the normal Cortex orientation from the cable drawing. The fixture contacts are numbered as follows. [Tag-Connect cable drawing](https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf)
+1. Leave J2.1 motor VBATT disconnected. Supply regulated 3.3 V to J2.5 with return to J2.2 or J2.4. This is the Mk 1.1 pinout; Mk 1.0 had 3.3 V on J2.4 and ground on J2.5. With logic power off and the motor detached, solder-bridge the normally open rear JP1 (marked WD) to inhibit the external watchdog. Seat a TC2030-CTX-NL cable on J1 on the rear of the bare board. Use the normal Cortex orientation from the cable drawing. The fixture contacts are numbered as follows. [Tag-Connect cable drawing](https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf)
 
    | J1 pin | Signal |
    | --- | --- |
