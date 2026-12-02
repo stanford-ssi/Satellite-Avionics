@@ -883,7 +883,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pintype "passive")
 			(uuid "4db9c9c6-a351-4d91-8762-44878c54d88e")
 		)
@@ -1971,7 +1971,7 @@
 				)
 			)
 		)
-		(property "Value" "0.050 Ω"
+		(property "Value" "0.100 Ω"
 			(at 0 1.25 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2005,7 +2005,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSL0603R0500FEA"
+		(property "MPN" "WSL0603R1000FEA"
 			(at 0 1.25 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6043,7 +6043,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pintype "passive")
 			(uuid "6f9f80a9-7ba3-4c43-96eb-8c554213a41f")
 		)
@@ -6287,7 +6287,7 @@
 			(at -1.35 0 90)
 			(size 1.42 2.13)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pintype "passive")
 			(uuid "e9940ca9-e5d3-4ce1-a8dd-a5e6db55224d")
 		)
@@ -7141,7 +7141,7 @@
 			(size 0.6 0.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "32115c82-62a6-4ab6-b985-4c07d92cf003")
@@ -7531,7 +7531,7 @@
 			(at -1.25 1.85)
 			(size 0.7 2.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pinfunction "VBATT_1")
 			(pintype "power_out")
 			(uuid "cd9561ca-abd1-43ee-9b49-775ae18296a3")
@@ -10791,7 +10791,7 @@
 			(size 0.47 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pinfunction "VIN_AVDD_7")
 			(pintype "power_in")
 			(uuid "807dfe07-5085-47a3-8a66-0dbea1951701")
@@ -10801,7 +10801,7 @@
 			(size 0.2 0.47)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pinfunction "VM_8")
 			(pintype "power_in")
 			(uuid "ea416905-cc58-41f6-89d6-331c6dc60362")
@@ -13596,7 +13596,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pintype "passive")
 			(uuid "bb0a71e7-962c-4996-8705-0dae239ca998")
 		)
@@ -14789,7 +14789,7 @@
 				)
 			)
 		)
-		(property "Value" "0.050 Ω"
+		(property "Value" "0.100 Ω"
 			(at 0 1.25 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14823,7 +14823,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSL0603R0500FEA"
+		(property "MPN" "WSL0603R1000FEA"
 			(at 0 1.25 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15290,7 +15290,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pintype "passive")
 			(uuid "22f818cc-b9a1-4328-b8dd-721f54248dbb")
 		)
@@ -18617,7 +18617,7 @@
 			(at 0 0)
 			(size 1 1)
 			(layers "B.Cu" "B.Mask")
-			(net "/MOTOR_VM")
+			(net "VBATT")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "ebf95027-907a-4ba8-a47e-4d71e9d552c0")
@@ -20501,7 +20501,7 @@
 		(end 106.13 103.03)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "12ec39d5-fed6-4dd2-a5a4-5426122a5e87")
 	)
 	(segment
@@ -20509,7 +20509,7 @@
 		(end 105.5 104.24)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "1a5e8248-ad7c-487d-8ca6-e19fe0ac1979")
 	)
 	(segment
@@ -20517,7 +20517,7 @@
 		(end 105.5 103.54)
 		(width 0.42)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "23cf0802-838d-4b4e-97fa-2a17eceff0f9")
 	)
 	(segment
@@ -20525,7 +20525,7 @@
 		(end 104.64 103.27)
 		(width 0.42)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "328ef7f7-e74f-4cba-bec8-aa2db547229c")
 	)
 	(segment
@@ -20533,7 +20533,7 @@
 		(end 98.16 91.92)
 		(width 0.42)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "4508ac84-4a77-4a37-ba5a-bab258f6d3a3")
 	)
 	(segment
@@ -20541,7 +20541,7 @@
 		(end 106.13 103.03)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "75fe256b-0ff1-47e2-a511-b216f8a9405b")
 	)
 	(segment
@@ -20549,7 +20549,7 @@
 		(end 106.45 88.55)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "7ee71a8f-62b0-4321-ad0e-60795a346e3f")
 	)
 	(segment
@@ -20557,7 +20557,7 @@
 		(end 98.16 92.68)
 		(width 0.42)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "9b50d22c-e967-4a3d-86e7-53ec169360b3")
 	)
 	(segment
@@ -20565,7 +20565,7 @@
 		(end 105.8 103.03)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "a2355651-c5bd-45f7-831e-39da547a0447")
 	)
 	(segment
@@ -20573,7 +20573,7 @@
 		(end 105.31 103.85)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "a77f513d-c19f-4dfc-9dc9-b02adbc400c4")
 	)
 	(segment
@@ -20581,7 +20581,7 @@
 		(end 106.155 103.03)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "ae5b7a4e-24e6-4cde-a0b3-2fb28f670319")
 	)
 	(segment
@@ -20589,7 +20589,7 @@
 		(end 95.62 106.86)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "b5c22256-b579-48e8-b033-d136f8f9fdc9")
 	)
 	(segment
@@ -20597,7 +20597,7 @@
 		(end 112.145 100.875)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "be85a619-c984-426d-a611-1a180f5642d3")
 	)
 	(segment
@@ -20605,7 +20605,7 @@
 		(end 96.42 106.86)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "cbe6f3da-f218-4056-a33d-f1d533097759")
 	)
 	(segment
@@ -20613,7 +20613,7 @@
 		(end 111.72 99.85)
 		(width 0.35)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "cd907bdd-4076-4c8e-87d4-23148660b7b1")
 	)
 	(segment
@@ -20621,7 +20621,7 @@
 		(end 106.445 103.295)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "d1cc3297-85ba-42a1-b550-ff31e3403541")
 	)
 	(segment
@@ -20629,7 +20629,7 @@
 		(end 105.65 102.88)
 		(width 0.23)
 		(layer "F.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "e908a658-71b5-4e68-938a-9f683f24132f")
 	)
 	(via
@@ -20638,7 +20638,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "2f48c384-0efb-40e0-8c57-fb699aa5fea7")
 	)
 	(via
@@ -20647,7 +20647,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "4a9fe884-8b48-464b-a19a-cfd8e9d593df")
 	)
 	(via
@@ -20656,7 +20656,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "78cfa362-b379-4874-8c37-72419a971a3c")
 	)
 	(via
@@ -20665,7 +20665,7 @@
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "8c67cc8a-9fba-4360-aedb-9af1c67e958f")
 	)
 	(via
@@ -20674,7 +20674,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "8d3f8acf-e392-4197-a2e0-b92758c5c852")
 	)
 	(via
@@ -20683,7 +20683,7 @@
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "c45a1ec3-4c7e-4f2f-a19d-5fca1589a1c7")
 	)
 	(via
@@ -20692,7 +20692,7 @@
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "f5ba99a9-442a-4738-88a3-55cafe0904bb")
 	)
 	(segment
@@ -20700,7 +20700,7 @@
 		(end 95.88 106.86)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "0cb32401-843d-40b8-be0f-ac460dca8cd4")
 	)
 	(segment
@@ -20708,7 +20708,7 @@
 		(end 104.64 104.4)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "1c933ee3-a813-4fd7-8e3a-58f82437928d")
 	)
 	(segment
@@ -20716,7 +20716,7 @@
 		(end 95.52 106.5)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "5959c27d-df87-4dc4-a052-7df58db30e82")
 	)
 	(segment
@@ -20724,7 +20724,7 @@
 		(end 101.6 104.4)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "7125f6b5-4167-4080-9751-12aa46eee623")
 	)
 	(segment
@@ -20732,7 +20732,7 @@
 		(end 100.9 105.1)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "842f12b5-bd2f-4a06-a7bc-b575dd31f15e")
 	)
 	(segment
@@ -20740,7 +20740,7 @@
 		(end 96.42 106.86)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "a11f8442-6ccd-44a1-88fb-3a4aafde9562")
 	)
 	(segment
@@ -20748,7 +20748,7 @@
 		(end 95.52 105.1)
 		(width 0.2)
 		(layer "In3.Cu")
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(uuid "ab6fa15e-921c-4a4d-843a-347a2793d74a")
 	)
 	(segment
@@ -30547,7 +30547,7 @@
 		)
 	)
 	(zone
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(layer "F.Cu")
 		(uuid "ea5aff99-df7c-5a04-b16f-2a757b2446c3")
 		(name "Bridge VM bypass")
@@ -35043,7 +35043,7 @@
 		)
 	)
 	(zone
-		(net "/MOTOR_VM")
+		(net "VBATT")
 		(layer "In3.Cu")
 		(uuid "16c657b8-a8f2-4a01-82e9-a360cddc3e5a")
 		(name "L4 motor supply from J2")

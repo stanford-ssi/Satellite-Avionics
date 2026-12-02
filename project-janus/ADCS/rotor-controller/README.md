@@ -1,296 +1,95 @@
 # Finertia
 
-Finertia Mk 1.1 is the reaction wheel controller for the Bleps spacecraft. Its name combines the Anableps fish’s fin with the spinning rotor’s inertia. This KiCad 10 board fits the shaft face of one Faulhaber 2610T006B, the 6 V winding. Its internal rotor provides the angular momentum. Open [Rotor.kicad_pro](Rotor.kicad_pro) and follow the sheets from the spacecraft harness through CAN, control, and the three-phase bridge to the motor ribbon.
+Finertia is the reaction wheel controller for the Bleps spacecraft. It is a 26 × 26 mm board that bolts to the shaft face of a Faulhaber 2610T006B brushless motor and drives it with field-oriented control. The motor’s own rotor is the wheel. The name joins the Anableps fish’s fin to the rotor’s inertia.
 
-**Routed revision.** KiCad 10.0.0 found zero ERC violations, zero physical violations, zero unconnected items and zero schematic-parity issues on Mk 1.1 after refilling the copper (run on 2026-11-30, all severities). The project also checks that track endpoints land at via centers. KiCad’s DRC has two gaps that matter here: it did not report a via that lay inside a spacer-seat rule area, and it counts any copper overlap as a connection. Two geometric checks, run on 2026-11-30, cover them. No via, outer-layer track or pad lies within 2.15 mm of a mounting-hole center. No net depends on a copper overlap smaller than 0.004 mm². The routing images and comparison tables under `review/` were made for Mk 1.0 and do not show the Mk 1.1 changes listed below. Two renders show the Mk 1.1 board: [shaft face](review/Finertia-Mk1.1-shaft-face.png) and [motor face with the rear artwork](review/Finertia-Mk1.1-motor-face.png). [Mk 1.1 DRC report](review/Finertia-Mk1.1-drc.json) · [Mk 1.1 ERC report](review/Finertia-Mk1.1-erc.json) [Routing overview](review/Finertia-routing.png) · [Kelvin close-ups](review/Finertia-Kelvin-routing.png) · [Filled power and ground planes](review/Finertia-planes.png)
+<p>
+  <img src="review/Finertia-Mk1.1-shaft-face.png" width="45%" alt="Component side, which faces the shaft">
+  <img src="review/Finertia-Mk1.1-motor-face.png" width="45%" alt="Motor side, with the rear artwork">
+</p>
 
-[Schematic PDF, Mk 1.1](review/Reaction-Wheel-Controller-schematic.pdf) · Mk 1.0 records: [Assembly STEP](review/Reaction-Wheel-Controller-assembly.step) · [Mounted assembly](review/Reaction-Wheel-Controller-assembly.png) · [Mounting profile](review/Reaction-Wheel-Controller-mounting-profile.png) · [Shaft-facing PCB](review/Reaction-Wheel-Controller-shaft-face.png) · [Motor-facing PCB](review/Reaction-Wheel-Controller-motor-face.png)
+## Status
 
-**Order Mk 1.1 from `fabrication/Finertia-Mk1.1-Gerbers-and-drill.zip`.** It was plotted on 2026-11-30 from the working board with the rear artwork applied, and every layer carries the revision tag Mk 1.1. The decorated board and the schematic both check at zero violations. The plated drill file holds 240 holes (183 at 0.20 mm, 12 at 0.25 mm, 45 at 0.30 mm), equal to the board’s via count. The outline and the nonplated drill file are identical to Mk 1.0. The archive holds bare-board data only: thirteen Gerbers, two Excellon files and the job file. Order six layers, 1.6 mm, the JLC06161H-2116A stackup, ENIG, and epoxy-filled, capped vias. Do not order a bottom paste stencil; the bottom paste layer only holds the unfitted R24 and C36 to C38. The Mk 1.0 archive stays in the directory as a record and must not be ordered. The bill of materials lists the 70 fitted parts by manufacturer part number, with quantities per board and for five boards, in a form a distributor’s BOM upload accepts. The four unfitted parts are not in it. [Mk 1.1 bill of materials](fabrication/Finertia-Mk1.1-BOM.csv) · [Mk 1.1 Gerbers and drill](fabrication/Finertia-Mk1.1-Gerbers-and-drill.zip) · [Decorated-board DRC](fabrication/decorated.drc.json) · [Schematic ERC](fabrication/schematic.erc.json) · [Mk 1.0 Gerbers and drill](fabrication/Finertia-Mk1.0-Gerbers-and-drill.zip)
+Mk 1.1 is ready to build as a bench article. It is not a flight design.
 
-The working board carries the name and service markings. At final artwork release, import the original 1,300 × 1,300 pixel *Waterline Eclipse* image onto a copy of the board. A lossless quarter-turn in the rear view brings the open water to the bottom. The import keeps the original pixels, converts the artwork to one legend ink, and clears the board openings, spacer seats, pads and lettering. The smallest engraving strokes are finer than JLCPCB’s 0.15 mm standard legend specification. Check the plotted proof with the fabricator before ordering. [Rear artwork proof](review/Finertia-rear-art-proof.png) · [Original PNG](review/art-concepts/Anableps-Waterline-Eclipse.png) · [JLCPCB legend limits](https://jlcpcb.com/capabilities/pcb-capabilities)
+- The schematic and layout pass KiCad 10’s electrical, design-rule and schematic-parity checks.
+- No board has been built, so every number here is a calculation or a data-sheet value.
+- The firmware is a bench image. It coasts on any reset or after 250 ms without a command, cannot take over a spinning rotor, and keeps its calibration in RAM.
+- Nothing has been tested for radiation, vacuum, temperature or vibration.
 
-From the board directory, run the following with KiCad 10’s Python, Pillow, NumPy and ContourPy. Copy the schematic, project settings and libraries to a release directory and leave its Rotor.kicad_pcb path empty for the importer. Refill and check the working board, then run DRC and inspect the bottom legend Gerber on the decorated copy.
+## Design summary
 
-```sh
-python3 artwork/apply_rear_art.py Rotor.kicad_pcb /path/to/release-copy/Rotor.kicad_pcb
-```
-
-The RP2350A firmware, SRAM programmer and CAN commissioning commands live in the project. [Build and program Finertia](firmware/PROGRAMMING.md) · [Motor control and CAN](firmware/CONTROL.md)
-
-## Mk 1.1 changes
-
-Mk 1.1 follows a board review against the component datasheets. Reference numbers continue from Mk 1.0.
-
-| Item | Change | Reason |
-| --- | --- | --- |
-| Motor | 2610T012B → 2610T006B | Half the back-EMF, so 3000 rpm is reachable at the minimum loaded 2S voltage |
-| R20, R21 | 0.100 Ω → 0.050 Ω (WSL0603R0500FEA) | Sense range of about ±580 mA covers the 6 V winding’s 356 mA rating; 73 mW per shunt at a 1.2 A stall |
-| J2 | Contacts 4 and 5 swapped | VBATT no longer faces the shared 3.3 V rail |
-| R22, R23 | New 22 kΩ / 3.3 kΩ divider from VBATT to GP29 (ADC3) | Firmware can measure the bridge supply |
-| D1 | New 13 V Zener, SZMM5Z13VT1G, VBATT to ground beside J2 | Bounds the bridge supply if braking energy cannot return to the bus |
-| U7 | One via added in the thermal pad at (108.01, 102.22) mm | Heat path to the ground planes |
-| TP1 to TP3 | Bare 1 mm pads on the motor face: VM, 3V3, GND. The legend marks them VM, 3V3 and a ground symbol | Probe points |
-| C36 to C38 | Unfitted 0402 footprints on the motor face, Hall lines to ground at J3 | Filter option and Hall probe points |
-| R24 | Unfitted 0402 footprint on the motor face across CAN_H and CAN_L | Termination option for a bus-end node |
-| FID1 to FID3 | 0.5 mm fiducials on the component side | Machine placement |
-| Ground vias | Twelve added. Two tie the GND test pad at (103.23, 88.55) mm and the Hall footprints at (107.95, 111.25) mm to both ground planes. Ten sit beside signal vias that change reference plane | Return path between L2 and L5 (see Return paths) |
-| Bridge SPI fan-out | The DRV_SDI and DRV_WAKE vias above U7 moved 0.25 mm apart. HALL_C was re-laid on L3, and DRV_SYNC, DRV_CS_N, DRV_WAKE and DRV_SDI on L6, around three new ground vias | A ground via within 1.0 mm of every SPI and SYNC via at the driver |
-| U5 and C21 supply | A 0.18 mm track now joins C21.1 to the 3.3 V via at (102.29, 104.92) mm | On Mk 1.0 that joint was a 0.0002 mm² touch between the via and the pad corner, the only 3.3 V feed to the temperature sensor |
-| Ground via at (108.85, 110.49) mm | Removed | It sat inside the south-east spacer seat. No position nearby clears the seat, FID2 and the neighbouring ground via |
-| DRV_SDO | Now on L3 from under U4 to the U7.21 pin via. The via at (105.42, 98.77) mm and the L6 run under U7’s pin row were removed | Two reference changes instead of four |
-
-The component side has exactly three free 0402-size positions: one beside J2 and two between U1’s decoupling row and the MRAM. D1, R22 and R23 use them. This set the following limits.
-
-- **No filter capacitor on the bus-voltage divider.** The divider values keep the source resistance at 2.9 kΩ so the ADC can sample it directly. Average the reading in firmware.
-- **One thermal via in U7’s pad.** Three vias were tried. Their antipads reduced the L4 VBATT corridor under U7 from 1.20 mm to 0.27 mm by the erosion test, and that corridor is the only supply path to the bridge. The single via sits at the corridor’s edge and leaves it at 1.20 mm.
-- **C32 stays where it was,** 6.35 mm from GP28. A closer position needs a slot in the column of capacitors on U1’s left side, which holds the ADC, DVDD and IOVDD capacitors already.
-- **No pads for VCORE or the phase-current signals.** Probe VCORE at C6 and the filtered current signals at C30 and C31, which sit at the board’s left edge.
-
-**Bus-voltage divider.** R22 and R23 sit in a row above the MRAM. VBATT reaches R22 on L4 through a 0.20 mm trace from the bridge bypass via at (105.50, 103.54) mm, so the reading is the voltage at the bridge. The divided node leaves R23 through a via in its pad, crosses the motor face under the core regulator with L5 ground between it and the switch node, and reaches GP29 through a via at (89.72, 102.76) mm inside U1’s pad ring. That via took the place of one ground via. The neighbouring ground via moved 0.08 mm and the 3.3 V via at pin 49 moved 0.035 mm to hold the board’s 0.13 mm clearance and 0.25 mm hole clearance. The divider ratio is 3.3 / 25.3 = 0.1304. A bus at 8.4 V reads 1.10 V, the 13 V clamp reads 1.70 V, 20 V reads 2.61 V and 24 V reads 3.13 V. One ADC count is about 6.2 mV at the bus. With 1 % resistors the ratio is within about ±2 %. The divider draws 0.33 mA at 8.4 V.
-
-**Supply clamp.** D1 conducts only if the bridge supply rises well above a charged 2S pack. Its Zener voltage is 12.4 to 14.1 V at 5 mA with 30 Ω dynamic impedance, and its leakage is at most 0.1 µA at 8 V. The rating is 500 mW at 25 °C on the datasheet’s FR-4 pattern, derated 4 mW/°C. The rotor holds 39 mJ at 3000 rpm, and the winding can return at most about 0.28 W, so D1 carries about 20 mA for a few hundred milliseconds in the worst case. D1 uses a project land pattern with a 0.1 mm courtyard excess and no legend. Pad 1, toward J2, is the cathode. [onsemi MM5Z series](https://www.onsemi.com/download/data-sheet/pdf/mm5z2v4t1-d.pdf)
-
-**Options on the motor face.** R24 connects to the CAN pair through one via on each line under J2, with stubs of about 1.2 mm on CAN_H and 1.6 mm on CAN_L. Fit 120 Ω only if this node is at a physical end of the bus. C36 to C38 sit under J3 contacts 6 to 8 and connect through vias in those pads. Seen from the motor face, the three footprints run Hall A, B, C from left to right, and the legend beside them reads “A B C” in that order above “HALL”. The letters sit beside the footprints so that the rear artwork is not cut there. Fit 1 nF if the Hall lines show extra edges. Each then forms a 3.3 µs time constant with its 3.3 kΩ pull-up. These parts are on the cable side of the 100 Ω series resistors.
-
-## Mechanical and harness interface
-
-The 26 × 26 mm board matches the square flange with 1.5 mm corner radii. Four Ø2.2 mm nonplated PCB holes align with the motor’s Ø2.1 mm holes on a Ø30 mm circle. The Ø6.4 mm aperture gives 0.2 mm nominal radial clearance around the Ø6 mm pilot. Install four 2.5 mm-high, Ø4 mm spacers between the motor flange and PCB underside to retain the shaft datum. Use M2 through-fasteners in the flange clearance holes. The nominal 7 mm shaft projection leaves 2.9 mm above the 1.6 mm PCB. Check the actual spacer and screw dimensions, screwdriver access for the two Gecko jackscrews, ribbon strain relief and free shaft rotation before tightening. For operation in vacuum, confirm the ordered bearing lubricant. Faulhaber lists Y4192 as a separate vacuum option. [Faulhaber dimensional drawing and options](https://eshop.faulhaber.com/media/0a/d7/d4/1775629787/EN_2610_B_DFF.pdf)
-
-| Connection | Signals in numbered order |
+| | Mk 1.1 |
 | --- | --- |
-| J2 spacecraft, 6-way Gecko-SL | 1 switched 2S VBATT, 2 GND, 3 CAN_H, 4 GND, 5 regulated 3.3 V, 6 CAN_L |
-| J3 motor ribbon | 1 phase C, 2 phase B, 3 phase A, 4 GND, 5 Hall 3.3 V, 6 Hall C, 7 Hall B, 8 Hall A |
+| Motor | Faulhaber 2610T006B, 6 V winding, three digital Hall sensors |
+| Speed and momentum | up to 3000 rpm, 0.248 mN·m·s |
+| Supply | switched 2S battery (6.0 to 8.4 V) for the bridge, regulated 3.3 V for logic |
+| Controller | RP2350A, booting from a 512 KiB MRAM |
+| Bridge | DRV8311P-Q1 with integrated FETs |
+| Current sensing | two INA241A3 amplifiers on 0.100 Ω shunts in phases A and B, ±290 mA |
+| Vehicle link | classical CAN through a TCAN330G |
+| Supervision | reset supervisor, external watchdog, board temperature sensor |
+| Board | six layers, 1.6 mm, all 70 parts on the shaft-facing side |
 
-**Mk 1.1 swaps J2 contacts 4 and 5. A Mk 1.0 harness puts ground on the 3.3 V contact, so harnesses are not interchangeable between the two revisions.** Harwin numbers the Gecko-SL 1 to 3 along one row and 4 to 6 along the other, so contact 4 faces contact 1 (C12515, Appendix 1). In Mk 1.0 that put VBATT directly across from the spacecraft's shared 3.3 V rail. In Mk 1.1 both neighbours of VBATT are ground, and 3.3 V sits between ground and CAN_L, which tolerates ±14 V. Check the numbering against the polarising key on a sample connector before building harnesses. [Harwin C12515 component specification](https://content.harwin.com/asset/f495c3c3-37f8-41f7-a210-c64d261a5876/C125-C125XX-Component-Specification-Gecko-G125-Series-1-25mm-pitch-High-Reliability.pdf)
+## Connectors
 
-The harness supplies separate motor and logic rails. VBATT feeds the three-phase bridge with nothing on this board to block reverse current, so braking energy returns to the spacecraft bus. The EPS switch for this wheel must conduct in both directions while it is on. A switch with reverse-current blocking while on leaves only D1 and firmware to absorb braking energy (see the braking section). Spacecraft 3.3 V feeds the logic, the current-sense reference and the Hall sensors. The 2610…B digital Hall supply range is 2.2–20 V. Their open-drain outputs have 3.3 kΩ pull-ups to the same 3.3 V rail. Use the six-contact Gecko-SL G125-MS10605M1R vertical plug and G125-2240696F1 cable housing. The two M2 female threads accept the cable screws on the shaft-facing side. Allow 9.95 mm above the board for the mated connector, plus wire bend and tool clearance. Each supply uses one contact. Harwin rates a signal contact at 2.0 A with all contacts loaded and 20 mΩ initial contact resistance; a stalled 6 V winding on a full bus draws about 1.2 A. Both ground contacts are available for the return. Follow Harwin’s mating-face numbering when building this harness. [Harwin board connector](https://www.harwin.com/products/G125-MS10605M1R) · [Harwin cable housing](https://www.harwin.com/products/G125-2240696F1) · [Faulhaber AN163, table 4](https://www.faulhaber.com/fileadmin/Import/Media/AN163_EN.pdf#page=3)
+J2 is the vehicle harness, a 6-way Harwin Gecko-SL.
 
-**J2 retention.** G125-MS10605M1R is held to the board by its six solder joints. Harwin’s land pattern for it has six 0.70 × 2.50 mm pads and no holes, and its two M2 threads take only the cable’s jackscrews (drawing G125-MS1XX05M1R, issue 2, sheet 3). Harwin also makes G125-MS10605M2R with the same pads plus two 5.0 mm M2 studs through Ø2.25 mm holes 5.15 mm either side of center, fastened with nut G125-4500000B (drawing G125-MS1XX05M2R, issue 3, sheet 4). Harwin’s Gecko-SL training module says those fixings give “increased board retention and solder joint strain relief.” Mk 1.1 does not use them. The studs would project 3.4 mm below the 1.6 mm board into the 2.5 mm gap above the motor flange, and both hole positions lie on the DRV_SYNC and DRV_SDI routes beside J2. Plan the holes and the stud clearance into the next revision.
-
-Until then the solder joints are the only load path, so control what reaches them. After soldering and inspection, stake both ends of the J2 housing to the solder mask with a low-outgassing structural epoxy. Keep it off the contacts, the mating face, the jackscrew threads and the neighbouring parts. Hold the connector body while tightening each jackscrew to Harwin’s 16 to 18 N·cm (C12515, issue 15, Appendix 2). Tie the harness to structure within a few centimeters of J2. Two estimates from the pad positions show why. If the board alone reacts 18 N·cm, each corner joint carries about 15 N of shear (T·r/Σr², with r = 2.23 mm and Σr² = 26.8 mm² for pads at ±1.25 mm and ±1.85 mm). A 10 N pull along the connector, 8 mm above the board, puts about 16 N on each of the four end joints. These are estimates, and no measured strength for the joints is on record. Harwin’s 20 G vibration test used latch-type connectors with 15 mm cables (HT030, issue 6, §3.9), so vibrate the board with the real harness attached and inspect the J2 joints afterwards. [M1R drawing](https://content.harwin.com/asset/30645c27-0621-4293-9df1-e20797c65d6c/DRG-02824-Technical-Drawing-Datasheet-G125-MS1XX05M1R-pdf.pdf) · [M2R drawing](https://content.harwin.com/asset/ff836d38-9b33-48c4-b7ae-0b2f3ee2f5fa/DRG-02869-Technical-Drawing-Datasheet-G125-MS1XX05M2R-pdf.pdf) · [Harwin C12515](https://content.harwin.com/asset/f495c3c3-37f8-41f7-a210-c64d261a5876/C125-C125XX-Component-Specification-Gecko-G125-Series-1-25mm-pitch-High-Reliability.pdf) · [Harwin HT030](https://content.harwin.com/asset/262339c6-4cb2-4aa1-94a6-ff4305651746/HT030-Test-Report-HT030-Gecko-G125-Series-Electrical-Mechanical-and-Environmental.pdf)
-
-Finertia uses TI’s commercial TCAN330GDCNT in SOT-23-8 on the 3.3 V logic rail. U4 pin 5 (SHDN) and pin 8 (S) are grounded for normal operation. Classical CAN stays on the same two RP2350A PIO pins and harness contacts. The earlier SSI TT&C design used SN65HVD233DR. The KiCad courtyard bounding rectangle drops from 7.40 × 5.40 mm to 4.20 × 3.60 mm, saving 24.84 mm² of bounding area. The new part specifies ±14 V bus-pin fault protection. The SN65HVD233 specifies ±36 V. Confirm this against harness fault cases. [Same-scale footprint comparison](review/Finertia-CAN-footprints.png) · [TI TCAN330G](https://www.ti.com/lit/ds/symlink/tcan330g.pdf) · [TI SN65HVD233](https://www.ti.com/lit/ds/symlink/sn65hvd233.pdf) · [SSI TT&C schematic](https://github.com/stanford-ssi/Satellite-Avionics/blob/a9a3a9240f94722b49edfb8a2d10fd50395589c4/project-janus/TTC/schematics/Backplane.kicad_sch#L2538)
-
-OreSat’s released v5.3 solar-module PCB names TCAN330GDCNT at U1. The mission team reports that this revision operated in orbit. This is board-level flight heritage for the selected ordering code. TI sells it as a catalog part. [OreSat v5.3 board record](https://github.com/oresat/oresat-solar-hardware/blob/47d610c1964c31f049a8f9844f7881931b5d0f06/1u_panel/eagle/1u_panel.brd#L5664-L5670) · [OreSat mission status](https://www.oresat.org/technologies/cubesat-subsystems) · [TI ordering details](https://www.ti.com/product/TCAN330G/part-details/TCAN330GDCNT)
-
-## Spacecraft bus interface
-
-Nothing on this board sits in series with either supply contact. VBATT and 3.3 V have no fuse, current limit, soft start or reverse-polarity element. The board’s own protection is D1, the reset supervisor U3, the watchdog U6, the pull-down R9 on the bridge’s nSLEEP pin, the pull-up R5 on the CAN transmit pin, and what the DRV8311 and TCAN330G do internally. The table is worked from the schematic, the firmware source and the data sheets. None of it has been tested.
-
-| Bus condition | What Mk 1.1 does |
+| Contact | Signal |
 | --- | --- |
-| VBATT 6.0 to 8.4 V | Normal operation. The bridge is specified from 3 to 20 V. |
-| VBATT sags or is switched off while logic stays up | Below 2.5 to 2.7 V the bridge turns its FETs off and resets its registers. At or below 3000 rpm the 2.9 V back-EMF cannot hold the supply above that through two body diodes, so the rotor coasts. The firmware reads the duty registers back every 32 control cycles (6.4 ms) and coasts on a mismatch. It configures the driver again at each ARM. |
-| VBATT above about 12 V continuously | Not tolerated. D1 starts to conduct at 12.4 to 14.1 V and is rated for 500 mW, about 36 mA. It is sized for the rotor’s 39 mJ, and a supply will destroy it. This board is for a 2S bus only. Set bench supplies below 12 V unless their current limit is a few tens of milliamperes. |
-| VBATT reversed | No protection. D1 and the bridge’s body diodes conduct and C24, a polymer tantalum, is reverse biased. The keyed Gecko housing and the harness continuity check are the only safeguards. |
-| VBATT switched on with no ramp | 22.2 µF with 0.1 Ω ESR charges through whatever the source allows. The estimate below gives about 19 A peak with an 8 µs time constant and no overshoot. |
-| Braking while the EPS switch is open or blocks reverse current | D1 holds the supply near 13 to 15 V. The firmware does not read GP29 yet (see the braking section). |
-| Phase short | The bridge trips at 3.4 A minimum and the firmware configures that trip to latch. |
-| Stalled rotor | 1.2 A on a full bus, below the bridge trip. The firmware current limit is the only protection for the winding and shunts. |
-| 3.3 V falls below 3.02 to 3.14 V | U3 holds the RP2350 in reset. R9 puts the bridge to sleep, R5 keeps CAN recessive, and the rotor coasts. Reset ends a nominal 200 ms after the rail is back above a release threshold that can be as high as 3.19 V. |
-| 3.3 V above 3.6 V | No protection. 3.6 V is the top of the TCAN330G’s operating range. |
-| 3.3 V present, VBATT absent | The RP2350 runs and answers CAN. The bridge’s logic pins are rated to 6 V whatever its supply. ARM should be refused because the driver cannot answer SPI; confirm that on the bench. |
-| VBATT present, 3.3 V absent | R9 holds the bridge asleep. The divider presents 1.10 V behind 2.9 kΩ to the unpowered GP29, so about 0.2 mA flows into that pin’s protection network. Check the pin and rail voltages on the bench. |
-| 3.3 V switched on with no ramp | About 33 µF nominal is uncharged (C23, C5, C7 and seventeen 100 nF). On a shared rail with capacitance C, charge sharing pulls the rail to 3.3 V × C / (C + 33 µF) before the regulator responds. With 100 µF that is 2.5 V, below every reset threshold on the rail. |
-| Short or latch-up on this board’s 3.3 V | Nothing on the board limits it, so it loads the shared rail. The watchdog cannot clear a latch-up. Only removing 3.3 V can. |
-| CAN with this board unpowered | The transceiver’s bus and logic pins are high impedance, with microamperes of leakage. |
-| CAN with the RP2350 in reset or hung | R5 holds TXD recessive in reset. If TXD sticks low, the transceiver releases the bus after 1.2 to 3.8 ms. The watchdog resets a hung processor within 1.6 s ±10 %. |
-| CAN_H or CAN_L shorted to VBATT or ground | Within the transceiver’s ±14 V fault rating on a 2S bus. |
-| CAN errors | can2040 does not send error frames and has no error-passive or bus-off state. The application transmits only in reply to a command addressed to its node. |
-| Commands stop for 250 ms, or any reset | The rotor coasts and the fault latches. The firmware accepts ARM only with the shaft stopped, which takes about 5 s from 3000 rpm by the catalog friction terms. The wheel’s 0.248 mN·m·s then passes to the spacecraft, 2.9 °/s about the largest-inertia axis. Hall calibration and gains are held in RAM and must be sent again after a reset. |
+| 1 | VBATT, switched 2S |
+| 2 | GND |
+| 3 | CAN_H |
+| 4 | GND |
+| 5 | 3.3 V |
+| 6 | CAN_L |
 
-The last row is the largest consequence of any bus event for attitude control, and it is a firmware property. A flight image needs stored calibration and the ability to take over a spinning rotor.
+J3 is the motor ribbon.
 
-These cases put the following on the EPS and harness.
-
-- **VBATT:** 2S only, and never above 12 V at J2.1. The switch must ramp its output or tolerate the charging pulse without latching off, and it must conduct in reverse while on.
-- **3.3 V:** 3.2 to 3.6 V at J2.5 under load. Against a 3.30 V nominal that leaves 0.11 V for regulator tolerance, harness drop and ripple before reset release is at risk, which is why this board has no series filter on the rail. If the rail is switched per node, ramp it. If it is shared, give each node its own current limit so that a fault here does not take the other loads down.
-- **Polarity and pinout:** nothing but the connector key and a continuity check stops a reversed or Mk 1.0 harness.
-
-[TI DRV8311-Q1, SLVSK12, §6.1, §6.3, protection-circuit characteristics and §7.3.11.1](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf) · [TI TCAN33x, SLLSEQ7F, §5.3, switching characteristics and §6.3.4](https://www.ti.com/lit/ds/symlink/tcan330g.pdf) · [TI TPS3435-Q1](https://www.ti.com/lit/ds/symlink/tps3435-q1.pdf) · [Firmware fault handling](firmware/src/drive.c)
-
-**Input filter.** Mk 1.1 has none, and this estimate does not show that the board needs one. The bridge draws its supply current as pulses no taller than the phase peak current. A rectangular pulse train of height I has an AC component of at most I/2 rms, so the bound is 0.20 A rms at the winding’s 0.39 A thermal limit and 0.05 A rms at the present 0.10 A firmware limit. That current divides between C24 and the harness. The harness is assumed to be 0.30 m of 26 AWG twisted pair, and the EPS switch plus battery is assumed to be 0.15 Ω; neither has been defined.
-
-| At 0.39 A phase peak | No filter (Mk 1.1) | 3.3 µH in series |
-| --- | ---: | ---: |
-| Share of ripple current in the harness, 40 / 80 kHz | 55 % / 37 % | 23 % / 7 % |
-| Ripple current in the harness, upper bound | 107 / 71 mA rms | 45 / 15 mA rms |
-| Ripple on the bridge supply, upper bound | 29 / 22 mV rms | 45 / 27 mV rms |
-| Peak charging current at a hard switch-on from 0 V | 19 A | 10 A |
-| Peak bridge supply at that switch-on | 8.4 V | 9.1 V, or 10.1 V from a stiff bench supply |
-| Added DC drop at 0.39 A / 1.2 A | none | 55 / 168 mV |
-
-Without a filter the supply network has no resonance, because C24’s ESR damps the harness inductance. The ripple at the bridge is tens of millivolts and the bridge does not care. Up to about 0.1 A rms at 40 to 80 kHz flows on the harness, which across the assumed 0.15 Ω source is at most 16 mV rms at the EPS. With 3.3 µH the largest source impedance seen by the bridge is 0.5 Ω near 14 kHz. A drive that holds constant power presents an incremental input resistance of magnitude V²/P, about 15 Ω at 6.0 V and 2.3 W, so the filter would not destabilise the current loop by that criterion.
-
-The estimate cannot say whether that harness current, or the much faster edge currents it leaves out, disturbs a magnetometer or a radio. No conducted-emission limit has been set for Bleps. Measure the VBATT harness current with a current probe at full phase current on the first board, and scope the bridge supply at TP1. If a limit is set and Mk 1.1 misses it, fit the series inductor at the EPS switch output. The harness is a series circuit, so an inductor at either end reduces its ripple current equally, and the EPS card has room. The 3.3 µH part already used as L1 is rated for 2.4 A saturation and 0.14 Ω. On this board the component side has no free position. The motor face has about 4 × 2 mm of open copper at the north edge beside J2, under the rear artwork, and using it means cutting the L4 pour away from the J2.1 vias. That is a new revision and has not been routed. C24’s 100 mΩ is the maximum ESR at 100 kHz on KEMET’s T521B226M025ATE100 data sheet. [Reproduce the estimate](review/input_filter.py) · [Abracon AOTA-B201610S3R3-101-T](https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf)
-
-## PCB construction and assembly
-
-All 70 populated components mount on the shaft-facing side. The motor-facing side carries the bare Tag-Connect pogo contacts, the watchdog service jumper, three supply test pads (VM, GND and 3V3, in a row under J2) and four unfitted option footprints: R24 under J2 and C36 to C38 under J3. J2 supplies 2S VBATT and 3.3 V. C24 provides 22 µF nominal on the bridge supply and C23 provides 22 µF nominal on the logic input. The motor bridge keeps its local VM ceramic and the RP2350A keeps its core regulator, inductor and bypass capacitors.
-
-The project uses the 1.6 mm JLC06161H-2116A build with ENIG, 35 µm nominal outer copper and 15.2 µm inner copper. From L1 down, the dielectrics are 0.1164, 0.1300, 0.9328, 0.1300 and 0.1164 mm. The central dielectric consists of 0.1164 mm of 2116 prepreg, a 0.7000 mm core and a second 0.1164 mm prepreg. Select this exact stackup when ordering. JLCPCB’s impedance page listed JLC06161H-2116A with these layers when read on 2026-11-30, with εr 4.16 for 2116 prepreg and 4.6 for core; the listed thicknesses sum to 1.556 mm. JLCPCB’s “No requirement” six-layer build is different. It puts 0.55 mm cores between L2 and L3 and between L4 and L5, and 0.1164 mm of prepreg between L3 and L4. On that build L3 would lie closest to the L4 supply pours instead of the L2 ground, and the return paths described below would not hold. [JLCPCB stackups](https://jlcpcb.com/impedance)
-
-| Layer | Function |
+| Contact | Signal |
 | --- | --- |
-| L1 / F.Cu | Components, motor bridge, Kelvin pickups, CAN pair and local ground copper |
-| L2 / In1.Cu | Ground reference for L1 and L3 |
-| L3 / In2.Cu | Signals, including filtered phase-current feedback |
-| L4 / In3.Cu | VBATT and 3.3 V pours, the RP2350A core supply, and the 0.20 mm VBATT feed to the bus-voltage divider |
-| L5 / In4.Cu | Ground reference for L6 |
-| L6 / B.Cu | Motor and digital routes, ground copper and programming contacts |
+| 1, 2, 3 | Phase C, phase B, phase A |
+| 4 | GND |
+| 5 | Hall supply, 3.3 V |
+| 6, 7, 8 | Hall C, Hall B, Hall A |
 
-Both primary ground planes form single connected copper regions. Signal tracks are restricted to L1, L3 and L6. The L2 void follows the RP2350A LX switch land and track between U1 and L1. This keeps switching-node capacitance local and leaves a continuous motor-side ground reference on L5. [RP2350 datasheet, §6.3.8.1](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf)
+Mk 1.0 had J2 contacts 4 and 5 the other way round. A Mk 1.0 harness must not be used on this board.
 
-In the Mk 1.0 geometric width check on the refilled L4 copper with drill holes subtracted, a continuous 1.11 mm corridor reached the motor bridge from J2, 1.22 mm reached the bulk capacitor C24, and the 3.3 V path to the MCU feed admitted 0.58 mm. These are bottleneck widths around antipads in the actual pours. That check has not been repeated for Mk 1.1. A separate erosion test shrinks the refilled L4 copper until two chosen points separate. From the J2.1 vias it gives 1.20 mm to the bridge VM via at (105.50, 103.54) mm and 0.94 mm to the C24 via at (112.15, 100.90) mm, on Mk 1.0 and on Mk 1.1 after the return-via work. From the C23 via to the MCU feed via at (90.80, 103.24) mm the 3.3 V pour gives 0.58 mm on Mk 1.0 and 0.54 mm on Mk 1.1; the return-via work did not change it. KiCad stores each filled pour with zero-width slits joining its holes to its outline. The test removes them first, because erosion otherwise opens the slits into cuts that are not in the copper. The L4 VBATT pour under U7 is the only copper joining J2 and C24 to the bridge supply pins, because the component-side VBATT pour is split by U7. Keep that corridor clear. In Mk 1.1, J2.5 takes the spacecraft’s 3.3 V supply into one via inside the pad at (100.00, 88.55) mm and one at the pad’s inner end at (100.00, 90.42) mm, and a 0.23 mm trace continues to C23 and its via. The two vias beside J2.4 now tie that contact to ground. All four high-gain shunt inputs stay on L1. The filtered ADC lines on L3 reference the same L2 ground as their L1 launches. The nearest ground-via distances at the ADC and filter ends are 0.59/0.63 mm on channel A and 0.60/1.09 mm on channel B, center to center. [Filled power and ground planes](review/Finertia-planes.png) · [Current-signal returns](review/Finertia-current-returns.png)
+## Supply requirements
 
-The default signal via uses a 0.20 mm hole in a 0.45 mm land. The motor-power preset uses 0.30 / 0.60 mm. The sizes are through-drilled, tented on both faces. Mk 1.1 also places vias inside pads at J2.5, R23.1, R9.2, U4.5, TP1 to TP3, J3.6 to J3.8 (the same vias serve C36 to C38 on the motor face) and U7’s thermal pad. The DRV_WAKE via at (108.75, 99.37) mm overlaps a quarter of its area with R9.1, and about twenty other vias touch a pad edge by a few percent of their area. These need epoxy-filled and capped vias so solder does not wick into the holes. JLCPCB’s capability and via-covering pages, read on 2026-11-27, state that this process is the default, at no charge, for boards of six layers and above, and that filled holes should not exceed 0.5 mm. Confirm the order shows it. [JLCPCB via covering](https://jlcpcb.com/help/article/pcb-via-covering) · [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) JLCPCB’s multilayer table lists a surcharge for 0.10 or 0.15 mm holes, and for 0.20 or 0.25 mm holes with lands below 0.45 mm. The selected sizes clear those thresholds. A 0.30 mm hole in a 0.50 mm land also meets the board’s 0.10 mm annular-ring rule. [JLCPCB capabilities](https://jlcpcb.com/capabilities/Capabilities?type=1) · [JLCPCB via pricing options](https://cart.jlcpcb.com/quote?stencilLayer=6)
+The board has nothing in series with either supply: no fuse, current limit, soft start or reverse-polarity protection. The vehicle has to provide those.
 
-**Conductor widths.** The narrowest tracks are the 0.115 mm CAN pair and the 0.13 mm signal tracks, with 0.13 mm clearance. JLCPCB lists 0.09 / 0.09 mm track and spacing for 1 oz multilayer boards (capabilities page, read 2026-11-30). Motor current flows in 0.30 mm phase tracks on L1 and L6, which narrow to 0.18 to 0.23 mm for at most 1.4 mm where they leave U7’s 0.20 mm pads. VBATT reaches U7.7 through two 0.23 mm tracks under 2 mm long and reaches the bridge through the L4 pour, which is 15.2 µm thick and 1.20 mm wide at its narrowest. The 0.15 mm tracks on the phase nets are the Kelvin pickups to U8 and U9 and carry no load current. The 0.20 mm VBATT track on L4 feeds only the bus-voltage divider, at 0.33 mA.
+- VBATT must come from a 2S pack and stay below 12 V at J2. Its switch must conduct in both directions while on, because braking returns energy to the bus.
+- The 3.3 V rail must hold 3.2 to 3.6 V at J2 and should be current-limited for this node.
 
-IPC-2221’s chart formula, I = k·ΔT^0.44·A^0.725 with A in square mils and k = 0.048 for outer layers or 0.024 for inner layers, gives these estimates for a long isolated conductor in air.
+The reasoning is in [Spacecraft bus interface](DESIGN.md#spacecraft-bus-interface).
 
-| Conductor | Current for 10 °C rise | Rise at 0.36 A | Rise at 1.2 A |
-| --- | --- | --- | --- |
-| 0.30 mm track, 35 µm, outer | 1.0 A | 1 °C | 15 °C |
-| 0.18 mm neck at U7, 35 µm, outer | 0.69 A | 2 °C | 35 °C |
-| 1.20 mm neck in the L4 pour, 15.2 µm, inner | 0.75 A | 2 °C | 29 °C |
+## Building it
 
-0.36 A is the winding’s catalog thermal current and 1.2 A is the stalled current on a full bus. The necks are 1 to 2 mm long and end in pads and pours, so they will run cooler than the formula’s long conductor. The formula does not model vacuum, and none of this has been measured on the board.
+Order bare boards from [the Mk 1.1 Gerber archive](fabrication/Finertia-Mk1.1-Gerbers-and-drill.zip): six layers, 1.6 mm, JLCPCB stackup JLC06161H-2116A, ENIG, epoxy-filled and capped vias. No bottom stencil is needed.
 
-For the LumenPnP, the smallest passives are 0402 imperial and the new transceiver has 0.65 mm lead pitch. TI supplies TCAN330GDCNT on 8 mm tape at 4 mm pocket pitch. Opulo lists 0402 and 0.40 mm minimum lead pitch for v3 and v4. Pick the two R1/R2 pull-ups from the same 10 kΩ 0402 feeder as R5. Set the pickup nozzle and bottom-vision profile on a sample from the actual reel, and verify pin 1 against the assembly view. Mk 1.1 carries three 0.5 mm copper fiducials with 1 mm mask openings at (87.55, 91.65), (103.60, 87.55) and (108.40, 112.35) mm. No larger bare area exists on the component side. Check that the placement camera finds them reliably. If it does not, add three widely spaced 1 mm copper fiducials with 2 mm mask openings on the assembly panel rails, or use a registered fixture with verified board registration. D1 is a SOD-523 package, 1.2 × 0.8 mm. [Opulo assembly guidance](https://docs.opulo.io/guides/design-for-lumenpnp/) · [TI device and tape drawing](https://www.ti.com/lit/ds/symlink/tcan330g.pdf)
+Order parts from [the bill of materials](fabrication/Finertia-Mk1.1-BOM.csv), which lists the fitted parts by manufacturer part number.
 
-From the board directory, this exports the 70 top-side placements in KiCad’s ASCII .pos format for OpenPnP. Generate the file from the same revision used for the fabrication drawings.
+Stake J2 to the board with epoxy before its first mating. Its solder joints are the only thing holding it. See [J2 retention](DESIGN.md#mechanical-and-harness-interface).
 
-```sh
-kicad-cli pcb export pos --side front --smd-only --exclude-dnp --units mm --format ascii -o Finertia-top.pos Rotor.kicad_pcb
-```
+Then follow [Build and program](firmware/PROGRAMMING.md) and the [bench bring-up plan](DESIGN.md#bench-bring-up). The control scheme and CAN commands are in [Motor control and CAN](firmware/CONTROL.md).
 
-The rear legend clears the Tag-Connect pattern, the watchdog jumper and its WD label. The three guide holes maintain at least 0.277 mm nominal clearance to front copper. Each of the two watchdog lands measures 0.55 × 0.75 mm, with a 0.25 mm gap. The WD legend is condensed to keep the board’s nominal 1.0 mm text height. Program and remove the temporary solder bridge before mounting the controller.
+## Files
 
-Install the KiCad 10 standard 3D model libraries for the native viewer. The project includes additional models for the Faulhaber motor, spacers, Gecko and custom packages. The Gecko model represents the unmated connector envelope. The standalone assembly STEP includes the populated PCB, spacers and motor.
-
-## Copper and placement
-
-U7 is the DRV8311P-Q1 bridge. U8 and U9 are the INA241A3-Q1 phase-current amplifiers. J1 is SWD, J2 is the harness and J3 is the motor ribbon. The reference numbers run from 1 within each part prefix. [Reference conversion table](review/Finertia-reference-map.csv) · [Component-side placement](review/Finertia-placement.png)
-
-The routing review compares all 50 routed nets with revision `1a80902`. Lengths are planar track totals. The switching-copper comparison counts same-layer runs within a 0.50 mm edge gap and 15° of parallel. The reference-plane check projects signal centerlines onto L2 or L5 and excludes their own via clearances. [Per-net routing comparison](review/Finertia-routing-comparison.csv)
-
-The two-terminal 0.050 Ω WSL0603 shunts each have separate motor-current and sense paths. Mk 1.1 changed only the resistance value, so the routing below is unchanged. Motor current enters and leaves on the wide copper. Each 0.15 mm sense lead contacts an inside corner of its own termination and continues on L1 to its INA241 input. R20 sits directly over U8. Moving it there reduced each phase-A sense lead from 2.396 to 1.856 mm and increased the U7-to-shunt force path from 9.17 to 13.04 copper squares. The A− lead clears the annulus of the separate motor-current via by 0.195 mm. The dimensions below are nominal CAD centerlines. The exposed length excludes the portions under the shunt and amplifier lands. [Kelvin detail](review/Finertia-Kelvin-routing.png) · [TI INA241 layout](https://www.ti.com/lit/ds/symlink/ina241a-q1.pdf) · [Vishay WSL shunts](https://www.vishay.com/docs/30100/wsl.pdf)
-
-| Channel | IN+ | IN− | Each pickup to input-pad center | Exposed length difference |
-| --- | --- | --- | ---: | ---: |
-| Phase A | R20.1 → U8.8 | R20.2 → U8.1 | 1.856 mm | 0.000 mm |
-| Phase B | R21.1 → U9.8 | R21.2 → U9.1 | 1.908 mm | <0.001 mm |
-
-The OUTA route leaves U7 at 0.30 mm, narrows to 0.19 mm between neighboring lands and returns to 0.30 mm at R20. The OUTB escape widens from 0.18 to 0.30 mm. C25.1 reaches its VM via through a straight 0.70 mm long, 0.42 mm wide connection. The charge-pump capacitor C27 and VM bypass C25 stay on the component side beside U7. For the two precision channels, GP26 and GP27 each have a local ADC filter capacitor. The integrated phase-C monitor also connects to GP28. Offset, PWM settling and current-sampling accuracy still require bench measurement. [TI DRV8311-Q1 layout guidance](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf)
-
-Hall C leaves J3.6 on L1, then uses L3 to cross the L6 motor-phase route with L5 ground between them. This removes the previous 1.35 mm same-layer parallel run within 0.50 mm of phase C. The minimum same-layer copper separation increased from 0.145 to 0.325 mm, including via lands. The nearest ground stitches to the connector-side and added Hall vias are 0.63 and 1.13 mm away, center to center. The filtered phase-B current signal now runs parallel to the MRAM clock for 0.46 mm within a 0.50 mm edge gap. During bring-up, scope Hall C at U1.16 and check for extra edges during drive and braking. [Hall C routing comparison](review/Finertia-Hall-C-routing.png)
-
-The CAN bus pair runs from J2.3/J2.6 to U4.7/U4.6 entirely on L1 over L2 ground. Both the straight and diagonal coupled sections use 0.115 mm conductors with a 0.395 mm edge gap. The nominal setback to the L1 ground pour is 0.40 mm. The connector contacts set the wider spacing at the harness end. A 2-D quasi-static model predicts about 119 Ω for the uniform section, using the 2116 prepreg thickness, εr = 4.16 and JLCPCB’s published etch and soldermask assumptions. Pads, tolerance and the contact breakouts affect the assembled path. Use a 120 Ω twisted-pair harness with termination at the two physical bus ends. [Reproduce the cross-section estimate](review/can_impedance.py) · [JLCPCB calculator parameters](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator) · [TI TCAN330G](https://www.ti.com/lit/ds/symlink/tcan330g.pdf)
-
-TraceMaker 0.12.1 routed the local U4 CAN-TX pull-up and U6 watchdog-enable pull-up branches. Together these use eight component-side segments and zero vias. The CAN-TX route goes from U4.1 to R5.2. The watchdog route goes from U6.6 to R8.2. For repeat trials, all other copper was locked, and the plane layers were excluded. On the four longer housekeeping nets, the selected-net trials left all six requested connections open. The committed longer routes use fixed pin escapes and grid-based search, followed by KiCad geometry and connectivity checks. [CAN and watchdog close-up](review/Finertia-CAN-watchdog.png) · [TraceMaker routing implementation](https://dingooz.github.io/TraceMaker/dev/05-routing/)
-
-The RP2350A buck regulator uses the marked Abracon 3.3 µH inductor. Its marked terminal faces VCORE, matching Raspberry Pi’s RP2350A Minimal R4 placement. C5 and C6 sit between U1 and L1 with their ground lands 0.85 mm apart. Their switching current returns directly to U1.47 on top copper. This copper connects to the ground plane through two adjacent vias spaced 0.66 mm apart. C7 has a separate 0.71 mm ground connection to its own via. The feedback trace starts at C6’s output land. The 2.55 mm R4-to-C7 filtered supply stays on top, clear of the LX opening in L2. Its closest copper edge is 0.30 mm from LX. The LX path measures 4.17 mm from pad center to pad center. [Regulator layout comparison](review/Finertia-core-regulator.png) · [RP2350 datasheet, §6.3.8](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · [RP2350 hardware design guide](https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008280-DS-2-hardware-design-with-rp2350.pdf) · [Abracon package drawing](https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf#page=4)
-
-C5 and C6 use the 4.7 µF Murata part fitted on Raspberry Pi’s Minimal R4. Their copper lands measure 0.45 × 0.55 mm with a 0.50 mm gap. At 25 °C and 10 mV RMS, Murata’s typical model gives 1.53 µF at 3.3 V and 3.28 µF at 1.1 V. On first hardware, probe directly across C6 with a ground spring. Record core startup, steady ripple, and overshoot and undershoot when the MCU enters and exits a heavy load, at the intended supply and temperature limits. Check the southwest M2 fastener and spacer against L1 during assembly. [Murata land dimensions, table 2](https://www.icbanq.com/icdownload/V2_DATA/ICBShop/Board/Murata/GRM155R60J475ME47-01A.pdf#page=26) · [Murata DC-bias model](https://ds.murata.com/simsurfing/mlcc.html?partnumbers=%5B%22GRM155R60J475ME47%22%5D&oripartnumbers=%5B%22GRM155R60J475ME47D%22%5D&lcid=en-us)
-
-The pin numbers above the MCU sheet’s capacitor banks identify the intended bypass. All twelve assigned supply capacitors connect locally to U1. C11 and C12 share a ground via between the two parts. C18 uses the same 4.7 µF 0402 part as C6. [RP2350 hardware design guide](https://datasheets.raspberrypi.com/rp2350/hardware-design-with-rp2350.pdf)
-
-| RP2350A supply | Pin → bypass capacitor, center spacing |
+| Path | Contents |
 | --- | --- |
-| IOVDD | 1 → C8 (2.20 mm), 11 → C9 (2.56 mm), 20 → C10 (1.64 mm) |
-| IOVDD | 30 → C11 (2.46 mm), 38 → C12 (3.13 mm), 45 → C13 (4.27 mm) and adjacent C14 (2.53 mm) |
-| ADC, OTP and QSPI | 44 → C14 (2.88 mm), 53 → C15 (2.55 mm), 54 → C16 (3.47 mm) |
-| DVDD | 6 → C17 (1.99 mm), 23 → C18 (1.88 mm), 39 → C19 (1.65 mm) |
+| [Rotor.kicad_pro](Rotor.kicad_pro) | KiCad 10 project. Four sheets: harness, CAN and housekeeping, motor control, three-phase bridge |
+| [Schematic PDF](review/Reaction-Wheel-Controller-schematic.pdf) | The same four sheets, for reading without KiCad |
+| [DESIGN.md](DESIGN.md) | The design record: revision notes, interface analysis, layout decisions, calculations and sources |
+| `fabrication/` | Gerber archives and the bill of materials |
+| `firmware/` | Bench firmware, the MRAM programmer and their guides |
+| `review/` | Renders, routing figures and check reports |
+| `artwork/` | The rear legend artwork and the script that applies it |
 
-### Return paths
+## Open items
 
-Every signal layer has a ground plane one dielectric away. L1 and L3 both reference L2, and L6 references L5. A via between L1 and L3 keeps the same reference plane. A via to L6 moves the return current from L2 to L5, and that current needs a ground via nearby to cross between the planes.
-
-On Mk 1.0, and on Mk 1.1 before this work, 73 of the 111 signal vias changed reference in this way. The nearest ground via was within 1.0 mm for 30 of them, the median distance was 1.14 mm and the largest was 3.33 mm. The bridge SPI and control vias beside U7 were the weakest group, at 1.6 to 2.4 mm. Mk 1.1 now has 110 signal vias, and 71 of them change reference. A ground via lies within 1.0 mm of 43 of the 71 and within 1.5 mm of 60. Six are more than 2.0 mm from one. The median is 0.94 mm and the largest distance is 2.44 mm, at the HALL_RAW_A via at (100.33, 104.31) mm. Distances are center to center. The phase-current signals, the QSPI clock and data lines and the crystal stay on L1 and L3 and never change reference.
-
-| Via | Position (mm) | Nearest ground via before (mm) | Now (mm) |
-| --- | --- | --- | --- |
-| DRV_SCLK at U7.23 | (107.32, 99.91) | 2.40 | 0.98 |
-| DRV_SDI at U7.22 | (107.52, 99.33), moved from (107.77, 99.32) | 2.33 | 0.59 |
-| DRV_SDO at U7.21 | (108.19, 99.91) | 2.15 | L3 to L1, no reference change |
-| DRV_SDO, L3 to L6 near U3 | (105.42, 98.77) | 1.77 | Via removed |
-| DRV_SDO, L3 to L6 under U4 | (105.62, 94.78) | 1.26 | 0.99 |
-| DRV_SDO, L6 to L3 under U4 | (105.42, 96.21) | 0.73 | 0.73 |
-| DRV_CS_N at U7.20 | (108.82, 99.98) | 1.69 | 0.84 |
-| DRV_CS_N, L3 to L6 | (108.99, 97.40) | 1.76 | 0.71 |
-| DRV_SYNC at U7.19 | (109.48, 100.33) | 1.62 | 0.63 |
-| DRV_WAKE at R9.1 | (108.75, 99.37), moved from (108.53, 99.42) | 1.63 | 0.64 |
-| DRV_FAULT_N below J2 | (100.62, 94.32) | 3.18 | 0.62 |
-
-Three ground vias serve the driver. One at (108.11, 99.32) mm sits in the middle of the five pin vias above U7; the DRV_SDI and DRV_WAKE vias moved apart to admit it. One at (109.62, 99.72) mm sits between the DRV_CS_N and DRV_SYNC vias. One sits in R9’s ground pad at (109.06, 98.11) mm, beside the DRV_CS_N change from L3 to L6. HALL_C on L3 now steps north-east past R9, and DRV_SYNC, DRV_CS_N, DRV_WAKE and DRV_SDI were re-laid on L6 around the new vias. A fourth ground via at (100.00, 94.33) mm sits on the ground trace from J2.2 to C23, beside the DRV_FAULT_N via; DRV_SDO on L3 now drops between that via and the HALL_RAW_B via. Five more went into sites that needed no track changes, at (92.51, 90.72), (92.15, 91.55), (94.81, 91.38), (97.03, 108.32) and (111.07, 94.49) mm. The L4 corridor widths are the same before and after.
-
-DRV_SDO used to change reference four times between the RP2350A and the driver: to L6 under U4 to cross HALL_C, back to L3 to cross DRV_SCLK, to L6 again near U3, and up to L1 at U7.21. It now stays on L3 from the HALL_C crossing to the pin via, along the path the L6 track used under U7’s pin row, and that pin via joins L3 to L1 over the same L2 ground. The two vias of the remaining 1.45 mm L6 hop under U4 have ground vias at 0.99 and 0.73 mm. The first is new and sits in U4.5, the transceiver’s SHDN pad, which is tied to ground. The existing ground via above that pad moved 0.042 mm north to keep 0.25 mm between the two holes.
-
-The hop under U4 cannot be removed on this placement. DRV_SDO has to cross HALL_C to reach U7, and one of the two must leave L3 to do it. Giving the hop to HALL_C instead needs a via, the DRV_SDO track and a second via side by side, 0.84 mm between via centers, and the space under U4 between its pad columns leaves 0.79 mm for via centers. The crossing with DRV_SCLK needs no via on DRV_SDO, because DRV_SCLK is on L6 there.
-
-Twenty-eight vias remain more than 1.0 mm from a ground via.
-
-- **Four feed unfitted option footprints** (C37, C38 and both ends of R24). No signal current flows in those branches.
-- **Three are motor phase vias.** Phase current returns through the other phases.
-- **Two are on the QSPI chip-select net,** at (95.65, 103.97) and (99.36, 104.37) mm. They carry only the branch to pull-up R1. The path from U1.60 to the MRAM runs L1, L3, L1 and keeps L2 as its reference.
-- **Thirteen carry static or slow signals:** RUN_N (four), DRV_FAULT_N (two), DRV_WAKE, the Hall lines (five) and WDI.
-- **Six carry clocked data:** CAN_TX at (95.16, 102.13) mm, 1.55 mm from a ground via; DRV_SYNC at (89.58, 98.17) mm, 1.29 mm; TMP_SDA at (96.44, 100.94) mm, 2.20 mm, and at (100.07, 95.76) mm, 1.43 mm; and CAN_RX at 1.03 and 1.04 mm.
-
-A search around each of those vias covered every position within 1.0 mm, and within 1.4 mm for vias more than 1.45 mm from ground, and allowed nearby tracks to move. For most it found no site that meets the board’s clearances: component pads, the shaft keep-out and other vias surround them, and opening a site would mean moving the RP2350A decoupling capacitors or the Hall filter parts. For four vias carrying static or slow signals it found sites that required bending DRV_SDI, DRV_SDO, DRV_SCLK, DRV_SYNC or TMP_SDA. Those were not taken. For a later revision, keep signals with fast edges on L1 and L3, and place a ground via beside each transition to L6 before routing the signal.
-
-The remaining penalty is modest. Treating a signal via and its return via as a two-wire line across the 1.22 mm between L2 and L5, with a 0.10 mm barrel radius, gives about 0.9 nH of loop inductance at 0.6 mm spacing, 1.1 nH at 1.0 mm, 1.4 nH at 1.8 mm and 1.6 nH at 2.4 mm. This is an estimate, not a measurement. The firmware leaves the RP2350 pads at their reset settings of slow slew and 4 mA drive. Keep those settings on the SPI and synchronisation pins. [RP2350 datasheet, pad control registers](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf)
-
-No signal trace crosses a slot in its reference plane. The only crossing longer than a via antipad is the regulator switch node over the intended opening in L2. Three small component-side ground pour islands, 2.0, 2.0 and 0.3 mm² at C26.2, U3.1 and C25.2, connect through their pad only and have no room for a via. DRV_FAULT_N runs for 8 mm within 1 mm of the top board edge and TMP_SDA for 4 mm near the edge on L6. Both are slow or static signals.
-
-## Bench bring-up
-
-1. **Verify power and recovery.** Before soldering the motor ribbon, confirm which edge of it carries wire 1 by continuity on the motor, since Faulhaber’s drawing gives the order but not the viewing side. J3.1 (phase C) is the pad beside the legend dot. A reversed ribbon puts 3.3 V on the motor’s ground wire and ground on its Hall supply wire. Stake J2 before the first mating (see J2 retention). Before the first mating, check the harness against the Mk 1.1 pinout with a continuity meter, and confirm that VBATT and 3.3 V are isolated from each other and from ground. Apply both rails from current-limited supplies. With the bridge asleep, verify spacecraft 3.3 V at J1.1 and between J3.5 and J3.4, then verify VBATT at C24 or TP1. Read GP29 and check that it equals 0.1304 times the measured bus voltage within about 2 %. Raise the current-limited motor supply slowly toward 15 V with the bridge asleep and confirm that D1 starts to conduct between 12.4 and 14.1 V. Exercise both rail startup orders and loss of each rail. Verify that MCU reset and logic-rail loss pull U7 nSLEEP low and leave the phase outputs high impedance. R9 holds nSLEEP low through 3.3 kΩ. On RP2350 A2 keep the GP21 input buffer disabled when using it as an output and scope nSLEEP through reset. Check the loaded logic rail against the RP2350’s 3.135 V analog-supply minimum. U3 trips at 3.08 V nominal, so a slow sag can cross that supply limit before reset. The threshold has a ±2 % tolerance and 0.9 to 1.5 % hysteresis (TLV803E data sheet SLVSES2J, §7.5), so reset can stay asserted until the rail is back above about 3.19 V. The spacecraft must hold at least 3.2 V at J2.5. Confirm the EPS rail tolerance and shutdown behavior. Probe RUN_N at J1.3 during a slow power ramp and a watchdog reset. Program the bare board through rear J1 before installing the motor. Use a Tag-Connect TC2030-CTX-NL cable with normal Cortex-10 orientation. J1 pins 1–6 are 3.3 V VTref, SWDIO, RUN_N, SWCLK, GND and unused SWO. Bridge the normally open rear JP1 (marked WD) while power is off to inhibit the external watchdog. Clear the bridge and verify JP1 is open before operation. For the running watchdog, provide falling WDI edges within the 1.44 s minimum timeout. Stop servicing WDI and verify the nominal 200 ms reset pulse and return to bridge sleep. [TPS3435-Q1 timing](https://www.ti.com/lit/ds/symlink/tps3435-q1.pdf) · [Tag-Connect cable](https://www.tag-connect.com/product/tc2030-ctx-nl-6-pin-no-legs-cable-with-10-pin-micro-connector-for-cortex-processors) · [Target land pattern](https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf)
-2. **Validate boot with the motor installed.** Fit the image in 512 KiB and put a bootable IMAGE_DEF in the first 4 KiB. A writer running from SRAM can issue WREN (06h), WRITE (02h) and READ (03h) to verify the image. Configure QMI for 03h single-SPI reads with 24-bit addresses. Set a conservative flash clock divider from SRAM before increasing the system clock and follow the RP2350 QMI clock-change sequence. Verify SCK ≤40 MHz, CS high ≥40 ns, setup and hold ≥10 ns, and first CS low ≥400 µs after the MRAM reaches 3.0 V. Exercise cold power-up, brownout and watchdog restart. Measure three-axis field magnitude at the U2 site through one revolution, first unpowered and then under load. Everspin’s read/standby and write absolute maximum is 12,000 A/m, approximately 15.1 mT in air. Confirm margin including probe uncertainty before relying on direct MRAM boot. [RP2350 §5.2.7](https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008373-DS-4-rp2350-datasheet.pdf) · [Everspin tables 6, 12 and 14](https://www.everspin.com/sites/default/files/EST00459_MR2xH40_Datasheet_Rev12.6_08092020.pdf)
-3. **Establish commutation.** Turn the shaft by hand, log all six legal Hall states in both directions, and measure phase order and electrical zero. Estimate rotor angle between Hall edges and define startup and reversal behavior at low speed. Wake U7, wait 3 ms and use SPI mode 1 with parity. Start with 40 kHz center-aligned PWM for the low-inductance winding. Use GP20 as the carrier reference with PWM_OSC_SYNC = 2h. A 64-clock three-duty write at 5 MHz takes 12.8 µs of the 25 µs carrier period. The supplied firmware runs the current loop at 5 kHz, once every eight carrier periods. Scope when the new duties take effect, find a settled interval for both ADC samples, and verify ripple and winding temperature. Sample GP26 and GP27 after PWM common-mode transients settle, account for conversion skew, and reconstruct phase C as −(A+B). Calibrate polarity, zero and gain against independent bidirectional phase-current references before closing the loop. GP28 provides an integrated phase C cross-check when its low-side FET conducts. Enable the integrated amplifier and measure its zero with the rotor stationary and all low-side FETs on. [Faulhaber Hall sequence](https://www.faulhaber.com/fileadmin/Import/Media/AN163_EN.pdf) · [Faulhaber PWM guidance](https://www.faulhaber.com/fileadmin/Import/Media/AN190_EN.pdf#page=3) · [DRV8311-Q1 PWM synchronization, current sensing and tSPI](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf)
-4. **Exercise the vehicle interface.** Drive Classical CAN through PIO on GP2 TX and GP3 RX. Match the vehicle bitrate, terminate the two bus ends, and verify bidirectional traffic, arbitration, bus-off recovery and bridge behavior after command loss. Read TMP100-Q1 at 7-bit I²C address 0x48. Its measurement is local PCB temperature. The motor’s 356 mA DC-equivalent continuous rating assumes 22 °C ambient and the catalog thermal mounting condition. Qualify the phase-current limit from measured winding temperature on the assembled motor. The winding limit is 80 °C. [TCAN330G](https://www.ti.com/product/TCAN330G) · [Faulhaber motor ratings](https://eshop.faulhaber.com/media/0a/d7/d4/1775629787/EN_2610_B_DFF.pdf)
-
-## Slew torque and phase-current sensitivity
-
-The 2 kg Bleps cavity model has a largest principal inertia of 0.00496250 kg·m². From a standstill, one wheel on that axis must exchange 86.6 µN·m·s to reach 1°/s or 173.2 µN·m·s to reach 2°/s. The bare rotor needs speed changes of approximately 1,047 and 2,094 rpm. The table shows the acceleration component of current using the 6 V winding’s catalog torque constant of 8.8 mN·m/A. Add bearing losses, external torque and commutation error as applicable. [Faulhaber 2610 winding data](https://www.faulhaber.com/fileadmin/Import/Media/EN_2610_B_DFF.pdf)
-
-| Time to reach rate | 1°/s, DC equivalent | 2°/s, DC equivalent |
-| --- | ---: | ---: |
-| 0.1 s | 98.4 mA | 196.8 mA |
-| 1 s | 9.84 mA | 19.7 mA |
-| 2 s | 4.92 mA | 9.84 mA |
-
-Faulhaber defines catalog BLDC current as DC-equivalent. For sinusoidal commutation, multiply by about 1.10 for phase peak or 0.78 for phase RMS. With amplitude-invariant Park scaling and zero d-axis current, q-axis current equals phase peak and the modeled torque constant is about 8.0 mN·m/A of q-axis current. The catalog 356 mA continuous rating corresponds to about 392 mA peak and 278 mA RMS. Measure shaft torque against commanded q-axis current and qualify the winding limit under the actual mounting and ambient conditions. The bridge's ampere-scale overcurrent protection protects the power stage. Apply separate phase-current and thermal limits in firmware. [Faulhaber AN183, p. 12](https://www.faulhaber.com/fileadmin/Import/Media/AN183_EN.pdf#page=12) · [Faulhaber AN190, p. 4](https://www.faulhaber.com/fileadmin/Import/Media/AN190_EN.pdf#page=4) · [TI DRV8311-Q1 electrical characteristics](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf)
-
-The earlier 8.2 V simulation was run for the 12 V winding and has not been repeated. From the catalog friction terms, 0.035 mN·m static plus 8.85 × 10⁻⁶ mN·m per rpm, holding 2,094 rpm takes about 0.054 mN·m. That is 6.1 mA DC-equivalent for the 6 V winding, about 6.7 mA sinusoidal phase peak and a 16.7 mV peak signal at the current amplifier. Validate this operating point and the acquisition time on the bench.
-
-The two inline INA241A3-Q1 channels use 0.050 Ω shunts and gain of 50 V/V, giving 2.5 mV/mA about midrail. Each amplifier reads its shunt over a dedicated Kelvin pair. The amplifier’s maximum 10 µV input offset at 25 °C under specified conditions is equivalent to 0.20 mA. At 3.3 V, the ideal 12-bit ADC step is 0.806 mV or 0.32 mA. In torque these equal the Mk 1.0 figures, because the 6 V winding needs twice the current for the same torque. Sweep known currents in both directions, including the 6 mA region, and log both sequential ADC samples, PWM timing, Hall angle, estimated q-axis current, speed and temperature. Check warm offset, noise and ripple at the chosen loop bandwidth during acquisition, steady rotation and reversal. Compare measured error to the allocated pointing and jitter budget. A provisional 10% budget at 6 mA DC-equivalent is about 5.3 µN·m. [TI INA241A-Q1](https://www.ti.com/product/INA241A-Q1) · [RP2350 ADC](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf)
-
-## Motor winding choice
-
-Mk 1.1 uses the **2610T006B, 6 V nominal**, directly from the 2S motor rail. The 2610T012B is the 12 V winding in the same motor family, and Mk 1.0 was sized for it. Both have 7.9 g·cm² rotor inertia. At a given speed they store the same momentum. The 6 V winding gives half the torque per ampere (8.8 versus 17.6 mN·m/A) and half the back-EMF, which is what makes 3000 rpm reachable at the minimum loaded 2S voltage. Its line-to-line inductance is one quarter (0.486 versus 1.945 mH), so PWM ripple current is about four times larger at the same carrier frequency. Copper loss at equal torque is approximately equal because the 6 V winding has 6.97 Ω line-to-line versus 28.2 Ω. [Faulhaber 2610 winding data](https://www.faulhaber.com/fileadmin/Import/Media/EN_2610_B_DFF.pdf)
-
-With gain 50, a 0.050 Ω shunt and a 1.65 V zero-current reference, ±200 mA phase peak reads 1.15 to 2.15 V at the ADC. The ideal rail-to-rail sense span is ±660 mA. The INA241’s output reaches within 0.2 V of its supply at the datasheet limit, which leaves about ±580 mA. The winding’s 356 mA catalog thermal current, about 392 mA phase peak, fits inside that. A stalled rotor on a full bus draws about 8.4 V / 6.97 Ω = 1.2 A line to line. That exceeds the sense range and puts 73 mW into each conducting shunt, against a 0.1 W rating at 70 °C. The bridge’s overcurrent trip is 3.4 A at minimum, so firmware current limiting is the only protection for the winding and the shunts. [TI INA241A-Q1](https://www.ti.com/lit/ds/symlink/ina241a-q1.pdf) · [Vishay WSL](https://www.vishay.com/docs/30100/wsl.pdf)
-
-The firmware has been changed only in its current scale, now 2.5 V/A in `drive.c`. Three settings still assume the 12 V winding. `DRIVE_MAX_PHASE_PEAK_A` is 0.100 A, which now gives half the former torque ceiling. The current-loop gains were tuned for four times the resistance and inductance. The carrier is limited to 20 or 40 kHz, and the lower inductance may call for more; the DRV8311 accepts up to 200 kHz. Retune and requalify these on the bench. [Control implementation](firmware/src/drive.c)
-
-## Speed envelope to 3000 rpm
-
-At 3000 mechanical rpm, the two pole pairs produce 100 Hz electrical and 600 Hall edges/s, with a mean interval of 1.67 ms. The catalog operating data use block commutation. The 6 V winding’s catalog back-EMF constant gives 2.77 V in that convention. Under the sinusoidal model above, the line-to-line peak fundamental is √3 × (2/3) × 0.0080 N·m/A × 314 rad/s, or about 2.90 V. With 3.49 Ω phase-equivalent resistance at 22 °C and linear space-vector PWM, the ideal phase-peak current headroom is about 0.88 A at 8.2 V and 0.51 A at 6.0 V, before harness and bridge drops, winding heating and control margin. The supplied bench firmware reserves a settled all-high interval for two sequential current samples. At a 40 kHz carrier, its duty range of 27–99.5% limits line-to-line peak voltage to 72.5% of the loaded bus. That gives 5.95 V at 8.2 V and 4.35 V at 6.0 V, or about 0.50 A and 0.24 A of ideal phase-peak motoring current at 3000 rpm. All four figures exceed the present current limit, so at this speed the 6 V winding is limited by the current setting and the sense range, not by bus voltage. Measure open-circuit back-EMF versus Hall angle, then map available torque at speed across loaded rail voltage and winding temperature. [Faulhaber 2610 winding data](https://www.faulhaber.com/fileadmin/Import/Media/EN_2610_B_DFF.pdf) · [Faulhaber sinusoidal current and torque convention](https://www.faulhaber.com/fileadmin/Import/Media/AN183_EN.pdf#page=12)
-
-## Energy returned during braking
-
-At 3000 rpm the bare rotor carries 0.248 mN·m·s of angular momentum and 39.0 mJ of kinetic energy. The 4500 rpm point in the plot illustrates energy scaling. C24 provides 22 µF nominal bulk capacitance on the direct VBATT-to-MOTOR_VM path. It can absorb only 3.62 mJ between 8.4 V and the driver’s 20 V recommended operating ceiling. [Faulhaber rotor inertia](https://www.faulhaber.com/fileadmin/Import/Media/EN_2610_B_DFF.pdf) · [DRV8311-Q1 operating range and bulk-capacitance guidance](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf)
-
-**Coasting does not raise the bus.** With the bridge off, the body diodes conduct only when the line-to-line back-EMF peak exceeds the bus voltage plus two diode drops. The 6 V winding produces about 0.97 mV/rpm in the sinusoidal model. Taking 0.7 V per diode, conduction starts near 7,600 rpm on a 6.0 V bus and near 10,000 rpm at 8.4 V. The firmware’s overspeed trip is 5 % above its 3000 rpm ceiling. Coast is therefore a safe response to any fault at the speeds this controller allows.
-
-**Active braking returns energy.** In Faulhaber’s DC-equivalent model the power returned to the bus is E·I − R·I², with E = 2.77 V at 3000 rpm and R = 6.97 Ω. It peaks at E²/4R = 0.28 W near 0.20 A and is zero above 0.40 A, where the winding dissipates everything. A stop from 3000 rpm at 0.1 A takes about 0.28 s, puts about 20 mJ into the winding and returns about 19 mJ. On C24 alone that energy would reach about 43 V. The present firmware requests motoring torque only and coasts to decelerate, so it does not brake. A reaction wheel needs braking torque, and that work is open.
-
-The design intent is that braking energy returns to the 2S bus through the wheel’s EPS switch. At most 0.28 W for a fraction of a second is small against the other loads on the bus. This requires an EPS switch that conducts in reverse while on. Confirm that against the selected part’s datasheet, and test it with a source that can sink current. A bench supply usually cannot.
-
-Mk 1.1 adds two safeguards for the case where the supply path opens during braking. GP29 reads the bridge supply through R22 and R23, so firmware can stop braking and coast when the bus rises. At the maximum returned power, C24 takes about 4 ms to rise from 8.4 V to the clamp voltage, or 20 control periods at 5 kHz. D1 then holds the bridge supply near 13 to 15 V without firmware. Neither replaces the bus as the destination for routine braking.
-
-Begin with high-impedance coast on disable and verify that asserting nSLEEP turns off all bridge FETs. Scope MOTOR_VM at C24 with the intended harness and a source with known reverse-current behavior. Exercise shutdown, watchdog reset and supply interruption during rotation. Increase commanded braking progressively and record phase current, bus voltage, the GP29 reading and stopping torque before testing reversal from 3000 rpm. Open the supply path during braking and confirm that the bus stays below 15 V. Repeat across the EPS supply and protection states. [DRV8311-Q1 sleep mode and phase output states](https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf)
-
-![Calculated bare-rotor energy versus shaft speed, with the nominal energy that C24 alone can absorb from 8.4 V to 20 V.](rotor-energy.svg)
+- Braking and reversal in firmware, with calibration stored in the MRAM.
+- The driver generates PWM in 250 steps at 40 kHz. Compare that against 20 kHz with dither on the bench.
+- Choose the current-sense filter capacitors, C30 and C31, on the bench. The fitted 22 pF does not filter.
+- Measure the magnetic field at the MRAM with the motor fitted.
+- Write a thermal budget and run a vacuum soak.
+- Add bolt-down fixings for J2 in the next revision.

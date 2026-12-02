@@ -774,6 +774,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "RotorBus:VBATT"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBATT"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBATT\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBATT_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBATT_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RotorGecko:G125-MS10605M1R"
 			(pin_names
 				(offset 0.8)
@@ -1240,7 +1379,7 @@
 	)
 	(text "Use 2.5 mm standoffs between the board and the motor shaft face."
 		(exclude_from_sim no)
-		(at 31.75 217.17 0)
+		(at 22.86 209.55 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -1251,7 +1390,7 @@
 	)
 	(text "Finertia"
 		(exclude_from_sim no)
-		(at 215.9 29.21 0)
+		(at 215.9 62.23 0)
 		(effects
 			(font
 				(size 5.7 5.7)
@@ -1262,7 +1401,7 @@
 	)
 	(text "Hall-sensed field-oriented drive for the Faulhaber 2610T006B"
 		(exclude_from_sim no)
-		(at 215.9 41.91 0)
+		(at 215.9 74.93 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1270,12 +1409,12 @@
 		)
 		(uuid "4b1cb7ba-1918-528f-b1b4-a30eacbcca54")
 	)
-	(text "VM clamp for an opened supply path"
+	(text "D1: 13 V clamp for an opened supply path"
 		(exclude_from_sim no)
-		(at 118.11 71.12 0)
+		(at 22.86 148.59 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.25 1.25)
 			)
 			(justify left)
 		)
@@ -1283,7 +1422,7 @@
 	)
 	(text "3.3 V and Classical CAN"
 		(exclude_from_sim no)
-		(at 22.86 91.44 0)
+		(at 22.86 100.33 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -1294,7 +1433,7 @@
 	)
 	(text "Switched 2S VBATT, reverse current allowed"
 		(exclude_from_sim no)
-		(at 22.86 87.63 0)
+		(at 22.86 96.52 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -1314,9 +1453,21 @@
 		)
 		(uuid "a1583255-5ec7-5070-9e6d-0c4dae6f522e")
 	)
+	(text "Clamp, bulk, test pads"
+		(exclude_from_sim no)
+		(at 22.86 143.51 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a70a6ce6-4a02-46e1-81ca-634ed5645f7a")
+	)
 	(text "Assembly fiducials"
 		(exclude_from_sim no)
-		(at 149.86 199.39 0)
+		(at 149.86 191.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1327,7 +1478,7 @@
 	)
 	(text "Vehicle harness"
 		(exclude_from_sim no)
-		(at 22.86 81.28 0)
+		(at 22.86 90.17 0)
 		(effects
 			(font
 				(size 2.05 2.05)
@@ -1339,7 +1490,7 @@
 	)
 	(text "Shaft-face mount"
 		(exclude_from_sim no)
-		(at 31.75 203.2 0)
+		(at 22.86 195.58 0)
 		(effects
 			(font
 				(size 2.1 2.1)
@@ -1385,7 +1536,7 @@
 	)
 	(text "26 × 26 mm flange  •  Ø6.4 mm pilot clearance  •  4 × Ø2.2 mm on Ø30 mm"
 		(exclude_from_sim no)
-		(at 31.75 210.82 0)
+		(at 22.86 203.2 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -1395,28 +1546,26 @@
 		(uuid "f722a0f8-8bb5-553e-9dcf-738e0a563d17")
 	)
 	(junction
-		(at 113.03 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23d2ca41-c5ab-4e29-a904-a8c41a442f6b")
-	)
-	(junction
-		(at 80.01 80.01)
+		(at 45.72 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "257a00fa-e80d-4208-8c36-1ca6eb057db1")
-	)
-	(junction
-		(at 59.69 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94b48cef-231a-51d1-a563-a8f182d3d476")
 	)
 	(junction
 		(at 46.99 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d206110f-cc28-5b78-b010-15db8430c23f")
+	)
+	(wire
+		(pts
+			(xy 38.1 157.48) (xy 38.1 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f9f65b-c836-4d0a-a863-fba2d4fbebab")
 	)
 	(wire
 		(pts
@@ -1430,16 +1579,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 107.95) (xy 266.7 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "034728c8-df2e-58fe-8fe3-51e55ba93080")
-	)
-	(wire
-		(pts
 			(xy 242.57 158.75) (xy 266.7 158.75)
 		)
 		(stroke
@@ -1447,16 +1586,6 @@
 			(type default)
 		)
 		(uuid "037e8279-5421-4438-8ba5-a8b6a0797416")
-	)
-	(wire
-		(pts
-			(xy 53.34 57.15) (xy 113.03 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09fab1c8-24ca-5732-88db-ab34c2828bf4")
 	)
 	(wire
 		(pts
@@ -1530,7 +1659,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 77.47) (xy 91.44 81.28)
+			(xy 58.42 157.48) (xy 58.42 170.18)
 		)
 		(stroke
 			(width 0)
@@ -1550,7 +1679,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 90.17) (xy 80.01 95.25)
+			(xy 45.72 167.64) (xy 45.72 170.18)
 		)
 		(stroke
 			(width 0)
@@ -1580,13 +1709,13 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 57.15) (xy 256.54 57.15)
+			(xy 38.1 160.02) (xy 45.72 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "650b0779-d93b-455e-971c-6ce4fd6315d3")
+		(uuid "626840f5-29a3-4bc9-89c5-ee93e7d9fcda")
 	)
 	(wire
 		(pts
@@ -1620,16 +1749,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 125.73) (xy 59.69 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71f8a7a7-5c33-5490-ae4f-22e7b6298dfc")
-	)
-	(wire
-		(pts
 			(xy 134.62 148.59) (xy 166.37 148.59)
 		)
 		(stroke
@@ -1647,16 +1766,6 @@
 			(type default)
 		)
 		(uuid "752d98cd-0ba3-5b5e-9ca3-29ca398fce5e")
-	)
-	(wire
-		(pts
-			(xy 59.69 80.01) (xy 80.01 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "774cfcb6-8740-52d9-aa8e-229c1731bf72")
 	)
 	(wire
 		(pts
@@ -1740,27 +1849,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 57.15) (xy 256.54 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aaf02e67-30a7-5474-a093-02fdd3097c37")
-	)
-	(wire
-		(pts
-			(xy 59.69 80.01) (xy 59.69 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b965a8a0-a182-5088-8dbc-3e8508de949a")
-	)
-	(wire
-		(pts
-			(xy 113.03 57.15) (xy 113.03 62.23)
+			(xy 25.4 157.48) (xy 25.4 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1770,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 69.85) (xy 113.03 72.39)
+			(xy 25.4 167.64) (xy 25.4 170.18)
 		)
 		(stroke
 			(width 0)
@@ -1800,6 +1889,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 115.57) (xy 53.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c99370f6-a5ab-4505-bdb3-8dd87529673d")
+	)
+	(wire
+		(pts
 			(xy 242.57 116.84) (xy 266.7 116.84)
 		)
 		(stroke
@@ -1810,7 +1909,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 80.01) (xy 80.01 85.09)
+			(xy 45.72 160.02) (xy 45.72 162.56)
 		)
 		(stroke
 			(width 0)
@@ -1820,7 +1919,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 125.73) (xy 59.69 125.73)
+			(xy 43.18 125.73) (xy 63.5 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1830,13 +1929,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 115.57) (xy 53.34 57.15)
+			(xy 63.5 125.73) (xy 63.5 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1feda69-88c6-5128-9010-fda5666033a0")
+		(uuid "cd90ce77-c9bb-4ae0-bc9f-ea37f425f4b4")
 	)
 	(wire
 		(pts
@@ -1890,7 +1989,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 80.01) (xy 80.01 77.47)
+			(xy 45.72 160.02) (xy 45.72 157.48)
 		)
 		(stroke
 			(width 0)
@@ -1917,16 +2016,6 @@
 			(type default)
 		)
 		(uuid "feac6c3b-78ce-5c2d-a3d4-48dcb23026eb")
-	)
-	(label "MOTOR_VM"
-		(at 190.5 57.15 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left bottom)
-		)
-		(uuid "aeac2d91-96b8-57d6-a29a-ca95646d488e")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -2004,7 +2093,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 80.01 87.63 0)
+		(at 45.72 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2014,7 +2103,7 @@
 		(dnp no)
 		(uuid "49ae1883-db25-5035-9359-90da6c2d5817")
 		(property "Reference" "C23"
-			(at 82.55 86.36 0)
+			(at 48.26 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2025,7 +2114,7 @@
 			)
 		)
 		(property "Value" "22 µF"
-			(at 82.55 88.392 0)
+			(at 48.26 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2036,7 +2125,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:Murata_GRM21_2012_Reflow"
-			(at 80.01 87.63 0)
+			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2047,7 +2136,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GRM21BR61A226ME44L"
-			(at 80.01 87.63 0)
+			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,7 +2147,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 80.01 87.63 0)
+			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2069,7 +2158,7 @@
 			)
 		)
 		(property "Voltage" "10 V"
-			(at 73.914 87.884 0)
+			(at 39.624 165.354 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2081,7 +2170,7 @@
 			)
 		)
 		(property "MPN" "GRM21BR61A226ME44L"
-			(at 80.01 87.63 0)
+			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2092,7 +2181,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 80.01 87.63 0)
+			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2119,7 +2208,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 172.72 208.28 0)
+		(at 172.72 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2129,7 +2218,7 @@
 		(dnp no)
 		(uuid "4b0173d4-5c6c-474e-8268-05b61b7d1042")
 		(property "Reference" "FID3"
-			(at 172.72 203.2 0)
+			(at 172.72 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2139,7 +2228,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 172.72 205.105 0)
+			(at 172.72 197.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2150,7 +2239,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:Fiducial_0.5mm_Mask1mm_DensityC"
-			(at 172.72 208.28 0)
+			(at 172.72 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2161,7 +2250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 208.28 0)
+			(at 172.72 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2172,7 +2261,7 @@
 			)
 		)
 		(property "Description" "Assembly fiducial, component side"
-			(at 172.72 208.28 0)
+			(at 172.72 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2305,7 +2394,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 81.28 0)
+		(at 58.42 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2315,7 +2404,7 @@
 		(dnp no)
 		(uuid "61479641-697f-4b72-bd46-2638d49fcf99")
 		(property "Reference" "#PWR08"
-			(at 91.44 81.28 0)
+			(at 58.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2326,7 +2415,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 85.09 0)
+			(at 58.42 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2336,7 +2425,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 81.28 0)
+			(at 58.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2347,7 +2436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 81.28 0)
+			(at 58.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2358,7 +2447,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 81.28 0)
+			(at 58.42 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2382,7 +2471,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 162.56 208.28 0)
+		(at 162.56 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2392,7 +2481,7 @@
 		(dnp no)
 		(uuid "85097cc4-5bf4-4d14-a563-83ef8855fc90")
 		(property "Reference" "FID2"
-			(at 162.56 203.2 0)
+			(at 162.56 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2402,7 +2491,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 162.56 205.105 0)
+			(at 162.56 197.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2502,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:Fiducial_0.5mm_Mask1mm_DensityC"
-			(at 162.56 208.28 0)
+			(at 162.56 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2424,7 +2513,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 208.28 0)
+			(at 162.56 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,7 +2524,7 @@
 			)
 		)
 		(property "Description" "Assembly fiducial, component side"
-			(at 162.56 208.28 0)
+			(at 162.56 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2530,7 +2619,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 91.44 77.47 0)
+		(at 58.42 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2540,7 +2629,7 @@
 		(dnp no)
 		(uuid "90fbfbbc-0047-4c8f-b3ca-3b7452f3bd99")
 		(property "Reference" "TP3"
-			(at 93.345 73.406 0)
+			(at 60.325 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2551,7 +2640,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.345 75.184 0)
+			(at 60.325 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2562,7 +2651,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 91.44 77.47 0)
+			(at 58.42 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,7 +2662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 77.47 0)
+			(at 58.42 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,7 +2673,7 @@
 			)
 		)
 		(property "Description" "Bare test pad, motor-facing side"
-			(at 91.44 77.47 0)
+			(at 58.42 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2608,7 +2697,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 152.4 208.28 0)
+		(at 152.4 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2618,7 +2707,7 @@
 		(dnp no)
 		(uuid "9930e53c-ab0b-4b6b-b14c-b5f945f343e6")
 		(property "Reference" "FID1"
-			(at 152.4 203.2 0)
+			(at 152.4 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2628,7 +2717,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 152.4 205.105 0)
+			(at 152.4 197.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2639,7 +2728,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:Fiducial_0.5mm_Mask1mm_DensityC"
-			(at 152.4 208.28 0)
+			(at 152.4 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2650,7 +2739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 208.28 0)
+			(at 152.4 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2661,7 +2750,7 @@
 			)
 		)
 		(property "Description" "Assembly fiducial, component side"
-			(at 152.4 208.28 0)
+			(at 152.4 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2682,7 +2771,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 95.25 0)
+		(at 45.72 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2692,7 +2781,7 @@
 		(dnp no)
 		(uuid "b0a90a46-1ca1-59d1-b8df-5748c980c747")
 		(property "Reference" "#PWR06"
-			(at 80.01 95.25 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +2792,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 99.06 0)
+			(at 45.72 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2713,7 +2802,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 95.25 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 95.25 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2824,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 95.25 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2833,7 +2922,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 80.01 77.47 0)
+		(at 45.72 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2843,7 +2932,7 @@
 		(dnp no)
 		(uuid "d5a4baf8-5245-462e-946d-2f1ff6995949")
 		(property "Reference" "TP2"
-			(at 81.915 73.406 0)
+			(at 47.625 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2854,7 +2943,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 81.915 75.184 0)
+			(at 47.625 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2865,7 +2954,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 80.01 77.47 0)
+			(at 45.72 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2876,7 +2965,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 77.47 0)
+			(at 45.72 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2887,7 +2976,7 @@
 			)
 		)
 		(property "Description" "Bare test pad, motor-facing side"
-			(at 80.01 77.47 0)
+			(at 45.72 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +3000,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 72.39 0)
+		(at 25.4 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2921,7 +3010,7 @@
 		(dnp no)
 		(uuid "d6dee503-511e-4b1c-b8fa-48c29d51b0fe")
 		(property "Reference" "#PWR07"
-			(at 113.03 72.39 0)
+			(at 25.4 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2932,7 +3021,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 76.2 0)
+			(at 25.4 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2942,7 +3031,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 72.39 0)
+			(at 25.4 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2953,7 +3042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 72.39 0)
+			(at 25.4 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2964,7 +3053,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 72.39 0)
+			(at 25.4 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2987,8 +3076,83 @@
 		)
 	)
 	(symbol
+		(lib_id "RotorBus:VBATT")
+		(at 25.4 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc34b2e8-6354-4b0f-a46c-0f5ff953d7c2")
+		(property "Reference" "#PWR010"
+			(at 25.4 149.987 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "VBATT"
+			(at 25.4 153.035 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 25.4 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1501e905-15a1-42cd-89b6-6b627854365e")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
-		(at 113.03 66.04 270)
+		(at 25.4 163.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2998,7 +3162,7 @@
 		(dnp no)
 		(uuid "dd8b03b6-5540-45b0-8342-58f2ff331447")
 		(property "Reference" "D1"
-			(at 115.57 64.77 90)
+			(at 27.94 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3009,7 +3173,7 @@
 			)
 		)
 		(property "Value" "13 V"
-			(at 115.57 67.31 90)
+			(at 27.94 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3020,7 +3184,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:D_SOD-523_DensityC"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +3195,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mm5z2v4t1-d.pdf"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3042,7 +3206,7 @@
 			)
 		)
 		(property "Description" "13 V Zener, clamps VM if braking energy cannot return to the battery"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3053,7 +3217,7 @@
 			)
 		)
 		(property "MPN" "SZMM5Z13VT1G"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3064,7 +3228,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3075,7 +3239,7 @@
 			)
 		)
 		(property "Rating" "500 mW"
-			(at 113.03 66.04 0)
+			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3197,7 +3361,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 59.69 76.2 0)
+		(at 63.5 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3207,7 +3371,7 @@
 		(dnp no)
 		(uuid "edef4651-dbe2-5e23-b2c3-ba6b5015540f")
 		(property "Reference" "#PWR01"
-			(at 59.69 68.707 0)
+			(at 63.5 104.267 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3218,7 +3382,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 59.69 71.755 0)
+			(at 63.5 107.315 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3228,7 +3392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 76.2 0)
+			(at 63.5 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3239,7 +3403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 76.2 0)
+			(at 63.5 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3249,7 +3413,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 76.2 0)
+			(at 63.5 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3265,6 +3429,156 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 38.1 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1be9c1e-0351-43a6-940e-67b1dbbb14e3")
+		(property "Reference" "#PWR011"
+			(at 38.1 149.987 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 38.1 153.035 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "363b38c1-c1fd-43c8-ae02-39962f62e5a7")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RotorBus:VBATT")
+		(at 53.34 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5412e76-e30a-43ca-b82b-8360bbdf9a49")
+		(property "Reference" "#PWR09"
+			(at 53.34 104.267 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+			)
+		)
+		(property "Value" "VBATT"
+			(at 53.34 107.315 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f420e708-1728-4911-8f7b-3bec8524ae1a")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -3559,16 +3873,6 @@
 		(pin "HALL_C" output
 			(at 266.7 170.18 180)
 			(uuid "51f3feb2-c20e-5ce1-ade8-c2c9b33ba77d")
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-				(justify left)
-			)
-		)
-		(pin "MOTOR_VM" input
-			(at 266.7 107.95 180)
-			(uuid "ad31d632-a0a5-5abe-9019-ad564089c4e2")
 			(effects
 				(font
 					(size 1.18 1.18)

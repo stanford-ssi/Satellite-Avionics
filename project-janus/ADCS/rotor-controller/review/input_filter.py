@@ -3,7 +3,7 @@
 
 Analytical estimate only. Nothing here has been measured.
 
-Circuit (MOTOR_VM net of the Mk 1.1 schematic):
+Circuit (VBATT net of the Mk 1.1 schematic, drawn as MOTOR_VM before 2026-12-01):
 
     source --- R_src --- harness (R_h, L_h) --- [optional series L_f, R_f] ---+--- bridge
                                                                               |
@@ -19,7 +19,7 @@ Inputs and where they come from
   R_src    0.15 Ohm (EPS switch plus 2S battery)            ASSUMED: no EPS switch has been chosen
            0.02 Ohm for a stiff bench supply                ASSUMED
   I_pk     phase peak current                               0.10 A firmware limit today, 0.20 A intended,
-                                                            0.39 A winding thermal limit (README)
+                                                            0.39 A winding thermal limit (DESIGN.md)
 
 Ripple bound. The bridge draws its supply current as pulses whose height never exceeds the phase
 peak current I_pk. A rectangular pulse train of height I and duty D has an AC component of
