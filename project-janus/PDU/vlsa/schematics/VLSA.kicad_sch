@@ -4573,7 +4573,7 @@
 		)
 		(uuid "1a6f5ead-462e-4062-9f27-1dc139e08d94")
 	)
-	(hierarchical_label "VBAT_SWD_STAR_TRACKER"
+	(hierarchical_label "VBAT_SWD_PAYLOAD"
 		(shape output)
 		(at 137.16 87.63 0)
 		(effects
@@ -4706,7 +4706,7 @@
 		)
 		(uuid "de349727-8b2c-4080-8c06-16c1ebf3d5f8")
 	)
-	(hierarchical_label "VLSA_STAR_TRACKER_EN"
+	(hierarchical_label "VLSA_PAYLOAD"
 		(shape input)
 		(at 78.74 102.87 180)
 		(effects
@@ -6484,7 +6484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Snapeda:PW0016A-IPC_A"
+		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 227.33 69.85 0)
 			(hide yes)
 			(show_name no)
