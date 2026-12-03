@@ -3014,349 +3014,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RPI_DB:Capacitors | MLCC | M1005/RP-019A1P-0C2GHY"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 2.032 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "4.7u"
-				(at 2.032 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "RPI_COMPILED:generic_capc1005x50"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Capacitors\\MLCC\\M1005\\MURATA_GRM155R60J475ME47D\\datasheets"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Capacitor, MLCC, 4.7uF, 20%, M1005, 6.3V, X5R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "package" "M1005"
-				(at 2.032 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "voltage" "6.3V"
-				(at 2.032 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "dielectric" "X5R"
-				(at 2.032 -3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "tolerance" "20%"
-				(at 2.032 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "part_uid" "RP-019A1P-0C2GHY"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "status" "OK"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "manufacturer" "Murata"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "manufacturer_pn" "GRM155R60J475ME47D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging" "180mm paper taping"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging_qty" "10000"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "lcsc_pn" "C82453"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "temp_coefficient" "X5R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "operating_temp_max" "+85C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "operating_temp_min" "-55C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "material" "Ceramic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "size" "1.0x0.5x0.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "capacitance" "4.7u"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "z_height_nom" "0.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RPI_COMPILED:generic_capc1005x50 RPI_COMPILED:generic_capc1005x50_wide"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Capacitors | MLCC | M1005/RP-019A1P-0C2GHY_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Capacitors | MLCC | M1005/RP-019A1P-0C2GHY_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SSI_Passives:R 33 0402 1% Uniroyal"
 			(pin_numbers
 				(hide yes)
@@ -4008,6 +3665,204 @@
 				)
 			)
 			(symbol "C_10uF_1206_16V_X7R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SSI_Passives_v2:C_4.7uF_0805_25V_X7R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "4.7uF"
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4.7uF 25V X7R 10% 0805 automotive MLCC (bulk)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CGA4J1X7R1E475K125AC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TDK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "25V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "4.7uF CGA4J1X7R1E475K125AC TDK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_4.7uF_0805_25V_X7R_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_4.7uF_0805_25V_X7R_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -6257,9 +6112,9 @@
 		)
 		(uuid "0ad62b07-0eb2-406c-9991-2461bee2b4d5")
 	)
-	(text "Drive this low to disable watchdog,\nright now pull-up to 3v3, so default on\n(lowkirkenuinley could remove this,\nlet it be always on instead)"
+	(text "Drive this low to disable watchdog,\nright now pull-up to 3v3, so default on\n(this is important so that it doesnt\nfuck it up before it finishes booting up)"
 		(exclude_from_sim no)
-		(at 13.208 159.512 0)
+		(at 12.954 160.274 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6546,16 +6401,6 @@
 		)
 		(uuid "a82ccff0-347c-4f9b-9ee8-0929677dd403")
 	)
-	(text "TODO: three watchdogs and poll them in case of radiation single event or latch up?"
-		(exclude_from_sim no)
-		(at 98.044 181.102 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a96f2601-5312-4630-ac0c-983a529d6ff2")
-	)
 	(text "U4 pin 41"
 		(exclude_from_sim no)
 		(at 293.116 23.368 0)
@@ -6628,6 +6473,12 @@
 		(uuid "f7aaaa4c-2459-4b5d-b0b4-5926f9d8372c")
 	)
 	(junction
+		(at 201.93 247.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "024cde3f-53b8-43b0-80ff-fd287c5256dd")
+	)
+	(junction
 		(at 280.67 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6662,12 +6513,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1cc290b1-191f-40d8-b737-b40aaa752a99")
-	)
-	(junction
-		(at 201.93 247.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2309dff6-4ce1-4ab4-b028-6323b34aea8b")
 	)
 	(junction
 		(at 111.76 142.24)
@@ -6862,12 +6707,6 @@
 		(uuid "b776bc82-9eb7-49c2-a77e-88c5f5ba3de7")
 	)
 	(junction
-		(at 201.93 236.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c49c4275-9cb7-40f0-982b-a2b14a95a69b")
-	)
-	(junction
 		(at 369.57 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6992,6 +6831,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd045b08-cf30-48db-a275-fa08a752a7f7")
+	)
+	(junction
+		(at 201.93 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd96c8f5-f538-4c2a-9218-e3b6ee573b93")
 	)
 	(junction
 		(at 196.85 25.4)
@@ -7761,7 +7606,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 236.22) (xy 198.12 236.22)
+			(xy 198.12 236.22) (xy 201.93 236.22)
 		)
 		(stroke
 			(width 0)
@@ -8018,16 +7863,6 @@
 			(type default)
 		)
 		(uuid "59a49491-e46d-4a74-a7f9-8a63b42f500f")
-	)
-	(wire
-		(pts
-			(xy 228.6 243.84) (xy 228.6 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5aa7f8b9-6a1b-4c2c-9bc1-4b5912b14b43")
 	)
 	(wire
 		(pts
@@ -8551,16 +8386,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 247.65) (xy 201.93 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "960478f3-5549-496d-ab65-261a083123f8")
-	)
-	(wire
-		(pts
 			(xy 280.67 121.92) (xy 280.67 123.19)
 		)
 		(stroke
@@ -8568,6 +8393,16 @@
 			(type default)
 		)
 		(uuid "9608883f-eedf-48c6-b8bf-8a633701e7f9")
+	)
+	(wire
+		(pts
+			(xy 201.93 236.22) (xy 213.36 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97017786-feb2-4c2c-8fb9-adeb9d6d70f7")
 	)
 	(wire
 		(pts
@@ -8618,16 +8453,6 @@
 			(type default)
 		)
 		(uuid "9c2930ec-1b5b-4529-bbc7-97db3230600f")
-	)
-	(wire
-		(pts
-			(xy 213.36 256.54) (xy 213.36 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ca70391-03c6-4c7e-a704-9ea03e5b532c")
 	)
 	(wire
 		(pts
@@ -8821,6 +8646,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 251.46) (xy 213.36 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6cbffed-3f15-4df2-8059-ac7dce6d3f27")
+	)
+	(wire
+		(pts
 			(xy 172.72 115.57) (xy 157.48 115.57)
 		)
 		(stroke
@@ -8848,6 +8683,16 @@
 			(type default)
 		)
 		(uuid "b878d67b-da77-4acc-b250-49e1d4c2f718")
+	)
+	(wire
+		(pts
+			(xy 228.6 233.68) (xy 228.6 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b967b057-3c46-44d9-a4f6-31899f2e2629")
 	)
 	(wire
 		(pts
@@ -8998,16 +8843,6 @@
 			(type default)
 		)
 		(uuid "c52c6b8a-b09d-40a4-8158-90a8d712db0d")
-	)
-	(wire
-		(pts
-			(xy 228.6 233.68) (xy 228.6 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c53e83d4-810d-43ec-b501-e909cd2a95b5")
 	)
 	(wire
 		(pts
@@ -9211,6 +9046,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 243.84) (xy 201.93 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2dfbb35-3174-40f2-b47e-615753a5817e")
+	)
+	(wire
+		(pts
 			(xy 172.72 118.11) (xy 157.48 118.11)
 		)
 		(stroke
@@ -9371,16 +9216,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 236.22) (xy 213.36 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5d7b83b-62bc-47a7-a375-da0b16768c03")
-	)
-	(wire
-		(pts
 			(xy 166.37 254) (xy 166.37 255.27)
 		)
 		(stroke
@@ -9461,7 +9296,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 246.38) (xy 213.36 236.22)
+			(xy 213.36 243.84) (xy 213.36 236.22)
 		)
 		(stroke
 			(width 0)
@@ -9608,6 +9443,16 @@
 			(type default)
 		)
 		(uuid "fa409363-9465-4fa9-94b4-bac096b767f3")
+	)
+	(wire
+		(pts
+			(xy 228.6 246.38) (xy 228.6 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fed435dd-060a-4b19-b7bc-f8337741efa7")
 	)
 	(wire
 		(pts
@@ -13762,7 +13607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0201_0603Metric"
 			(at 146.05 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -15229,87 +15074,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 153.67 189.23 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16aedec6-da6e-42a8-99c5-f244a7e25a32")
-		(property "Reference" "R20"
-			(at 155.575 186.0551 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "390"
-			(at 155.575 183.5151 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 191.008 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 153.67 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8ff3ed13-fc13-4e4f-81ea-05cdeadc0879")
-		)
-		(pin "1"
-			(uuid "3e34f3ff-168f-4ebe-97ef-6413f44fdafa")
-		)
-		(instances
-			(project "Master_PDU"
-				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/42f7af02-9d36-4207-8b8b-380f1acd4c94"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 55.88 234.95 180)
 		(unit 1)
@@ -16762,7 +16526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0201_0603Metric"
 			(at 82.55 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -18363,8 +18127,8 @@
 		)
 	)
 	(symbol
-		(lib_id "RPI_DB:Capacitors | MLCC | M1005/RP-019A1P-0C2GHY")
-		(at 213.36 248.92 0)
+		(lib_id "SSI_Passives_v2:C_4.7uF_0805_25V_X7R")
+		(at 213.36 247.65 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18376,29 +18140,29 @@
 		(fields_autoplaced yes)
 		(uuid "4b798a4b-4293-4093-bc77-48f1c7e22f57")
 		(property "Reference" "C14"
-			(at 215.9 255.2701 0)
+			(at 209.55 241.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "4.7u"
-			(at 215.9 252.7301 0)
+			(at 209.55 243.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "RPI_COMPILED:generic_capc1005x50_wide"
-			(at 213.36 248.92 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18408,8 +18172,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Capacitors\\MLCC\\M1005\\MURATA_GRM155R60J475ME47D\\datasheets"
-			(at 213.36 248.92 0)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC"
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18419,8 +18183,8 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 4.7uF, 20%, M1005, 6.3V, X5R"
-			(at 213.36 248.92 0)
+		(property "Description" "4.7uF 25V X7R 10% 0805 automotive MLCC (bulk)"
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18431,51 +18195,51 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 215.9 250.1901 0)
+			(at 209.55 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "voltage" "6.3V"
-			(at 215.9 247.6501 0)
+			(at 209.55 248.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "dielectric" "X5R"
-			(at 215.9 245.1101 0)
+			(at 209.55 251.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "tolerance" "20%"
-			(at 215.9 242.5701 0)
+			(at 209.55 253.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "part_uid" "RP-019A1P-0C2GHY"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18486,7 +18250,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18497,7 +18261,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R60J475ME47D"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18508,7 +18272,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18519,7 +18283,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18530,7 +18294,7 @@
 			)
 		)
 		(property "temp_coefficient" "X5R"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18541,7 +18305,7 @@
 			)
 		)
 		(property "operating_temp_max" "+85C"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18552,7 +18316,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18563,7 +18327,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18574,7 +18338,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18585,7 +18349,7 @@
 			)
 		)
 		(property "capacitance" "4.7u"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18596,7 +18360,62 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 213.36 248.92 0)
+			(at 213.36 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4J1X7R1E475K125AC"
+			(at 213.36 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 213.36 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 213.36 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 213.36 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 213.36 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19061,6 +18880,141 @@
 		)
 	)
 	(symbol
+		(lib_id "SSI_Passives_v2:R_1k_0402_TNPW")
+		(at 153.67 189.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a2a94be-001e-47f3-b088-c5a1d3158c4a")
+		(property "Reference" "R20"
+			(at 153.67 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 153.67 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW04021K00BEED"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TempCo" "25ppm/C"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "130mW"
+			(at 153.67 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da8a3951-2d96-4fa6-b6e4-e4caf62af492")
+		)
+		(pin "2"
+			(uuid "fabbb2e1-24b4-4409-9afc-a86bd5806472")
+		)
+		(instances
+			(project "Master_PDU"
+				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/42f7af02-9d36-4207-8b8b-380f1acd4c94"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 39.37 185.42 0)
 		(unit 1)
@@ -19094,7 +19048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
 			(at 39.37 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -19477,8 +19431,8 @@
 		)
 	)
 	(symbol
-		(lib_id "RPI_DB:Capacitors | MLCC | M1005/RP-019A1P-0C2GHY")
-		(at 228.6 241.3 0)
+		(lib_id "SSI_Passives_v2:C_4.7uF_0805_25V_X7R")
+		(at 228.6 242.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19489,7 +19443,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e746af5-d799-41c4-b6c6-4419157f3afb")
 		(property "Reference" "C15"
-			(at 231.14 234.9499 0)
+			(at 232.41 236.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19500,7 +19454,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 231.14 237.4899 0)
+			(at 232.41 238.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19510,8 +19464,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RPI_COMPILED:generic_capc1005x50"
-			(at 228.6 241.3 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19521,8 +19475,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Capacitors\\MLCC\\M1005\\MURATA_GRM155R60J475ME47D\\datasheets"
-			(at 228.6 241.3 0)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC"
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19532,8 +19486,8 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 4.7uF, 20%, M1005, 6.3V, X5R"
-			(at 228.6 241.3 0)
+		(property "Description" "4.7uF 25V X7R 10% 0805 automotive MLCC (bulk)"
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19544,7 +19498,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 231.14 240.0299 0)
+			(at 232.41 241.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19555,7 +19509,7 @@
 			)
 		)
 		(property "voltage" "6.3V"
-			(at 231.14 242.5699 0)
+			(at 232.41 243.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19566,7 +19520,7 @@
 			)
 		)
 		(property "dielectric" "X5R"
-			(at 231.14 245.1099 0)
+			(at 232.41 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19577,7 +19531,7 @@
 			)
 		)
 		(property "tolerance" "20%"
-			(at 231.14 247.6499 0)
+			(at 232.41 248.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19588,7 +19542,7 @@
 			)
 		)
 		(property "part_uid" "RP-019A1P-0C2GHY"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19599,7 +19553,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19610,7 +19564,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R60J475ME47D"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19621,7 +19575,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19632,7 +19586,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19643,7 +19597,7 @@
 			)
 		)
 		(property "temp_coefficient" "X5R"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19654,7 +19608,7 @@
 			)
 		)
 		(property "operating_temp_max" "+85C"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19665,7 +19619,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19676,7 +19630,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19687,7 +19641,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19698,7 +19652,7 @@
 			)
 		)
 		(property "capacitance" "4.7u"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19709,7 +19663,62 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 228.6 241.3 0)
+			(at 228.6 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4J1X7R1E475K125AC"
+			(at 228.6 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 228.6 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 228.6 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 228.6 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 228.6 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26502,8 +26511,8 @@
 		)
 	)
 	(symbol
-		(lib_id "RPI_DB:Capacitors | MLCC | M1005/RP-019A1P-0C2GHY")
-		(at 201.93 238.76 0)
+		(lib_id "SSI_Passives_v2:C_4.7uF_0805_25V_X7R")
+		(at 201.93 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26514,7 +26523,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2f8ffec-2332-4551-8af2-540bd96269d8")
 		(property "Reference" "C12"
-			(at 204.47 232.4099 0)
+			(at 205.74 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26525,7 +26534,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 204.47 234.9499 0)
+			(at 205.74 236.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26535,8 +26544,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RPI_COMPILED:generic_capc1005x50_wide"
-			(at 201.93 238.76 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26546,8 +26555,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Capacitors\\MLCC\\M1005\\MURATA_GRM155R60J475ME47D\\datasheets"
-			(at 201.93 238.76 0)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC"
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26557,8 +26566,8 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor, MLCC, 4.7uF, 20%, M1005, 6.3V, X5R"
-			(at 201.93 238.76 0)
+		(property "Description" "4.7uF 25V X7R 10% 0805 automotive MLCC (bulk)"
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26569,7 +26578,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 204.47 237.4899 0)
+			(at 205.74 238.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26580,7 +26589,7 @@
 			)
 		)
 		(property "voltage" "6.3V"
-			(at 204.47 240.0299 0)
+			(at 205.74 241.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26591,7 +26600,7 @@
 			)
 		)
 		(property "dielectric" "X5R"
-			(at 204.47 242.5699 0)
+			(at 205.74 243.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26602,7 +26611,7 @@
 			)
 		)
 		(property "tolerance" "20%"
-			(at 204.47 245.1099 0)
+			(at 205.74 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26613,7 +26622,7 @@
 			)
 		)
 		(property "part_uid" "RP-019A1P-0C2GHY"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26624,7 +26633,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26635,7 +26644,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R60J475ME47D"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26646,7 +26655,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26657,7 +26666,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26668,7 +26677,7 @@
 			)
 		)
 		(property "temp_coefficient" "X5R"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26679,7 +26688,7 @@
 			)
 		)
 		(property "operating_temp_max" "+85C"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26690,7 +26699,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26701,7 +26710,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26712,7 +26721,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26723,7 +26732,7 @@
 			)
 		)
 		(property "capacitance" "4.7u"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26734,7 +26743,62 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 201.93 238.76 0)
+			(at 201.93 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4J1X7R1E475K125AC"
+			(at 201.93 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 201.93 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 201.93 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 201.93 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 201.93 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28996,7 +29060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical"
 			(at 346.71 151.13 0)
 			(hide yes)
 			(show_name no)
