@@ -2648,7 +2648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7R0J226M160AE"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CC71E226ME15L"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2659,7 +2659,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X7R 20% 1206 automotive MLCC, soft termination (bulk, 3V3 only)"
+		(property "Description" "Capacitor 22uF 20% 25V X7S 1206 MLCC, Murata GRM31CC71E226ME15L (Flight, CL-000001)"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2681,7 +2681,7 @@
 				)
 			)
 		)
-		(property "MPN" "CGA5L1X7R0J226M160AE"
+		(property "MPN" "GRM31CC71E226ME15L"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2692,7 +2692,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TDK"
+		(property "Manufacturer" "Murata"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2703,7 +2703,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "25V"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2714,7 +2714,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X7S"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2883,7 +2883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2894,7 +2894,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 73.2k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060373K2BEEA (Flight, CL-000001)"
 			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2907,6 +2907,50 @@
 		)
 		(property "Height" ""
 			(at 182.88 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW060373K2BEEA"
+			(at 183.896 103.124 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 183.896 103.124 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 183.896 103.124 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TempCo" "25ppm/C"
+			(at 183.896 103.124 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3052,7 +3096,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 111.76 85.3948 0)
 			(hide yes)
 			(show_name no)
@@ -3063,7 +3107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
 			(at 107.95 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3074,8 +3118,63 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
 			(at 107.95 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71H104KE02D"
+			(at 111.76 85.3948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 111.76 85.3948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 111.76 85.3948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 111.76 85.3948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 111.76 85.3948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,7 +3610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3522,7 +3621,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 22.1k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060322K1BEEA (Flight, CL-000001)"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3535,6 +3634,50 @@
 		)
 		(property "Height" ""
 			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW060322K1BEEA"
+			(at 183.896 110.744 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 183.896 110.744 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 183.896 110.744 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TempCo" "25ppm/C"
+			(at 183.896 110.744 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3609,7 +3752,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 198.12 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3620,7 +3763,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 100k 0.1% 25ppm/C 0603 thin film, Vishay TNPW0603100KBEEA (Flight, CL-000001)"
 			(at 198.12 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3633,6 +3776,50 @@
 		)
 		(property "Height" ""
 			(at 198.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW0603100KBEEA"
+			(at 199.136 84.074 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 199.136 84.074 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 199.136 84.074 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TempCo" "25ppm/C"
+			(at 199.136 84.074 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3877,7 +4064,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7R0J226M160AE"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CC71E226ME15L"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3888,7 +4075,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X7R 20% 1206 automotive MLCC, soft termination (bulk, 3V3 only)"
+		(property "Description" "Capacitor 22uF 20% 25V X7S 1206 MLCC, Murata GRM31CC71E226ME15L (Flight, CL-000001)"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3910,7 +4097,7 @@
 				)
 			)
 		)
-		(property "MPN" "CGA5L1X7R0J226M160AE"
+		(property "MPN" "GRM31CC71E226ME15L"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3921,7 +4108,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TDK"
+		(property "Manufacturer" "Murata"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3932,7 +4119,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "25V"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3943,7 +4130,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X7S"
 			(at 78.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4009,7 +4196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 71.12 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,7 +4207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 68.2752 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4031,7 +4218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
 			(at 67.31 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4042,8 +4229,63 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
 			(at 67.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71H104KE02D"
+			(at 68.2752 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 68.2752 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 68.2752 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 68.2752 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 68.2752 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +4350,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 100.0252 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4119,7 +4361,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
 			(at 99.06 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4130,8 +4372,63 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Capacitor 10uF 10% 25V X7S 0805 MLCC, TDK C2012X7S1E106K125AE (Flight, CL-000001)"
 			(at 99.06 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7S1E106K125AE"
+			(at 100.0252 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 100.0252 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 100.0252 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7S"
+			(at 100.0252 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 100.0252 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4305,7 +4602,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4316,7 +4613,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "Resistor 10k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060310K0BEEA (Flight, CL-000001)"
 			(at 172.8216 72.8218 0)
 			(hide yes)
 			(show_name no)
@@ -4329,6 +4626,50 @@
 		)
 		(property "Height" ""
 			(at 176.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW060310K0BEEA"
+			(at 176.784 72.136 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 176.784 72.136 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 176.784 72.136 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TempCo" "25ppm/C"
+			(at 176.784 72.136 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4645,7 +4986,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA3E3X7R1H105K080AB"
 			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4997,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Capacitor 1uF 10% 50V X7R 0603 MLCC, TDK CGA3E3X7R1H105K080AB (Flight, CL-000001)"
 			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4669,6 +5010,61 @@
 		)
 		(property "Height" ""
 			(at 198.12 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA3E3X7R1H105K080AB"
+			(at 199.0852 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 199.0852 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 199.0852 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 199.0852 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 199.0852 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4817,7 +5213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 84.7852 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4828,7 +5224,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
 			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4839,8 +5235,63 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Capacitor 10uF 10% 25V X7S 0805 MLCC, TDK C2012X7S1E106K125AE (Flight, CL-000001)"
 			(at 83.82 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7S1E106K125AE"
+			(at 84.7852 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 84.7852 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 84.7852 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7S"
+			(at 84.7852 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 84.7852 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

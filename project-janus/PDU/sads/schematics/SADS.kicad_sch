@@ -3203,7 +3203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3214,7 +3214,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 4.7kΩ 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF4701TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 4.7kΩ 0.1% 25ppm/C 0402 thin film, Vishay TNPW04024K70BEED (Flight, CL-000001)"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3225,7 +3225,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3236,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3247,7 +3247,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3280,7 +3280,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
+		(property "MPN" "TNPW04024K70BEED"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3291,7 +3291,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3302,7 +3302,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4701TCE"
+		(property "Manufacturer" "Vishay"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3313,29 +3313,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 177.8 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 177.8 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3347,28 +3325,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 177.8 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf4701tce_C25900.html"
-			(at 177.8 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "17766626"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3442,7 +3398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1000TCE_C25076.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3453,7 +3409,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 100Ω 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF1000TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 100Ω 0.1% 25ppm/C 0402 thin film, Vishay TNPW0402100RBEED (Flight, CL-000001)"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3464,7 +3420,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3475,7 +3431,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3486,7 +3442,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3519,7 +3475,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25076"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3530,7 +3486,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3541,7 +3497,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1000TCE"
+		(property "Manufacturer" "Vishay"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3552,29 +3508,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 167.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 167.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3586,28 +3520,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 167.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf1000tce_C25076.html"
-			(at 167.64 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3223402"
 			(at 167.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3983,7 +3895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1000TCE_C25076.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3994,7 +3906,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 100Ω 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF1000TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 100Ω 0.1% 25ppm/C 0402 thin film, Vishay TNPW0402100RBEED (Flight, CL-000001)"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4005,7 +3917,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4016,7 +3928,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4027,7 +3939,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4060,7 +3972,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25076"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4071,7 +3983,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4082,7 +3994,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1000TCE"
+		(property "Manufacturer" "Vishay"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4093,29 +4005,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4127,28 +4017,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf1000tce_C25076.html"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3223402"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4860,7 +4728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4871,7 +4739,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 4.7kΩ 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF4701TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 4.7kΩ 0.1% 25ppm/C 0402 thin film, Vishay TNPW04024K70BEED (Flight, CL-000001)"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4882,7 +4750,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4893,7 +4761,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4904,7 +4772,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4937,7 +4805,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
+		(property "MPN" "TNPW04024K70BEED"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4948,7 +4816,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4959,7 +4827,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4701TCE"
+		(property "Manufacturer" "Vishay"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4970,29 +4838,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 57.15 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 57.15 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5004,28 +4850,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 57.15 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf4701tce_C25900.html"
-			(at 57.15 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "17766626"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5182,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF1000TCE_C25076.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5193,7 +5017,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 100Ω 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF1000TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 100Ω 0.1% 25ppm/C 0402 thin film, Vishay TNPW0402100RBEED (Flight, CL-000001)"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5204,7 +5028,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5215,7 +5039,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5226,7 +5050,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5259,7 +5083,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25076"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5270,7 +5094,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5281,7 +5105,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1000TCE"
+		(property "Manufacturer" "Vishay"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5292,29 +5116,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 48.26 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 48.26 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5326,28 +5128,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 48.26 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf1000tce_C25076.html"
-			(at 48.26 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3223402"
 			(at 48.26 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5423,7 +5203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF4702TCE_C25792.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5434,7 +5214,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 47kΩ 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF4702TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 47kΩ 0.1% 25ppm/C 0402 thin film, Vishay TNPW040247K0BEED (Flight, CL-000001)"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5445,7 +5225,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5456,7 +5236,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5467,7 +5247,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5500,7 +5280,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25792"
+		(property "MPN" "TNPW040247K0BEED"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5511,7 +5291,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5522,7 +5302,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4702TCE"
+		(property "Manufacturer" "Vishay"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5533,29 +5313,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 71.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 71.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5567,28 +5325,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 71.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf4702tce_C25792.html"
-			(at 71.12 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "5977878"
 			(at 71.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5967,7 +5703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5978,7 +5714,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 4.7kΩ 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF4701TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 4.7kΩ 0.1% 25ppm/C 0402 thin film, Vishay TNPW04024K70BEED (Flight, CL-000001)"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5989,7 +5725,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6000,7 +5736,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6011,7 +5747,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6044,7 +5780,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
+		(property "MPN" "TNPW04024K70BEED"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6055,7 +5791,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6066,7 +5802,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4701TCE"
+		(property "Manufacturer" "Vishay"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6077,29 +5813,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 177.8 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 177.8 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6111,28 +5825,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 177.8 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf4701tce_C25900.html"
-			(at 177.8 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "17766626"
 			(at 177.8 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6208,7 +5900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6219,7 +5911,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 100kΩ 1% 62.5mW 0402 Thick Film Chip Resistors, Uniroyal 0402WGF1003TCE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 100kΩ 0.1% 25ppm/C 0402 thin film, Vishay TNPW0402100KBEED (Flight, CL-000001)"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +5922,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6241,7 +5933,7 @@
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "100mW"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +5944,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6285,7 +5977,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25741"
+		(property "MPN" "TNPW0402100KBEED"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6296,7 +5988,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6307,7 +5999,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
+		(property "Manufacturer" "Vishay"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6318,29 +6010,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 71.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 71.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6352,28 +6022,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 71.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0402wgf1003tce_C25741.html"
-			(at 71.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "11099664"
 			(at 71.12 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6668,7 +6316,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6679,7 +6327,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor 10uF 10% 25V X5R 0805 Multilayer Ceramic Capacitors (CL Series), Samsung Electro-Mechanics CL21A106KAYNNNE (Pre-Flight, LCSC Basic)"
+		(property "Description" "Capacitor 10uF 10% 25V X7S 0805 MLCC, TDK C2012X7S1E106K125AE (Flight, CL-000001)"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6701,7 +6349,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7S"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6734,7 +6382,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "MPN" "C2012X7S1E106K125AE"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6745,7 +6393,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "TDK C"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6756,7 +6404,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "Manufacturer" "TDK"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6767,29 +6415,7 @@
 				)
 			)
 		)
-		(property "Series" "Samsung CL"
-			(at 45.72 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 45.72 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6801,28 +6427,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 45.72 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl21a106kaynnne_C15850.html"
-			(at 45.72 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "6564567"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
