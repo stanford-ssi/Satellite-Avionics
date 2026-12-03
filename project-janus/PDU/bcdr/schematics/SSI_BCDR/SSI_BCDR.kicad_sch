@@ -1225,7 +1225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02e65958-1fd4-43a9-a7f7-3b9bf5071352")
-		(property "Reference" "C1"
+		(property "Reference" "C58"
 			(at 109.474 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1295,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "C1")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -1312,7 +1312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "141bcaf2-61f6-41fb-9ac5-1b8710946684")
-		(property "Reference" "R1"
+		(property "Reference" "R66"
 			(at 67.818 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1382,7 +1382,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "R1")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -1400,7 +1400,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f12e551-1000-471b-ab05-6fe4d15af490")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR094"
 			(at 90.17 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1466,7 +1466,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "#PWR01")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -1484,7 +1484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20de89b2-1dfc-40dd-9a40-dcef5f99f042")
-		(property "Reference" "R2"
+		(property "Reference" "R64"
 			(at 63.5 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1554,7 +1554,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "R2")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -1572,7 +1572,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "476fba41-3e84-46b6-aa02-dcf1ef6867a6")
-		(property "Reference" "C3"
+		(property "Reference" "C57"
 			(at 74.93 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1642,7 +1642,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "C3")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -1660,7 +1660,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b728ac3-31b2-4991-8c84-fe21afd93113")
-		(property "Reference" "R3"
+		(property "Reference" "R65"
 			(at 63.5 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1730,7 +1730,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "R3")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -1748,7 +1748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d93586c-a1e3-424f-9325-c6a0b08caab4")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR093"
 			(at 71.12 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1814,7 +1814,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "#PWR04")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -1832,7 +1832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fb20bdc-2d7b-431e-b5aa-043ca9b7da23")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR096"
 			(at 152.4 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1898,7 +1898,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "#PWR05")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -1916,7 +1916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e580c3f-d106-4224-b483-a2c2522edb09")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR092"
 			(at 60.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1982,7 +1982,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "#PWR03")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -2000,7 +2000,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91ea6ea6-3063-4d23-90cb-7afe530bb4b8")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR095"
 			(at 111.76 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2066,7 +2066,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "#PWR02")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -2083,7 +2083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b37251d2-c333-41b1-a1a6-a0fda0d43343")
-		(property "Reference" "U1"
+		(property "Reference" "U14"
 			(at 93.472 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2169,7 +2169,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "U1")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -2187,7 +2187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf711eb7-5b5b-4b79-889f-d2ceb9f09215")
-		(property "Reference" "R4"
+		(property "Reference" "R67"
 			(at 146.05 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2255,7 +2255,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "R4")
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -2273,7 +2273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8f52f88-3dc6-407e-a8c6-6903a6f4e15e")
-		(property "Reference" "C4"
+		(property "Reference" "C60"
 			(at 156.21 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2343,7 +2343,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "C4")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -2360,7 +2360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0d3c3b9-8976-45b6-942a-f09ee388dbd8")
-		(property "Reference" "C2"
+		(property "Reference" "C59"
 			(at 121.158 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2430,7 +2430,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/503846cc-a27a-4242-9816-d33ad12655ca"
-					(reference "C2")
+					(reference "C59")
 					(unit 1)
 				)
 			)
