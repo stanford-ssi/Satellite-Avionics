@@ -332,184 +332,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at -1.27 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "L"
-				(at 1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Inductor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -931,6 +753,204 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SSI_Passives_v2:C_10uF_1206_16V_X7R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10uF"
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7R1C106K160AC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10uF 16V X7R 10% 1206 automotive MLCC (bulk)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CGA5L1X7R1C106K160AC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TDK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "10uF CGA5L1X7R1C106K160AC TDK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_10uF_1206_16V_X7R_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_10uF_1206_16V_X7R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SSI_Passives_v2:C_22uF_1206_6.3V_X7R_Soft"
 			(pin_numbers
 				(hide yes)
@@ -1111,6 +1131,772 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SSI_Passives_v2:L_3.3uH_XAL4030"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.3uH"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4030-XXX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3.3uH 20% 5.9A Isat Coilcraft XAL4030 molded power inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "XAL4030-332MEC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Coilcraft"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Isat" "5.9A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DCR" "26mOhm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "3.3uH XAL4030-332MEC Coilcraft"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_3.3uH_XAL4030_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.635 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.635 0.635)
+					(end 0 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.635 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.635 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_3.3uH_XAL4030_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SSI_Passives_v2:R_10k_0402_TNPW"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TNPW040210K0BEED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "0.1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TempCo" "25ppm/C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "130mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "10k TNPW040210K0BEED Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_10k_0402_TNPW_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_10k_0402_TNPW_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SSI_Passives_v2:R_22.1k_0402_TNPW"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "22.1k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22.1k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TNPW040222K1BEED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "0.1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TempCo" "25ppm/C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "130mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "22.1k TNPW040222K1BEED Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_22.1k_0402_TNPW_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_22.1k_0402_TNPW_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SSI_Passives_v2:R_73.2k_0402_TNPW"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "73.2k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "73.2k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TNPW040273K2BEED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "0.1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TempCo" "25ppm/C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "130mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "73.2k TNPW040273K2BEED Vishay"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_73.2k_0402_TNPW_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_73.2k_0402_TNPW_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -2615,7 +3401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0eb9e5d7-7702-4db7-8cad-8fdfef33ff35")
-		(property "Reference" "C52"
+		(property "Reference" "C61"
 			(at 86.36 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2648,7 +3434,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CC71E226ME15L"
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7R0J226M160AE"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2659,7 +3445,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor 22uF 20% 25V X7S 1206 MLCC, Murata GRM31CC71E226ME15L (Flight, CL-000001)"
+		(property "Description" "22uF 6.3V X7R 20% 1206 automotive MLCC, soft termination (bulk, 3V3 only)"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2681,7 +3467,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CC71E226ME15L"
+		(property "MPN" "CGA5L1X7R0J226M160AE"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2692,7 +3478,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2703,7 +3489,7 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "6.3V"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2714,7 +3500,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7S"
+		(property "Dielectric" "X7R"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2751,7 +3537,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C52")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -2769,7 +3555,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22c8f7c0-744b-4968-9296-369304c93256")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR096"
 			(at 67.31 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -2835,14 +3621,14 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR086")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
+		(lib_id "SSI_Passives_v2:R_73.2k_0402_TNPW")
 		(at 182.88 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -2852,7 +3638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26ba1817-0b59-4344-ba25-fa49564f7ade")
-		(property "Reference" "R61"
+		(property "Reference" "R70"
 			(at 177.8 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2872,18 +3658,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 183.896 103.124 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2894,7 +3669,18 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 73.2k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060373K2BEEA (Flight, CL-000001)"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 182.88 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "73.2k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
 			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2916,8 +3702,8 @@
 				)
 			)
 		)
-		(property "MPN" "TNPW060373K2BEEA"
-			(at 183.896 103.124 90)
+		(property "MPN" "TNPW040273K2BEED"
+			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2928,7 +3714,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 183.896 103.124 90)
+			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2939,7 +3725,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 183.896 103.124 90)
+			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2950,7 +3736,18 @@
 			)
 		)
 		(property "TempCo" "25ppm/C"
-			(at 183.896 103.124 90)
+			(at 182.88 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "130mW"
+			(at 182.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2975,7 +3772,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "R61")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -2993,7 +3790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2991e3bb-3ac0-4155-bdfb-49716bb90515")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR098"
 			(at 107.95 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3059,7 +3856,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR088")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -3076,7 +3873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c5de8ce-a637-4cf0-8f4a-0979c4b7376a")
-		(property "Reference" "C54"
+		(property "Reference" "C63"
 			(at 106.426 79.756 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,7 +3996,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C54")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -3216,7 +4013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39efb97d-ac3c-49a9-bd19-12fd5a6b7bec")
-		(property "Reference" "D10"
+		(property "Reference" "D12"
 			(at 168.148 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3297,7 +4094,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "D10")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -3496,7 +4293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45f4ae62-59da-49ce-b6da-67a4c2ededae")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0101"
 			(at 198.12 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3562,14 +4359,14 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR091")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
+		(lib_id "SSI_Passives_v2:R_22.1k_0402_TNPW")
 		(at 182.88 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -3579,7 +4376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e192f28-7be6-48a6-aff9-73836bc0afeb")
-		(property "Reference" "R62"
+		(property "Reference" "R71"
 			(at 177.8 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,18 +4396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 183.896 110.744 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3621,7 +4407,18 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 22.1k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060322K1BEEA (Flight, CL-000001)"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22.1k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3643,8 +4440,8 @@
 				)
 			)
 		)
-		(property "MPN" "TNPW060322K1BEEA"
-			(at 183.896 110.744 90)
+		(property "MPN" "TNPW040222K1BEED"
+			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3655,7 +4452,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 183.896 110.744 90)
+			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3666,7 +4463,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 183.896 110.744 90)
+			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3677,7 +4474,18 @@
 			)
 		)
 		(property "TempCo" "25ppm/C"
-			(at 183.896 110.744 90)
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "130mW"
+			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3702,7 +4510,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "R62")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -3719,7 +4527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c269d4a-c188-446d-a672-c74ec32655c8")
-		(property "Reference" "R63"
+		(property "Reference" "R72"
 			(at 199.898 83.566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +4652,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "R63")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -3862,7 +4670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a76b3b1-f660-4864-b419-2a905d9cff03")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR097"
 			(at 99.06 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3928,7 +4736,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR087")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -3946,7 +4754,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "715a85f3-0329-4d1f-a316-398fd133f029")
-		(property "Reference" "R59"
+		(property "Reference" "R68"
 			(at 64.77 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4014,7 +4822,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "R59")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -4031,7 +4839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7422aee4-6869-406d-bc61-bad09fd399dd")
-		(property "Reference" "C50"
+		(property "Reference" "C59"
 			(at 78.74 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4167,7 +4975,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C50")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -4185,7 +4993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77ce041d-cccc-487e-9907-30afe8883220")
-		(property "Reference" "C49"
+		(property "Reference" "C58"
 			(at 71.12 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4310,7 +5118,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C49")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -4328,7 +5136,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a9fb673-210c-4dd9-91c2-09bb69335e01")
-		(property "Reference" "C53"
+		(property "Reference" "C62"
 			(at 102.87 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4453,7 +5261,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C53")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -4470,7 +5278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8da68dfd-f372-4c80-9b2e-1454cac68712")
-		(property "Reference" "C55"
+		(property "Reference" "C64"
 			(at 190.754 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4551,14 +5359,14 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C55")
+					(reference "C64")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
+		(lib_id "SSI_Passives_v2:R_10k_0402_TNPW")
 		(at 176.53 71.12 90)
 		(mirror x)
 		(unit 1)
@@ -4569,7 +5377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "975fd4b5-f8e6-4220-a9a9-5b885dcad551")
-		(property "Reference" "R60"
+		(property "Reference" "R69"
 			(at 175.3616 72.8218 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4591,18 +5399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 176.784 72.136 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4613,8 +5410,19 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 10k 0.1% 25ppm/C 0603 thin film, Vishay TNPW060310K0BEEA (Flight, CL-000001)"
-			(at 172.8216 72.8218 0)
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 176.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 0.1% 25ppm 0402 thin film resistor, TNPW e3, AEC-Q200"
+			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4635,8 +5443,8 @@
 				)
 			)
 		)
-		(property "MPN" "TNPW060310K0BEEA"
-			(at 176.784 72.136 90)
+		(property "MPN" "TNPW040210K0BEED"
+			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +5455,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 176.784 72.136 90)
+			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,7 +5466,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 176.784 72.136 90)
+			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4669,7 +5477,18 @@
 			)
 		)
 		(property "TempCo" "25ppm/C"
-			(at 176.784 72.136 90)
+			(at 176.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "130mW"
+			(at 176.53 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4694,7 +5513,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "R60")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -4870,7 +5689,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad7fe88f-8eaa-4e77-ba87-8214469f75b6")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0100"
 			(at 182.88 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4936,7 +5755,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR090")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -4953,7 +5772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adc98e25-0cde-4995-97e9-ec0fd55041da")
-		(property "Reference" "C56"
+		(property "Reference" "C65"
 			(at 200.8632 97.5106 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5908,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C56")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -5107,7 +5926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9ae8d10-41cc-4e63-8f11-bd7f7a7e01ea")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR099"
 			(at 111.76 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5173,14 +5992,14 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "#PWR089")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "SSI_Passives_v2:C_10uF_1206_16V_X7R")
 		(at 83.82 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -5191,7 +6010,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c17ad811-1ce4-4db4-91be-2ea36544697e")
-		(property "Reference" "C51"
+		(property "Reference" "C60"
 			(at 87.63 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5213,18 +6032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 84.7852 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5235,7 +6043,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor 10uF 10% 25V X7S 0805 MLCC, TDK C2012X7S1E106K125AE (Flight, CL-000001)"
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7R1C106K160AC"
 			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5246,8 +6054,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7S1E106K125AE"
-			(at 84.7852 96.52 0)
+		(property "Description" "10uF 16V X7R 10% 1206 automotive MLCC (bulk)"
+			(at 83.82 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA5L1X7R1C106K160AC"
+			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,7 +6077,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 84.7852 96.52 0)
+			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5268,8 +6087,8 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
-			(at 84.7852 96.52 0)
+		(property "Voltage" "16V"
+			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,8 +6098,8 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7S"
-			(at 84.7852 96.52 0)
+		(property "Dielectric" "X7R"
+			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +6110,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 84.7852 96.52 0)
+			(at 83.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,14 +6135,14 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/7e1980f8-5e8d-483e-aa01-06f66f22e78d"
-					(reference "C51")
+					(reference "C60")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
+		(lib_id "SSI_Passives_v2:L_3.3uH_XAL4030")
 		(at 95.25 78.74 270)
 		(unit 1)
 		(body_style 1)
@@ -5353,7 +6172,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ssi_inductor:L_2141"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4030-XXX"
 			(at 95.25 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5364,7 +6183,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/"
 			(at 95.25 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5375,7 +6194,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "3.3uH 20% 5.9A Isat Coilcraft XAL4030 molded power inductor"
 			(at 95.25 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5431,6 +6250,50 @@
 			)
 		)
 		(property "Height" ""
+			(at 95.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XAL4030-332MEC"
+			(at 95.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 95.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Isat" "5.9A"
+			(at 95.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DCR" "26mOhm"
 			(at 95.25 78.74 0)
 			(hide yes)
 			(show_name no)
