@@ -2578,7 +2578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF4702T5E_C25819.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2589,7 +2589,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor 47kΩ 1% 100mW 0603 Thick Film Chip Resistors, Uniroyal 0603WAF4702T5E (Pre-Flight, LCSC Basic)"
+		(property "Description" "Resistor 47kΩ 0.1% 25ppm/C 0603 thin film, Vishay TNPW060347K0BEEA (Flight, CL-000001)"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2600,7 +2600,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0.1%"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2611,7 +2611,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "125mW"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2622,7 +2622,7 @@
 				)
 			)
 		)
-		(property "TempCo" "±100ppm/°C"
+		(property "TempCo" "25ppm/C"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2655,7 +2655,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "MPN" "TNPW060347K0BEEA"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2666,7 +2666,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Vishay TNPW e3"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2677,7 +2677,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF4702T5E"
+		(property "Manufacturer" "Vishay"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2688,29 +2688,7 @@
 				)
 			)
 		)
-		(property "Series" "Uniroyal Thick Film"
-			(at 74.93 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Uniroyal"
-			(at 74.93 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2722,28 +2700,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 74.93 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4702t5e_C25819.html"
-			(at 74.93 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "2365947"
 			(at 74.93 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2859,7 +2815,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +2826,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor 100nF 10% 16V X7R 0402 Multilayer Ceramic Capacitors (CL Series), Samsung Electro-Mechanics CL05B104KO5NNNC (Pre-Flight, LCSC Basic)"
+		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2881,7 +2837,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "50V"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2925,7 +2881,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "MPN" "GCM155R71H104KE02D"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2936,7 +2892,7 @@
 				)
 			)
 		)
-		(property "LCSC Type" "Basic"
+		(property "Series" "Murata GCM"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2947,7 +2903,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
+		(property "Manufacturer" "Murata"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2958,29 +2914,7 @@
 				)
 			)
 		)
-		(property "Series" "Samsung CL"
-			(at 85.09 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 85.09 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Pre-Flight"
+		(property "Standard" "Flight"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2992,28 +2926,6 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 85.09 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl05b104ko5nnnc_C1525.html"
-			(at 85.09 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "30813501"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
