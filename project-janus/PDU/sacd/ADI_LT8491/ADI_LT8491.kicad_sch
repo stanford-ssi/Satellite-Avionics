@@ -6590,18 +6590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01e78270-3590-4bc3-bb3b-5640ede981a1")
-		(property "Reference" "10uF"
-			(at 201.422 40.894 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_{IN1}"
+		(property "Reference" "C_OUT1"
 			(at 201.93 40.2081 0)
 			(hide yes)
 			(show_name no)
@@ -6610,10 +6599,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 201.614 40.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 199.39 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6653,15 +6652,15 @@
 			(uuid "7e92881b-c458-4371-9fde-e41bdfbd98bb")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10uF")
+					(reference "C_OUT1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10uF")
+					(reference "C_OUT1")
 					(unit 1)
 				)
 			)
@@ -6678,7 +6677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03889a31-2137-4ef3-b3dc-393b7aa7ea7f")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR078"
 			(at 113.03 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6737,15 +6736,15 @@
 			(uuid "ff122017-708a-4453-aa60-0d05ffa570b3")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR04")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR04")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -6762,7 +6761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "073e5797-c962-409d-bb1d-36966cd671d3")
-		(property "Reference" "R_DSA"
+		(property "Reference" "R_DSA1"
 			(at 263.652 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6784,7 +6783,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 272.796 84.074 90)
 			(hide yes)
 			(show_name no)
@@ -6824,15 +6823,15 @@
 			(uuid "e00d8254-5544-4e20-854a-d59189540f5e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_DSA")
+					(reference "R_DSA1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_DSA")
+					(reference "R_DSA1")
 					(unit 1)
 				)
 			)
@@ -6849,7 +6848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "088373e5-ed64-40a3-83e7-2a2c6dd2dfb7")
-		(property "Reference" "C11"
+		(property "Reference" "C51"
 			(at 190.5 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -6862,17 +6861,17 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 188.214 40.64 0)
+			(at 193.356 40.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 195.58 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6912,15 +6911,15 @@
 			(uuid "9973873c-3857-4f81-bf99-3caf89e94b17")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C11")
+					(reference "C15")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C11")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -6960,7 +6959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 77.216 90.424 90)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +6999,7 @@
 			(uuid "2f9b7d49-f2ee-4c49-abae-65ffa2b2100a")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBIN1")
 					(unit 1)
@@ -7025,7 +7024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f97dac9-b6dd-42d9-bc60-16912edc352a")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR081"
 			(at 137.16 11.43 0)
 			(hide yes)
 			(show_name no)
@@ -7084,15 +7083,15 @@
 			(uuid "60e6a27e-02ff-485b-a2e4-d44f6be8c6cc")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR018")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR018")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -7109,7 +7108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1337858d-c84f-4975-8c6b-1cedde3fbe9a")
-		(property "Reference" "C_IMON_OUT"
+		(property "Reference" "C_IMON_OUT1"
 			(at 112.014 137.668 90)
 			(hide yes)
 			(show_name no)
@@ -7132,7 +7131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 109.22 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7172,15 +7171,15 @@
 			(uuid "5b377160-f04d-4fa6-9c89-d45f315839d2")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_IMON_OUT")
+					(reference "C_IMON_OUT1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_IMON_OUT")
+					(reference "C_IMON_OUT1")
 					(unit 1)
 				)
 			)
@@ -7218,7 +7217,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 208.026 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -7258,7 +7257,7 @@
 			(uuid "d63c4a54-b7a2-4f98-aef1-cda48318d783")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBOUT2")
 					(unit 1)
@@ -7283,18 +7282,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1777a469-6383-466c-b5bf-1c079bf5a654")
-		(property "Reference" "200K"
-			(at 177.038 127.762 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R55"
 			(at 181.61 126.9999 0)
 			(hide yes)
 			(show_name no)
@@ -7303,10 +7291,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "200K"
+			(at 179.57 119.753 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 180.086 125.984 90)
 			(hide yes)
 			(show_name no)
@@ -7346,15 +7343,15 @@
 			(uuid "61336b41-8099-4de3-bba7-959542ab43df")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "200K")
+					(reference "R11")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "200K")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -7371,7 +7368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1afa8f07-5b93-43d7-a8dd-9d50d8aaa32b")
-		(property "Reference" "C9"
+		(property "Reference" "C42"
 			(at 109.728 78.994 0)
 			(hide yes)
 			(show_name no)
@@ -7384,17 +7381,17 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 106.934 80.264 0)
+			(at 112.076 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 114.3 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7434,15 +7431,15 @@
 			(uuid "a1d39f16-deca-4711-a111-0a5f4e6aa823")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C9")
+					(reference "C6")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C9")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -7459,7 +7456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b6f0ca2-1c5e-4d1f-b6bf-7e55876f8398")
-		(property "Reference" "C_DACO"
+		(property "Reference" "C_DACO1"
 			(at 188.468 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7482,7 +7479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 186.69 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7522,15 +7519,15 @@
 			(uuid "3b19e0e8-b13f-452a-a15d-94c7448c49a6")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_DACO")
+					(reference "C_DACO1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_DACO")
+					(reference "C_DACO1")
 					(unit 1)
 				)
 			)
@@ -7547,7 +7544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e04985b-2c4e-46a9-9357-503486243a9c")
-		(property "Reference" "R_VC"
+		(property "Reference" "R_VC1"
 			(at 118.618 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -7570,7 +7567,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 121.666 134.874 90)
 			(hide yes)
 			(show_name no)
@@ -7610,15 +7607,15 @@
 			(uuid "d8750666-3269-4e9b-9940-162e205c1f2c")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_VC")
+					(reference "R_VC1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_VC")
+					(reference "R_VC1")
 					(unit 1)
 				)
 			)
@@ -7635,7 +7632,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "219f61bd-1c80-427a-9377-a9798320422a")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR072"
 			(at 88.9 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7695,7 +7692,7 @@
 			(uuid "116743f0-4900-45ad-be1a-6270792461d5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR02")
 					(unit 1)
@@ -7703,7 +7700,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR02")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -7820,7 +7817,7 @@
 			(uuid "cc75b230-87ba-4266-9283-6d9a10a0fb85")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M2")
 					(unit 1)
@@ -7859,17 +7856,16 @@
 			)
 		)
 		(property "Value" "470nF"
-			(at 180.086 67.818 90)
+			(at 182.88 67.661 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7909,7 +7905,7 @@
 			(uuid "3f7eedde-6ffb-469e-b88f-52a8a3f89179")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_S2")
 					(unit 1)
@@ -7934,7 +7930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a99657b-0217-4569-9e55-693efefbaaff")
-		(property "Reference" "C10"
+		(property "Reference" "C50"
 			(at 185.42 105.4162 0)
 			(hide yes)
 			(show_name no)
@@ -7957,7 +7953,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7997,15 +7993,15 @@
 			(uuid "4ab91b26-797b-4773-aaf1-af6b0dca012c")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C10")
+					(reference "C14")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C10")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -8022,18 +8018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b487c8d-1196-4706-af44-46e4567c814e")
-		(property "Reference" "10K"
-			(at 160.528 137.668 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R54"
 			(at 161.2901 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8042,10 +8027,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "10K"
+			(at 162.56 142.083 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.306 140.716 90)
 			(hide yes)
 			(show_name no)
@@ -8085,15 +8079,15 @@
 			(uuid "4e11c5b4-f35c-4af5-b1d9-dbf5b853279a")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10K")
+					(reference "R10")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10K")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -8110,7 +8104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b815fd3-b448-4bdc-91f6-304d7643527e")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR084"
 			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8169,15 +8163,15 @@
 			(uuid "d1174836-033a-4598-91ba-66c3594f305d")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR011")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR011")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -8194,7 +8188,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "365b4de6-df37-49f0-acf0-25f6255c258d")
-		(property "Reference" "C_DACI"
+		(property "Reference" "C_DACI1"
 			(at 92.71 103.124 90)
 			(hide yes)
 			(show_name no)
@@ -8217,7 +8211,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 90.17 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -8257,15 +8251,15 @@
 			(uuid "780953ce-7c39-445f-8367-e60693bcf544")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_DACI")
+					(reference "C_DACI1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_DACI")
+					(reference "C_DACI1")
 					(unit 1)
 				)
 			)
@@ -8282,7 +8276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b7f02ff-3b51-413e-b526-b484686bf84c")
-		(property "Reference" "C_IMON_IN"
+		(property "Reference" "C_IMON_IN1"
 			(at 84.582 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -8305,7 +8299,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 87.63 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8345,15 +8339,15 @@
 			(uuid "3b2b9330-f551-482a-b303-0f5a06b34013")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_IMON_IN")
+					(reference "C_IMON_IN1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_IMON_IN")
+					(reference "C_IMON_IN1")
 					(unit 1)
 				)
 			)
@@ -8371,7 +8365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3db8c083-1ce2-4152-819d-3458b2ee9396")
-		(property "Reference" "D2"
+		(property "Reference" "D10"
 			(at 149.86 21.9074 90)
 			(hide yes)
 			(show_name no)
@@ -8395,7 +8389,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_2114_3652Metric"
 			(at 147.32 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -8435,7 +8429,7 @@
 			(uuid "b7177f3e-904e-43b2-990d-0907fb8e6bc4")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "D2")
 					(unit 1)
@@ -8443,7 +8437,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "D2")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -8460,7 +8454,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "405bdf5a-89a7-4602-8ccb-5ffd65306bd9")
-		(property "Reference" "R_SENSE"
+		(property "Reference" "R_SENSE2"
 			(at 142.494 53.848 90)
 			(hide yes)
 			(show_name no)
@@ -8523,15 +8517,15 @@
 			(uuid "d62b8da2-413d-4ac9-bdaa-1ba5072cd87a")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_SENSE")
+					(reference "R_SENSE2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_SENSE")
+					(reference "R_SENSE2")
 					(unit 1)
 				)
 			)
@@ -8548,18 +8542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4065d870-4a5d-4686-8b6b-5169baaa69b4")
-		(property "Reference" "110K"
-			(at 143.764 151.13 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R52"
 			(at 148.59 149.8599 0)
 			(hide yes)
 			(show_name no)
@@ -8568,10 +8551,20 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Value" "110K"
+			(at 147.766 152.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 147.066 148.844 90)
 			(hide yes)
 			(show_name no)
@@ -8611,15 +8604,15 @@
 			(uuid "399fa506-3540-4fab-a37e-e5039d630923")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K")
+					(reference "R8")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -8636,7 +8629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42673010-e902-4597-a5c7-90056da74a78")
-		(property "Reference" "C7"
+		(property "Reference" "C37"
 			(at 91.948 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -8659,7 +8652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 96.52 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8699,15 +8692,15 @@
 			(uuid "6bf50c5f-6b53-479c-aa65-502ba94e5798")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C7")
+					(reference "C1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C7")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -8724,7 +8717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "448f39f9-6ece-4221-ba28-e8cad6ebaf41")
-		(property "Reference" "C2"
+		(property "Reference" "C49"
 			(at 171.45 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -8748,7 +8741,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8788,15 +8781,15 @@
 			(uuid "7b7db3ca-1e30-425b-92b9-9fef68767983")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C2")
+					(reference "C13")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C2")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -8814,8 +8807,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48a7dafe-77e2-40b5-a223-fbd1b1d571a4")
-		(property "Reference" "L"
-			(at 142.24 27.94 90)
+		(property "Reference" "L2"
+			(at 142.24 31.021 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8825,7 +8818,7 @@
 			)
 		)
 		(property "Value" "27uH"
-			(at 142.24 30.48 90)
+			(at 142.24 34.387 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8874,15 +8867,15 @@
 			(uuid "e8460d64-0d80-4113-917f-2a689932b969")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "L")
+					(reference "L1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "L")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -8899,7 +8892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49a83d9e-61f0-4860-94fe-099b06cd6d4e")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR082"
 			(at 147.32 11.43 0)
 			(hide yes)
 			(show_name no)
@@ -8958,15 +8951,15 @@
 			(uuid "87f5fa08-f704-4a0e-96a5-53441c34a870")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR019")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR019")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -8983,7 +8976,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49cb8990-1c1a-4173-a724-0be62cb7b8c6")
-		(property "Reference" "R_IMON_IN"
+		(property "Reference" "R_IMON_IN1"
 			(at 97.79 120.904 90)
 			(hide yes)
 			(show_name no)
@@ -9006,7 +8999,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 96.266 114.554 90)
 			(hide yes)
 			(show_name no)
@@ -9046,15 +9039,15 @@
 			(uuid "dea28b8f-fe26-4b18-8922-60e9b0d0a67f")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_IMON_IN")
+					(reference "R_IMON_IN1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_IMON_IN")
+					(reference "R_IMON_IN1")
 					(unit 1)
 				)
 			)
@@ -9094,7 +9087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 77.216 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -9134,7 +9127,7 @@
 			(uuid "0cbfc3df-01c1-419f-973f-58bd1118c3d0")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBIN2")
 					(unit 1)
@@ -9171,7 +9164,7 @@
 			)
 		)
 		(property "Value" "21K"
-			(at 181.61 82.55 90)
+			(at 181.61 82.393 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9180,7 +9173,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.864 78.994 90)
 			(hide yes)
 			(show_name no)
@@ -9220,7 +9213,7 @@
 			(uuid "9e98da76-cdf9-4e1a-90ca-2b10255cbc36")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACO1")
 					(unit 1)
@@ -9245,7 +9238,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "585986dc-6965-4554-94d0-4dfaf5284cdb")
-		(property "Reference" "R_IMON_OUT"
+		(property "Reference" "R_IMON_OUT1"
 			(at 100.584 138.176 90)
 			(hide yes)
 			(show_name no)
@@ -9268,7 +9261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 103.886 129.794 90)
 			(hide yes)
 			(show_name no)
@@ -9308,15 +9301,15 @@
 			(uuid "59d24b79-1517-40c7-8d9a-e3d1eab8241f")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_IMON_OUT")
+					(reference "R_IMON_OUT1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_IMON_OUT")
+					(reference "R_IMON_OUT1")
 					(unit 1)
 				)
 			)
@@ -9333,7 +9326,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a39b416-268d-4afe-b37d-3e8f6a7eb4c4")
-		(property "Reference" "R_DSB"
+		(property "Reference" "R_DSB1"
 			(at 266.954 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9353,7 +9346,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 272.796 65.024 90)
 			(hide yes)
 			(show_name no)
@@ -9393,15 +9386,15 @@
 			(uuid "94f59dd4-b1b1-4216-9e18-63e24b395cec")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_DSB")
+					(reference "R_DSB1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_DSB")
+					(reference "R_DSB1")
 					(unit 1)
 				)
 			)
@@ -9418,7 +9411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b7e798c-d4b8-43d0-86fe-b21bbac89c99")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR071"
 			(at 82.55 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9477,15 +9470,15 @@
 			(uuid "e42e0877-c9ba-4bb3-a632-fcfcf49fe2f5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR012")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR012")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -9502,7 +9495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60f4cc5b-9705-4574-9b83-7ce75a708742")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR076"
 			(at 99.06 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9561,15 +9554,15 @@
 			(uuid "561d9fd5-2eb0-4da3-b3e1-03ddbb9fd700")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR010")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR010")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -9587,7 +9580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b5fb2f3-3287-4b14-9efa-1cc0047f60c0")
-		(property "Reference" "C1"
+		(property "Reference" "C41"
 			(at 115.316 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -9610,7 +9603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 113.03 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9650,15 +9643,15 @@
 			(uuid "d99219a6-f164-4f0c-8626-7b609a5370d1")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C1")
+					(reference "C5")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C1")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -9689,17 +9682,16 @@
 			)
 		)
 		(property "Value" "470nF"
-			(at 103.886 65.278 90)
+			(at 106.68 65.121 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 106.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9739,7 +9731,7 @@
 			(uuid "cccfca1f-eb4a-4e56-ad99-998441653875")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_S1")
 					(unit 1)
@@ -9764,18 +9756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74c9aac7-fe7f-4a54-b3ff-0add2b20f4cd")
-		(property "Reference" "10K"
-			(at 160.528 132.588 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R53"
 			(at 161.2901 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9784,10 +9765,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "10K"
+			(at 162.56 137.003 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.306 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -9827,15 +9817,15 @@
 			(uuid "8b87664e-d680-483d-a201-6adcb7151dc5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10K")
+					(reference "R9")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10K")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -9853,7 +9843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75a335ca-1f41-4b91-ac3c-aa4a6f62fa5b")
-		(property "Reference" "C3"
+		(property "Reference" "C44"
 			(at 131.826 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -9866,17 +9856,16 @@
 			)
 		)
 		(property "Value" "220nF"
-			(at 130.81 49.276 90)
+			(at 124.249 53.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 129.54 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9916,15 +9905,15 @@
 			(uuid "8603b01d-0a01-4e9f-bc95-512d20745939")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C3")
+					(reference "C8")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C3")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -9941,7 +9930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7aa193e2-e8a7-440c-8122-4bb67253b99c")
-		(property "Reference" "R2"
+		(property "Reference" "R46"
 			(at 86.36 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -9953,7 +9942,7 @@
 			)
 		)
 		(property "Value" "196K"
-			(at 86.36 84.074 90)
+			(at 85.36 88.743 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9962,7 +9951,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 86.614 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -10002,7 +9991,7 @@
 			(uuid "2439810c-977e-4c65-bc31-03ef7f30bbd2")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R2")
 					(unit 1)
@@ -10010,7 +9999,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R2")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -10027,7 +10016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d67da86-53d3-46d7-b95b-e8c1a320ed33")
-		(property "Reference" "C_VC2"
+		(property "Reference" "C_VC1"
 			(at 121.92 148.082 90)
 			(hide yes)
 			(show_name no)
@@ -10040,17 +10029,17 @@
 			)
 		)
 		(property "Value" "220pF"
-			(at 121.92 147.828 90)
+			(at 118.426 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 120.65 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10090,15 +10079,15 @@
 			(uuid "b2d36c41-b0e6-48b3-970f-ce9d09e113c5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_VC2")
+					(reference "C_VC1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_VC2")
+					(reference "C_VC1")
 					(unit 1)
 				)
 			)
@@ -10115,7 +10104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ecaf063-b532-4bf8-b8bc-034c6a1308a3")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR080"
 			(at 116.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10174,15 +10163,15 @@
 			(uuid "0ce21b28-20b8-44d6-ba12-9c0240f926d5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR014")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR014")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -10199,18 +10188,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81326f81-c809-4cb5-8685-097c2688cd89")
-		(property "Reference" "71.5K"
-			(at 139.446 141.478 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R51"
 			(at 140.9701 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10219,10 +10197,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "71.5K"
+			(at 142.74 145.893 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 141.986 144.526 90)
 			(hide yes)
 			(show_name no)
@@ -10262,15 +10249,15 @@
 			(uuid "f90e999a-2634-476b-811f-2365378b8828")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "71.5K")
+					(reference "R7")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "71.5K")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -10309,7 +10296,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 208.026 70.866 90)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10336,7 @@
 			(uuid "b352eabb-313c-4703-83c5-8616693a2330")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBOUT1")
 					(unit 1)
@@ -10375,7 +10362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85e4c162-b148-464c-b5fa-c6136f1943af")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR088"
 			(at 199.39 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10434,15 +10421,15 @@
 			(uuid "b804e0cc-bdb9-4586-bfc7-4b63944164ac")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR07")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR07")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -10459,20 +10446,19 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86ef4f76-898f-4591-b20a-afece053fb24")
-		(property "Reference" "100nF"
-			(at 106.172 107.95 90)
+		(property "Reference" "C40"
+			(at 96.266 108.204 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 96.266 108.204 90)
-			(hide yes)
+			(at 108.65 107.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10493,7 +10479,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
+		(property "Datasheet" ""
 			(at 105.41 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10504,62 +10490,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 105.41 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GCM155R71H104KE02D"
-			(at 105.41 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 105.41 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 105.41 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 105.41 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 105.41 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10577,15 +10508,15 @@
 			(uuid "f5ae9c96-98a2-456d-a927-40d64f8c8f84")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "100nF")
+					(reference "C4")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "100nF")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -10602,7 +10533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89663392-ff6b-4492-b3a5-569131a9d76e")
-		(property "Reference" "R1"
+		(property "Reference" "R47"
 			(at 92.71 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -10614,7 +10545,7 @@
 			)
 		)
 		(property "Value" "8.06K"
-			(at 92.71 88.138 90)
+			(at 93.21 92.553 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10623,7 +10554,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 92.964 89.154 90)
 			(hide yes)
 			(show_name no)
@@ -10663,15 +10594,15 @@
 			(uuid "17e2fb70-bd5b-4db8-93b3-61dc1c0cf422")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R1")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -10688,7 +10619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a691272-1bb2-4752-ae56-fc05d08cef45")
-		(property "Reference" "C6"
+		(property "Reference" "C48"
 			(at 170.688 53.594 0)
 			(hide yes)
 			(show_name no)
@@ -10701,17 +10632,17 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 167.894 55.372 0)
+			(at 173.036 52.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 175.26 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10751,15 +10682,15 @@
 			(uuid "f8f60b40-3e33-441d-8702-414ab1656beb")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C6")
+					(reference "C12")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C6")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -10776,7 +10707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a9a48b9-fd4c-4f6a-8969-a63f302b26b1")
-		(property "Reference" "C1"
+		(property "Reference" "C39"
 			(at 95.758 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -10800,7 +10731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 100.33 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10840,15 +10771,15 @@
 			(uuid "1b9d1072-2bea-4dbc-8da2-b01f51a6b4e9")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C1")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -10951,7 +10882,7 @@
 			(uuid "f7590a48-655d-4d5f-8e6b-bd0b6a60b840")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "DB2")
 					(unit 1)
@@ -10999,7 +10930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 82.55 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11039,7 +10970,7 @@
 			(uuid "563fd84a-439e-46c3-a741-f8f4f0582de6")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_IN1")
 					(unit 1)
@@ -11165,7 +11096,7 @@
 			(uuid "f079a469-8b98-4252-a33d-27d100953da4")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M4")
 					(unit 1)
@@ -11191,7 +11122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d8a49ac-08f1-47fb-8837-b3a320283012")
-		(property "Reference" "C8"
+		(property "Reference" "C43"
 			(at 119.126 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -11215,7 +11146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 116.84 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11255,15 +11186,15 @@
 			(uuid "c22d825b-a9e9-4e59-ac95-c795b29ac4ee")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C8")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -11292,7 +11223,7 @@
 			)
 		)
 		(property "Value" "14m"
-			(at 106.68 39.37 90)
+			(at 106.68 39.213 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11341,7 +11272,7 @@
 			(uuid "c14209af-3629-4ea8-9e9a-cb2fc2390e44")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_SENSE1")
 					(unit 1)
@@ -11366,7 +11297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a01905e1-ba8e-4679-b2c9-a5392fbeb39d")
-		(property "Reference" "R_IOR"
+		(property "Reference" "R_IOR1"
 			(at 104.648 119.126 90)
 			(hide yes)
 			(show_name no)
@@ -11379,17 +11310,16 @@
 			)
 		)
 		(property "Value" "3.01K"
-			(at 106.426 119.126 90)
+			(at 109.22 119.223 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 108.966 117.856 90)
 			(hide yes)
 			(show_name no)
@@ -11429,15 +11359,15 @@
 			(uuid "be10d2af-4f48-4a54-b38f-fef7cef5f293")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_IOR")
+					(reference "R_IOR1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_IOR")
+					(reference "R_IOR1")
 					(unit 1)
 				)
 			)
@@ -11455,7 +11385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a396144e-aa3c-40f0-9463-98b91fe6dce0")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR089"
 			(at 271.78 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11513,15 +11443,15 @@
 			(uuid "e255d4be-66f1-419e-83df-297fdf46b8df")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR08")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR08")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -11538,18 +11468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afebe062-c18e-4205-ad73-e666ce9b8b8a")
-		(property "Reference" "53.6K"
-			(at 134.874 137.922 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
+		(property "Reference" "R50"
 			(at 139.7 135.8899 0)
 			(hide yes)
 			(show_name no)
@@ -11558,10 +11477,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "53.6K"
+			(at 140.66 140.197 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 138.176 134.874 90)
 			(hide yes)
 			(show_name no)
@@ -11601,15 +11529,15 @@
 			(uuid "a410274a-0f82-44fb-b87c-bec3625080f2")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "53.6K")
+					(reference "R6")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "53.6K")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -11626,7 +11554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c00d53bd-d7b0-4de4-b3da-a9f60c434dbc")
-		(property "Reference" "C5"
+		(property "Reference" "C38"
 			(at 94.488 63.754 0)
 			(hide yes)
 			(show_name no)
@@ -11639,17 +11567,17 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 91.694 65.786 0)
+			(at 96.836 65.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11689,15 +11617,15 @@
 			(uuid "d100e90a-625c-4e9b-aeb6-4dd74419a89b")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C5")
+					(reference "C2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C5")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -11714,7 +11642,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0bf9b04-1ba5-4838-b304-bf326c561cda")
-		(property "Reference" "C_DACI1"
+		(property "Reference" "C_DACI2"
 			(at 96.52 103.124 90)
 			(hide yes)
 			(show_name no)
@@ -11737,7 +11665,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 93.98 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11777,15 +11705,15 @@
 			(uuid "2a023b50-d912-4bb5-b784-e9a03a41869f")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_DACI1")
+					(reference "C_DACI2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_DACI1")
+					(reference "C_DACI2")
 					(unit 1)
 				)
 			)
@@ -11802,7 +11730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c26bea78-c7e6-4507-bf8e-73626c0e167e")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR074"
 			(at 93.98 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11862,15 +11790,15 @@
 			(uuid "80941e70-5c91-483d-b408-d5b62f3bb901")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR017")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR017")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -11887,7 +11815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3805f2a-fa60-428b-93e0-298b5129d882")
-		(property "Reference" "R_DACI2"
+		(property "Reference" "R_DACI1"
 			(at 83.82 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -11899,7 +11827,7 @@
 			)
 		)
 		(property "Value" "19.1K"
-			(at 84.074 95.25 90)
+			(at 83.82 95.407 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11908,7 +11836,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 84.074 96.774 90)
 			(hide yes)
 			(show_name no)
@@ -11948,15 +11876,15 @@
 			(uuid "59ce4ac5-664a-41db-956e-715dde651960")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_DACI2")
+					(reference "R_DACI1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_DACI2")
+					(reference "R_DACI1")
 					(unit 1)
 				)
 			)
@@ -11973,30 +11901,28 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c45c1b51-471f-413a-90a3-ec45c7ce3b96")
-		(property "Reference" "215K"
-			(at 102.87 99.568 90)
+		(property "Reference" "R49"
+			(at 107.188 99.314 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "215K"
-			(at 107.188 99.314 90)
-			(hide yes)
-			(show_name yes)
+			(at 105.41 99.217 0)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 105.156 102.616 90)
 			(hide yes)
 			(show_name no)
@@ -12036,15 +11962,15 @@
 			(uuid "0580262e-19e2-4bd6-9cd1-81ebf2ce1c26")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "215K")
+					(reference "R5")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "215K")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -12061,7 +11987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4b00a03-eccb-4556-987f-6b9ef7bf1cde")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR075"
 			(at 96.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12120,15 +12046,15 @@
 			(uuid "622115dd-57ac-4315-82e5-4d419ff79972")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR013")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR013")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -12145,7 +12071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c93eaece-b9d0-4288-9883-4064a0522eb9")
-		(property "Reference" "C12"
+		(property "Reference" "C47"
 			(at 167.64 38.354 0)
 			(hide yes)
 			(show_name no)
@@ -12168,7 +12094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 172.72 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12208,15 +12134,15 @@
 			(uuid "b11317a5-3221-4751-8277-6e5526ff3df3")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C12")
+					(reference "C11")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C12")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -12234,7 +12160,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca4d4ea3-fec5-4134-94e3-19d73f24acfc")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR087"
 			(at 195.58 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12293,15 +12219,15 @@
 			(uuid "db98f4ac-779e-4870-8c60-c3aa6fcac02e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR015")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR015")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -12341,7 +12267,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 111.506 52.324 90)
 			(hide yes)
 			(show_name no)
@@ -12381,7 +12307,7 @@
 			(uuid "10972d37-253e-436b-92fc-fe65eee96eb3")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_S1")
 					(unit 1)
@@ -12507,7 +12433,7 @@
 			(uuid "5135831d-f5a5-4b0a-983a-8b2d8d916b04")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M3")
 					(unit 1)
@@ -12532,7 +12458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc0fc770-b633-4bc5-bcf5-c8da4ae99918")
-		(property "Reference" "R_DACI1"
+		(property "Reference" "R_DACI2"
 			(at 110.49 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -12544,7 +12470,7 @@
 			)
 		)
 		(property "Value" "3.4K"
-			(at 110.236 95.504 90)
+			(at 110.49 95.407 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12553,7 +12479,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 110.744 96.774 90)
 			(hide yes)
 			(show_name no)
@@ -12593,15 +12519,15 @@
 			(uuid "843875bb-133a-4fa4-8882-6bffc3e6979e")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_DACI1")
+					(reference "R_DACI2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_DACI1")
+					(reference "R_DACI2")
 					(unit 1)
 				)
 			)
@@ -12618,7 +12544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd19144e-8111-4cfb-b5ef-a024c5e3b411")
-		(property "Reference" "110K3"
+		(property "Reference" "R45"
 			(at 82.55 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -12630,7 +12556,7 @@
 			)
 		)
 		(property "Value" "110K"
-			(at 82.55 76.454 90)
+			(at 82.55 81.123 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12639,7 +12565,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 82.804 77.724 90)
 			(hide yes)
 			(show_name no)
@@ -12679,15 +12605,15 @@
 			(uuid "f79c2f9e-5ff6-4f71-a470-1c3693695630")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K3")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -12704,19 +12630,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0e1456e-c48c-4d45-aec6-a139e8fffafa")
-		(property "Reference" "68nF"
-			(at 132.334 146.558 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "#"
-			(at 134.62 146.304 90)
+		(property "Reference" "C45"
+			(at 134.62 146.304 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12724,10 +12639,19 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "68nF"
+			(at 136.241 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 133.35 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12767,15 +12691,15 @@
 			(uuid "39c42368-5199-433a-bd75-7c8a315ed638")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "68nF")
+					(reference "C9")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "68nF")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -12815,7 +12739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 187.706 53.594 90)
 			(hide yes)
 			(show_name no)
@@ -12855,7 +12779,7 @@
 			(uuid "212b5231-2a4b-4c0e-a8b7-b04c166a55bc")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_S2")
 					(unit 1)
@@ -12881,7 +12805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d231db0f-4c47-44a8-93c5-39088436f240")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR086"
 			(at 179.07 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12939,15 +12863,15 @@
 			(uuid "bf996494-ddf1-425a-890c-117dad0dde80")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR01")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR01")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -12976,7 +12900,7 @@
 			)
 		)
 		(property "Value" "102K"
-			(at 191.77 82.55 90)
+			(at 191.77 82.393 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12985,7 +12909,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 192.024 78.994 90)
 			(hide yes)
 			(show_name no)
@@ -13025,7 +12949,7 @@
 			(uuid "b9e845ee-261a-4509-bda1-c507f591dc4e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACO2")
 					(unit 1)
@@ -13050,7 +12974,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3c8610f-71f2-40f3-8d70-7023a61e28b7")
-		(property "Reference" "MPPT"
+		(property "Reference" "MPPT1"
 			(at 142.494 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13287,15 +13211,15 @@
 			(uuid "4e8b3704-a33f-42c9-945a-d2cadc9c5df2")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "MPPT")
+					(reference "MPPT1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "MPPT")
+					(reference "MPPT1")
 					(unit 1)
 				)
 			)
@@ -13313,7 +13237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3f33f0e-9edc-4a71-865f-252096983d70")
-		(property "Reference" "C4"
+		(property "Reference" "C46"
 			(at 158.496 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -13326,17 +13250,16 @@
 			)
 		)
 		(property "Value" "220nF"
-			(at 154.94 49.276 90)
+			(at 152.519 51.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 156.21 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13376,15 +13299,15 @@
 			(uuid "469222e4-d77d-4cd2-9c7f-c93dc25fb191")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C4")
+					(reference "C10")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C4")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -13501,7 +13424,7 @@
 			(uuid "a7513b96-0044-40f6-8c26-baac846b0a4d")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M1")
 					(unit 1)
@@ -13526,7 +13449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd499dd8-a132-4407-8cd0-135169437e0c")
-		(property "Reference" "110K1"
+		(property "Reference" "R48"
 			(at 95.25 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -13538,7 +13461,7 @@
 			)
 		)
 		(property "Value" "35.7K"
-			(at 94.996 76.454 90)
+			(at 95.25 76.357 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13547,7 +13470,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 94.996 79.756 90)
 			(hide yes)
 			(show_name no)
@@ -13587,15 +13510,15 @@
 			(uuid "a1fe4834-849b-4d7c-904c-35de46778a10")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K1")
+					(reference "R4")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K1")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -13613,7 +13536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df31b1b2-fe68-421f-bd82-a9dcb8cc1f50")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR083"
 			(at 172.72 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13672,15 +13595,15 @@
 			(uuid "7b197841-af2d-4fb8-b683-a514514befef")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR016")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR016")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -13698,7 +13621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e05af10c-3be8-43d5-bd95-91e52871bcff")
-		(property "Reference" "D1"
+		(property "Reference" "D9"
 			(at 139.7 21.9074 90)
 			(hide yes)
 			(show_name no)
@@ -13722,7 +13645,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_2114_3652Metric"
 			(at 137.16 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -13762,7 +13685,7 @@
 			(uuid "0b89e10d-aec2-44c6-96ed-c9236527ff54")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "D1")
 					(unit 1)
@@ -13770,7 +13693,7 @@
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "D1")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -13873,7 +13796,7 @@
 			(uuid "07e36691-14c2-4ba2-8fc8-474b72bd4bc8")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "DB1")
 					(unit 1)
@@ -13898,27 +13821,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3e75101-854c-45dc-a940-730f3bb32340")
-		(property "Reference" "D1"
-			(at 275.59 76.2 90)
+		(property "Reference" "D11"
+			(at 269.81 76.581 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 267.716 76.2 90)
+			(at 274.766 76.581 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
 			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13969,15 +13894,15 @@
 			(uuid "719a4163-a19f-43ea-b3ff-979d4f491921")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "D1")
+					(reference "D3")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "D1")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -13994,7 +13919,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9519d64-6981-4a6f-8255-0cf40575fc29")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR073"
 			(at 90.17 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -14054,15 +13979,15 @@
 			(uuid "933b3f57-d469-49b4-a271-a653ecf022b6")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR09")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR09")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -14079,7 +14004,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed8c7f53-14bd-4ccd-afb4-85d01305fa8a")
-		(property "Reference" "R_SENSE2"
+		(property "Reference" "R_SENSE3"
 			(at 182.626 34.544 90)
 			(hide yes)
 			(show_name no)
@@ -14091,7 +14016,7 @@
 			)
 		)
 		(property "Value" "10m"
-			(at 182.88 39.37 90)
+			(at 182.88 39.213 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14140,15 +14065,15 @@
 			(uuid "3fdecf88-808e-4a04-aa1e-a2a1e8bdcc5c")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "R_SENSE2")
+					(reference "R_SENSE3")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "R_SENSE2")
+					(reference "R_SENSE3")
 					(unit 1)
 				)
 			)
@@ -14165,7 +14090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f275a083-8fcc-4602-a345-74b01e8e3baf")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR077"
 			(at 100.33 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14224,15 +14149,15 @@
 			(uuid "19d6e743-0765-4a6f-baa6-721e7efa7293")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR03")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR03")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -14249,7 +14174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb7d7538-e0be-4e0b-b840-09c8106fc742")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR079"
 			(at 114.3 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14308,15 +14233,15 @@
 			(uuid "f612b49b-25bb-4644-a900-eb9934e99d3d")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR05")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR05")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -14334,7 +14259,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc1ab2de-64a1-4009-94af-a0233b950c57")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR085"
 			(at 176.53 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14393,15 +14318,15 @@
 			(uuid "a655f15f-8fb8-46e1-b12e-b3c08998da94")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "#PWR06")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "#PWR06")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -14418,7 +14343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff6e281b-75db-4361-9d1d-72870ee4fc4e")
-		(property "Reference" "C_VC1"
+		(property "Reference" "C_VC2"
 			(at 125.73 147.828 90)
 			(hide yes)
 			(show_name no)
@@ -14431,17 +14356,16 @@
 			)
 		)
 		(property "Value" "3.3nF"
-			(at 125.984 147.32 90)
+			(at 124.109 143.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14481,18 +14405,23 @@
 			(uuid "019b9ae4-cf2c-4113-882f-84a999b6c9c5")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "C_VC1")
+					(reference "C_VC2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "C_VC1")
+					(reference "C_VC2")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "Main")
 		)
 	)
 )
