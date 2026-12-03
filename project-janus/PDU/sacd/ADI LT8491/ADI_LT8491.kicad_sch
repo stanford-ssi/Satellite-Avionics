@@ -6590,8 +6590,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01e78270-3590-4bc3-bb3b-5640ede981a1")
-		(property "Reference" "10uF"
-			(at 201.422 40.894 0)
+		(property "Reference" "C_OUT3"
+			(at 201.93 40.2081 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6601,9 +6602,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_{IN1}"
-			(at 201.93 40.2081 0)
-			(hide yes)
+		(property "Value" "10uF"
+			(at 201.422 40.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6653,15 +6653,15 @@
 			(uuid "7e92881b-c458-4371-9fde-e41bdfbd98bb")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10uF")
+					(reference "C_OUT3")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10uF")
+					(reference "C_OUT3")
 					(unit 1)
 				)
 			)
@@ -6737,7 +6737,7 @@
 			(uuid "ff122017-708a-4453-aa60-0d05ffa570b3")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR04")
 					(unit 1)
@@ -6824,7 +6824,7 @@
 			(uuid "e00d8254-5544-4e20-854a-d59189540f5e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DSA")
 					(unit 1)
@@ -6912,7 +6912,7 @@
 			(uuid "9973873c-3857-4f81-bf99-3caf89e94b17")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C11")
 					(unit 1)
@@ -7000,7 +7000,7 @@
 			(uuid "2f9b7d49-f2ee-4c49-abae-65ffa2b2100a")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBIN1")
 					(unit 1)
@@ -7084,7 +7084,7 @@
 			(uuid "60e6a27e-02ff-485b-a2e4-d44f6be8c6cc")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR018")
 					(unit 1)
@@ -7172,7 +7172,7 @@
 			(uuid "5b377160-f04d-4fa6-9c89-d45f315839d2")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_IMON_OUT")
 					(unit 1)
@@ -7258,7 +7258,7 @@
 			(uuid "d63c4a54-b7a2-4f98-aef1-cda48318d783")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBOUT2")
 					(unit 1)
@@ -7283,8 +7283,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1777a469-6383-466c-b5bf-1c079bf5a654")
-		(property "Reference" "200K"
-			(at 177.038 127.762 90)
+		(property "Reference" "R_SWEN"
+			(at 181.61 126.9999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7294,9 +7295,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 181.61 126.9999 0)
-			(hide yes)
+		(property "Value" "200K"
+			(at 177.038 127.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7346,15 +7346,15 @@
 			(uuid "61336b41-8099-4de3-bba7-959542ab43df")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "200K")
+					(reference "R_SWEN")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "200K")
+					(reference "R_SWEN")
 					(unit 1)
 				)
 			)
@@ -7434,7 +7434,7 @@
 			(uuid "a1d39f16-deca-4711-a111-0a5f4e6aa823")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C9")
 					(unit 1)
@@ -7522,7 +7522,7 @@
 			(uuid "3b19e0e8-b13f-452a-a15d-94c7448c49a6")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_DACO")
 					(unit 1)
@@ -7610,7 +7610,7 @@
 			(uuid "d8750666-3269-4e9b-9940-162e205c1f2c")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_VC")
 					(unit 1)
@@ -7695,7 +7695,7 @@
 			(uuid "116743f0-4900-45ad-be1a-6270792461d5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR02")
 					(unit 1)
@@ -7820,7 +7820,7 @@
 			(uuid "cc75b230-87ba-4266-9283-6d9a10a0fb85")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M2")
 					(unit 1)
@@ -7909,7 +7909,7 @@
 			(uuid "3f7eedde-6ffb-469e-b88f-52a8a3f89179")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_S2")
 					(unit 1)
@@ -7997,7 +7997,7 @@
 			(uuid "4ab91b26-797b-4773-aaf1-af6b0dca012c")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C10")
 					(unit 1)
@@ -8022,8 +8022,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b487c8d-1196-4706-af44-46e4567c814e")
-		(property "Reference" "10K"
-			(at 160.528 137.668 90)
+		(property "Reference" "R_SDA"
+			(at 161.2901 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8033,9 +8034,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 161.2901 142.24 0)
-			(hide yes)
+		(property "Value" "10K"
+			(at 160.528 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8085,15 +8085,15 @@
 			(uuid "4e11c5b4-f35c-4af5-b1d9-dbf5b853279a")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10K")
+					(reference "R_SDA")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10K")
+					(reference "R_SDA")
 					(unit 1)
 				)
 			)
@@ -8169,7 +8169,7 @@
 			(uuid "d1174836-033a-4598-91ba-66c3594f305d")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR011")
 					(unit 1)
@@ -8257,7 +8257,7 @@
 			(uuid "780953ce-7c39-445f-8367-e60693bcf544")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_DACI")
 					(unit 1)
@@ -8345,7 +8345,7 @@
 			(uuid "3b2b9330-f551-482a-b303-0f5a06b34013")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_IMON_IN")
 					(unit 1)
@@ -8435,7 +8435,7 @@
 			(uuid "b7177f3e-904e-43b2-990d-0907fb8e6bc4")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "D2")
 					(unit 1)
@@ -8523,7 +8523,7 @@
 			(uuid "d62b8da2-413d-4ac9-bdaa-1ba5072cd87a")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_SENSE")
 					(unit 1)
@@ -8548,8 +8548,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4065d870-4a5d-4686-8b6b-5169baaa69b4")
-		(property "Reference" "110K"
-			(at 143.764 151.13 90)
+		(property "Reference" "R_CA2"
+			(at 148.59 149.8599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8559,9 +8560,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 148.59 149.8599 0)
-			(hide yes)
+		(property "Value" "110K"
+			(at 143.764 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8611,15 +8611,15 @@
 			(uuid "399fa506-3540-4fab-a37e-e5039d630923")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K")
+					(reference "R_CA2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K")
+					(reference "R_CA2")
 					(unit 1)
 				)
 			)
@@ -8699,7 +8699,7 @@
 			(uuid "6bf50c5f-6b53-479c-aa65-502ba94e5798")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C7")
 					(unit 1)
@@ -8788,7 +8788,7 @@
 			(uuid "7b7db3ca-1e30-425b-92b9-9fef68767983")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C2")
 					(unit 1)
@@ -8874,7 +8874,7 @@
 			(uuid "e8460d64-0d80-4113-917f-2a689932b969")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "L")
 					(unit 1)
@@ -8958,7 +8958,7 @@
 			(uuid "87f5fa08-f704-4a0e-96a5-53441c34a870")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR019")
 					(unit 1)
@@ -9046,7 +9046,7 @@
 			(uuid "dea28b8f-fe26-4b18-8922-60e9b0d0a67f")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_IMON_IN")
 					(unit 1)
@@ -9134,7 +9134,7 @@
 			(uuid "0cbfc3df-01c1-419f-973f-58bd1118c3d0")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBIN2")
 					(unit 1)
@@ -9220,7 +9220,7 @@
 			(uuid "9e98da76-cdf9-4e1a-90ca-2b10255cbc36")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACO1")
 					(unit 1)
@@ -9308,7 +9308,7 @@
 			(uuid "59d24b79-1517-40c7-8d9a-e3d1eab8241f")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_IMON_OUT")
 					(unit 1)
@@ -9393,7 +9393,7 @@
 			(uuid "94f59dd4-b1b1-4216-9e18-63e24b395cec")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DSB")
 					(unit 1)
@@ -9477,7 +9477,7 @@
 			(uuid "e42e0877-c9ba-4bb3-a632-fcfcf49fe2f5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR012")
 					(unit 1)
@@ -9561,7 +9561,7 @@
 			(uuid "561d9fd5-2eb0-4da3-b3e1-03ddbb9fd700")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR010")
 					(unit 1)
@@ -9650,7 +9650,7 @@
 			(uuid "d99219a6-f164-4f0c-8626-7b609a5370d1")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C1")
 					(unit 1)
@@ -9739,7 +9739,7 @@
 			(uuid "cccfca1f-eb4a-4e56-ad99-998441653875")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_S1")
 					(unit 1)
@@ -9764,8 +9764,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74c9aac7-fe7f-4a54-b3ff-0add2b20f4cd")
-		(property "Reference" "10K"
-			(at 160.528 132.588 90)
+		(property "Reference" "R_SCL"
+			(at 161.2901 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9775,9 +9776,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 161.2901 137.16 0)
-			(hide yes)
+		(property "Value" "10K"
+			(at 160.528 132.588 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9827,15 +9827,15 @@
 			(uuid "8b87664e-d680-483d-a201-6adcb7151dc5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "10K")
+					(reference "R_SCL")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "10K")
+					(reference "R_SCL")
 					(unit 1)
 				)
 			)
@@ -9916,7 +9916,7 @@
 			(uuid "8603b01d-0a01-4e9f-bc95-512d20745939")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C3")
 					(unit 1)
@@ -10002,7 +10002,7 @@
 			(uuid "2439810c-977e-4c65-bc31-03ef7f30bbd2")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R2")
 					(unit 1)
@@ -10090,7 +10090,7 @@
 			(uuid "b2d36c41-b0e6-48b3-970f-ce9d09e113c5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_VC2")
 					(unit 1)
@@ -10174,7 +10174,7 @@
 			(uuid "0ce21b28-20b8-44d6-ba12-9c0240f926d5")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR014")
 					(unit 1)
@@ -10199,8 +10199,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81326f81-c809-4cb5-8685-097c2688cd89")
-		(property "Reference" "71.5K"
-			(at 139.446 141.478 90)
+		(property "Reference" "R_CA1"
+			(at 140.9701 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10210,9 +10211,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 140.9701 146.05 0)
-			(hide yes)
+		(property "Value" "71.5K"
+			(at 139.446 141.478 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10262,15 +10262,15 @@
 			(uuid "f90e999a-2634-476b-811f-2365378b8828")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "71.5K")
+					(reference "R_CA1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "71.5K")
+					(reference "R_CA1")
 					(unit 1)
 				)
 			)
@@ -10349,7 +10349,7 @@
 			(uuid "b352eabb-313c-4703-83c5-8616693a2330")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_FBOUT1")
 					(unit 1)
@@ -10434,7 +10434,7 @@
 			(uuid "b804e0cc-bdb9-4586-bfc7-4b63944164ac")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR07")
 					(unit 1)
@@ -10459,8 +10459,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86ef4f76-898f-4591-b20a-afece053fb24")
-		(property "Reference" "100nF"
-			(at 106.172 107.95 90)
+		(property "Reference" "C_SS"
+			(at 96.266 108.204 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10471,8 +10472,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 96.266 108.204 90)
-			(hide yes)
+			(at 106.172 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10577,15 +10577,15 @@
 			(uuid "f5ae9c96-98a2-456d-a927-40d64f8c8f84")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "100nF")
+					(reference "C_SS")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "100nF")
+					(reference "C_SS")
 					(unit 1)
 				)
 			)
@@ -10663,7 +10663,7 @@
 			(uuid "17e2fb70-bd5b-4db8-93b3-61dc1c0cf422")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R1")
 					(unit 1)
@@ -10751,7 +10751,7 @@
 			(uuid "f8f60b40-3e33-441d-8702-414ab1656beb")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C6")
 					(unit 1)
@@ -10840,7 +10840,7 @@
 			(uuid "1b9d1072-2bea-4dbc-8da2-b01f51a6b4e9")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C1")
 					(unit 1)
@@ -10951,7 +10951,7 @@
 			(uuid "f7590a48-655d-4d5f-8e6b-bd0b6a60b840")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "DB2")
 					(unit 1)
@@ -11039,7 +11039,7 @@
 			(uuid "563fd84a-439e-46c3-a741-f8f4f0582de6")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_IN1")
 					(unit 1)
@@ -11165,7 +11165,7 @@
 			(uuid "f079a469-8b98-4252-a33d-27d100953da4")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M4")
 					(unit 1)
@@ -11255,7 +11255,7 @@
 			(uuid "c22d825b-a9e9-4e59-ac95-c795b29ac4ee")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C8")
 					(unit 1)
@@ -11341,7 +11341,7 @@
 			(uuid "c14209af-3629-4ea8-9e9a-cb2fc2390e44")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_SENSE1")
 					(unit 1)
@@ -11429,7 +11429,7 @@
 			(uuid "be10d2af-4f48-4a54-b38f-fef7cef5f293")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_IOR")
 					(unit 1)
@@ -11513,7 +11513,7 @@
 			(uuid "e255d4be-66f1-419e-83df-297fdf46b8df")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR08")
 					(unit 1)
@@ -11538,8 +11538,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afebe062-c18e-4205-ad73-e666ce9b8b8a")
-		(property "Reference" "53.6K"
-			(at 134.874 137.922 90)
+		(property "Reference" "R_CLK"
+			(at 139.7 135.8899 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11549,9 +11550,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
-			(at 139.7 135.8899 0)
-			(hide yes)
+		(property "Value" "53.6K"
+			(at 134.874 137.922 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11601,15 +11601,15 @@
 			(uuid "a410274a-0f82-44fb-b87c-bec3625080f2")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "53.6K")
+					(reference "R_CLK")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "53.6K")
+					(reference "R_CLK")
 					(unit 1)
 				)
 			)
@@ -11689,7 +11689,7 @@
 			(uuid "d100e90a-625c-4e9b-aeb6-4dd74419a89b")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C5")
 					(unit 1)
@@ -11777,7 +11777,7 @@
 			(uuid "2a023b50-d912-4bb5-b784-e9a03a41869f")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_DACI1")
 					(unit 1)
@@ -11862,7 +11862,7 @@
 			(uuid "80941e70-5c91-483d-b408-d5b62f3bb901")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR017")
 					(unit 1)
@@ -11948,7 +11948,7 @@
 			(uuid "59ce4ac5-664a-41db-956e-715dde651960")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACI2")
 					(unit 1)
@@ -11973,9 +11973,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c45c1b51-471f-413a-90a3-ec45c7ce3b96")
-		(property "Reference" "215K"
-			(at 102.87 99.568 90)
-			(show_name no)
+		(property "Reference" "R_RT"
+			(at 107.188 99.314 90)
+			(hide yes)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -11985,9 +11986,8 @@
 			)
 		)
 		(property "Value" "215K"
-			(at 107.188 99.314 90)
-			(hide yes)
-			(show_name yes)
+			(at 102.87 99.568 90)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -12036,15 +12036,15 @@
 			(uuid "0580262e-19e2-4bd6-9cd1-81ebf2ce1c26")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "215K")
+					(reference "R_RT")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "215K")
+					(reference "R_RT")
 					(unit 1)
 				)
 			)
@@ -12120,7 +12120,7 @@
 			(uuid "622115dd-57ac-4315-82e5-4d419ff79972")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR013")
 					(unit 1)
@@ -12208,7 +12208,7 @@
 			(uuid "b11317a5-3221-4751-8277-6e5526ff3df3")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C12")
 					(unit 1)
@@ -12293,7 +12293,7 @@
 			(uuid "db98f4ac-779e-4870-8c60-c3aa6fcac02e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR015")
 					(unit 1)
@@ -12381,7 +12381,7 @@
 			(uuid "10972d37-253e-436b-92fc-fe65eee96eb3")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_S1")
 					(unit 1)
@@ -12507,7 +12507,7 @@
 			(uuid "5135831d-f5a5-4b0a-983a-8b2d8d916b04")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M3")
 					(unit 1)
@@ -12593,7 +12593,7 @@
 			(uuid "843875bb-133a-4fa4-8882-6bffc3e6979e")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACI1")
 					(unit 1)
@@ -12618,7 +12618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd19144e-8111-4cfb-b5ef-a024c5e3b411")
-		(property "Reference" "110K3"
+		(property "Reference" "R_SHDN1"
 			(at 82.55 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -12679,15 +12679,15 @@
 			(uuid "f79c2f9e-5ff6-4f71-a470-1c3693695630")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K3")
+					(reference "R_SHDN1")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K3")
+					(reference "R_SHDN1")
 					(unit 1)
 				)
 			)
@@ -12704,8 +12704,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0e1456e-c48c-4d45-aec6-a139e8fffafa")
-		(property "Reference" "68nF"
-			(at 132.334 146.558 90)
+		(property "Reference" "C_CLK"
+			(at 134.62 146.304 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12715,9 +12716,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "#"
-			(at 134.62 146.304 90)
-			(hide yes)
+		(property "Value" "68nF"
+			(at 132.334 146.558 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12767,15 +12767,15 @@
 			(uuid "39c42368-5199-433a-bd75-7c8a315ed638")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "68nF")
+					(reference "C_CLK")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "68nF")
+					(reference "C_CLK")
 					(unit 1)
 				)
 			)
@@ -12855,7 +12855,7 @@
 			(uuid "212b5231-2a4b-4c0e-a8b7-b04c166a55bc")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_S2")
 					(unit 1)
@@ -12939,7 +12939,7 @@
 			(uuid "bf996494-ddf1-425a-890c-117dad0dde80")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR01")
 					(unit 1)
@@ -13025,7 +13025,7 @@
 			(uuid "b9e845ee-261a-4509-bda1-c507f591dc4e")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_DACO2")
 					(unit 1)
@@ -13287,7 +13287,7 @@
 			(uuid "4e8b3704-a33f-42c9-945a-d2cadc9c5df2")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "MPPT")
 					(unit 1)
@@ -13376,7 +13376,7 @@
 			(uuid "469222e4-d77d-4cd2-9c7f-c93dc25fb191")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C4")
 					(unit 1)
@@ -13501,7 +13501,7 @@
 			(uuid "a7513b96-0044-40f6-8c26-baac846b0a4d")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "M1")
 					(unit 1)
@@ -13526,7 +13526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd499dd8-a132-4407-8cd0-135169437e0c")
-		(property "Reference" "110K1"
+		(property "Reference" "R_SHDN2"
 			(at 95.25 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -13587,15 +13587,15 @@
 			(uuid "a1fe4834-849b-4d7c-904c-35de46778a10")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
-					(reference "110K1")
+					(reference "R_SHDN2")
 					(unit 1)
 				)
 			)
 			(project "Master_PDU"
 				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/e961048c-2a5d-43b6-82d4-ff5073dc20b1"
-					(reference "110K1")
+					(reference "R_SHDN2")
 					(unit 1)
 				)
 			)
@@ -13672,7 +13672,7 @@
 			(uuid "7b197841-af2d-4fb8-b683-a514514befef")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR016")
 					(unit 1)
@@ -13762,7 +13762,7 @@
 			(uuid "0b89e10d-aec2-44c6-96ed-c9236527ff54")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "D1")
 					(unit 1)
@@ -13873,7 +13873,7 @@
 			(uuid "07e36691-14c2-4ba2-8fc8-474b72bd4bc8")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "DB1")
 					(unit 1)
@@ -13969,7 +13969,7 @@
 			(uuid "719a4163-a19f-43ea-b3ff-979d4f491921")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "D1")
 					(unit 1)
@@ -14054,7 +14054,7 @@
 			(uuid "933b3f57-d469-49b4-a271-a653ecf022b6")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR09")
 					(unit 1)
@@ -14140,7 +14140,7 @@
 			(uuid "3fdecf88-808e-4a04-aa1e-a2a1e8bdcc5c")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "R_SENSE2")
 					(unit 1)
@@ -14224,7 +14224,7 @@
 			(uuid "19d6e743-0765-4a6f-baa6-721e7efa7293")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR03")
 					(unit 1)
@@ -14308,7 +14308,7 @@
 			(uuid "f612b49b-25bb-4644-a900-eb9934e99d3d")
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR05")
 					(unit 1)
@@ -14393,7 +14393,7 @@
 			(uuid "a655f15f-8fb8-46e1-b12e-b3c08998da94")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "#PWR06")
 					(unit 1)
@@ -14481,7 +14481,7 @@
 			(uuid "019b9ae4-cf2c-4113-882f-84a999b6c9c5")
 		)
 		(instances
-			(project ""
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(reference "C_VC1")
 					(unit 1)
@@ -14522,7 +14522,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "sacd/ADI LT8491/untitled.kicad_sch"
 			(at 302.26 28.5246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14534,7 +14534,7 @@
 			)
 		)
 		(instances
-			(project "ADI LT8491"
+			(project "ADI_LT8491"
 				(path "/c1cdcb65-5505-431e-bd4c-3acb64b77ec7"
 					(page "2")
 				)
@@ -14544,11 +14544,6 @@
 					(page "5")
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "Main")
 		)
 	)
 )
