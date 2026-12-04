@@ -16146,7 +16146,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "31cd6824-efdf-4aad-8bb9-3036fd40a03c")
 		(property "Reference" "C1"
@@ -19035,7 +19035,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 72.39 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -22688,7 +22688,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 72.39 97.028 90)
 			(hide yes)
 			(show_name no)
