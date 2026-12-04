@@ -6104,7 +6104,7 @@
 	)
 	(text "G1 Pin 4"
 		(exclude_from_sim no)
-		(at 385.064 24.384 0)
+		(at 373.634 24.384 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6133,26 +6133,6 @@
 		)
 		(uuid "18163823-0a5a-4e24-aca6-51e152d6eef2")
 	)
-	(text "U4 pin 68"
-		(exclude_from_sim no)
-		(at 340.106 23.876 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "28ec2c7f-b770-4d2e-a6a3-9adb1f504c0b")
-	)
-	(text "delete if no usb"
-		(exclude_from_sim no)
-		(at 339.09 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "34841f19-271a-43c4-bcc9-7ca563a8885d")
-	)
 	(text "Internal R_pd range is 36 to 113 kohms at 3v3\n10kohm pull-up resistor yields\n3.3V*(R_pd/(10kohm+R_pd)\nvoltage range is 2.583V to 3.032V,\nmore than 0.7*VDD=2.31V required,\nbut kinda close"
 		(exclude_from_sim no)
 		(at 16.256 173.736 0)
@@ -6166,7 +6146,7 @@
 	)
 	(text "U2 pin 3"
 		(exclude_from_sim no)
-		(at 361.95 23.876 0)
+		(at 350.52 23.876 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6186,7 +6166,7 @@
 	)
 	(text "U4 pin 69"
 		(exclude_from_sim no)
-		(at 351.282 23.876 0)
+		(at 339.852 23.876 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6434,7 +6414,7 @@
 	)
 	(text "U3 pin 8"
 		(exclude_from_sim no)
-		(at 373.634 24.13 0)
+		(at 362.204 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6485,7 +6465,7 @@
 		(uuid "0481786c-1b2e-4972-9a51-9e15c72babd5")
 	)
 	(junction
-		(at 349.25 25.4)
+		(at 337.82 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06905a96-b7c4-4fd9-a4f1-31138b16e4c7")
@@ -6509,12 +6489,6 @@
 		(uuid "16c71cd7-d66d-43be-ab55-fc3f39b7a426")
 	)
 	(junction
-		(at 339.09 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1cc290b1-191f-40d8-b737-b40aaa752a99")
-	)
-	(junction
 		(at 111.76 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6527,13 +6501,13 @@
 		(uuid "3376bfc7-062f-4e79-a8d9-09b9de4a5204")
 	)
 	(junction
-		(at 379.73 40.64)
+		(at 368.3 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "376df7a6-5a6e-401a-8c8d-cb200b3e3428")
 	)
 	(junction
-		(at 359.41 40.64)
+		(at 347.98 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38d1ebca-4104-491f-b699-e46b6cc1b910")
@@ -6557,7 +6531,7 @@
 		(uuid "3dd18be2-d5d2-488e-82b9-703ea6319788")
 	)
 	(junction
-		(at 349.25 40.64)
+		(at 337.82 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f1e5c60-59f2-4213-960a-30b0a0435ba2")
@@ -6647,7 +6621,7 @@
 		(uuid "8545a5a3-2d77-4a12-b7c7-6796d636abcc")
 	)
 	(junction
-		(at 359.41 25.4)
+		(at 347.98 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "899cbb7a-5bc3-4f2c-8e98-7ae1d87b49b6")
@@ -6707,7 +6681,7 @@
 		(uuid "b776bc82-9eb7-49c2-a77e-88c5f5ba3de7")
 	)
 	(junction
-		(at 369.57 25.4)
+		(at 358.14 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c61d321d-bb41-4cff-b244-5a2a1a465774")
@@ -6731,7 +6705,7 @@
 		(uuid "d2eff7bb-4940-4a1c-8f26-cc1186ecca62")
 	)
 	(junction
-		(at 369.57 40.64)
+		(at 358.14 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d32bd41c-415e-4e39-ae7d-6a68815761b3")
@@ -6747,12 +6721,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4b047f9-6778-4983-ad83-9d42b8588cac")
-	)
-	(junction
-		(at 339.09 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dba007a4-d84a-4f75-92d6-b4916805113d")
 	)
 	(junction
 		(at 151.13 223.52)
@@ -6956,7 +6924,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 25.4) (xy 369.57 25.4)
+			(xy 368.3 25.4) (xy 358.14 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7026,16 +6994,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 38.1) (xy 339.09 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a6d6524-7c50-421a-b5cf-d1fa6aa3ee4e")
-	)
-	(wire
-		(pts
 			(xy 172.72 196.85) (xy 157.48 196.85)
 		)
 		(stroke
@@ -7056,7 +7014,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 38.1) (xy 369.57 40.64)
+			(xy 358.14 38.1) (xy 358.14 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7086,7 +7044,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 40.64) (xy 327.66 40.64)
+			(xy 327.66 40.64) (xy 347.98 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7256,7 +7214,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 25.4) (xy 349.25 25.4)
+			(xy 327.66 25.4) (xy 337.82 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7366,7 +7324,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 25.4) (xy 369.57 25.4)
+			(xy 347.98 25.4) (xy 358.14 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7506,7 +7464,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 30.48) (xy 379.73 25.4)
+			(xy 368.3 30.48) (xy 368.3 25.4)
 		)
 		(stroke
 			(width 0)
@@ -7616,16 +7574,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 40.64) (xy 359.41 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a335e54-1173-4029-be53-9a26fd8d8f6d")
-	)
-	(wire
-		(pts
 			(xy 160.02 87.63) (xy 160.02 96.52)
 		)
 		(stroke
@@ -7666,7 +7614,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 25.4) (xy 359.41 30.48)
+			(xy 347.98 25.4) (xy 347.98 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7786,16 +7734,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 25.4) (xy 327.66 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5287ccf3-3177-4634-b73f-aee50701cbba")
-	)
-	(wire
-		(pts
 			(xy 337.82 156.21) (xy 341.63 156.21)
 		)
 		(stroke
@@ -7826,7 +7764,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 25.4) (xy 349.25 30.48)
+			(xy 337.82 25.4) (xy 337.82 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7916,7 +7854,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 25.4) (xy 369.57 30.48)
+			(xy 358.14 25.4) (xy 358.14 30.48)
 		)
 		(stroke
 			(width 0)
@@ -8136,7 +8074,7 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 38.1) (xy 359.41 40.64)
+			(xy 347.98 38.1) (xy 347.98 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8446,7 +8384,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 25.4) (xy 359.41 25.4)
+			(xy 337.82 25.4) (xy 347.98 25.4)
 		)
 		(stroke
 			(width 0)
@@ -8526,7 +8464,7 @@
 	)
 	(wire
 		(pts
-			(xy 349.25 38.1) (xy 349.25 40.64)
+			(xy 337.82 38.1) (xy 337.82 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8596,7 +8534,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 38.1) (xy 379.73 40.64)
+			(xy 368.3 38.1) (xy 368.3 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8716,7 +8654,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 40.64) (xy 359.41 40.64)
+			(xy 358.14 40.64) (xy 347.98 40.64)
 		)
 		(stroke
 			(width 0)
@@ -8763,16 +8701,6 @@
 			(type default)
 		)
 		(uuid "be079ed9-50b5-4ad4-bddb-0582a6dbdeb9")
-	)
-	(wire
-		(pts
-			(xy 339.09 25.4) (xy 339.09 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf6c0bc5-bb60-4262-8b98-b7436dd7b483")
 	)
 	(wire
 		(pts
@@ -9276,7 +9204,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 40.64) (xy 369.57 40.64)
+			(xy 368.3 40.64) (xy 358.14 40.64)
 		)
 		(stroke
 			(width 0)
@@ -13455,374 +13383,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SSI_Passives_v2:C_100nF_0402_50V_X7R")
-		(at 339.09 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "089b1a98-60ab-442e-ac76-5b20fc6b7bdf")
-		(property "Reference" "C23"
-			(at 341.122 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 341.122 31.242 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "package" "M1005"
-			(at 341.122 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "voltage" "50V"
-			(at 341.122 35.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "dielectric" "X7R"
-			(at 341.122 37.338 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "tolerance" "10%"
-			(at 341.122 33.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "part_uid" "RP-01BJ9Y-KRGF41"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer" "Murata"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer_pn" "GRM155R71E104KE14D"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "packaging" "180mm paper taping"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "packaging_qty" "10000"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "temp_coefficient" "X7R"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "operating_temp_max" "+125C"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "operating_temp_min" "-55C"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "material" "Ceramic"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "size" "1.0x0.5x0.5mm"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "capacitance" "100n"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "z_height_nom" "0.5mm"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GCM155R71H104KE02D"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Series" "Murata GCM"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Standard" "Flight"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value Series" "E24"
-			(at 339.09 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52c9bae5-4493-4479-b6c1-8923a9053fed")
-		)
-		(pin "2"
-			(uuid "213b5266-7402-4aa7-9883-62c75b244f1f")
-		)
-		(instances
-			(project "PDU_Master_Sheet"
-				(path "/7a2e3c18-a70b-4851-84e5-27e873303553/66edc327-4ea2-4e41-820d-8c49cd2d541f"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-			(project "PDU_Control_System"
-				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-			(project "Master_PDU"
-				(path "/eb8d545a-8538-4e84-af84-f006a1f33201/42f7af02-9d36-4207-8b8b-380f1acd4c94"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 228.6 219.71 0)
 		(unit 1)
@@ -14865,7 +14425,7 @@
 	)
 	(symbol
 		(lib_id "SSI_Passives_v2:C_100nF_0402_50V_X7R")
-		(at 369.57 34.29 0)
+		(at 358.14 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14875,7 +14435,7 @@
 		(dnp no)
 		(uuid "1f44871e-a5db-4fdd-8d10-fc50482dbc5b")
 		(property "Reference" "C26"
-			(at 371.602 29.21 0)
+			(at 360.172 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14886,7 +14446,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 371.602 31.242 0)
+			(at 360.172 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14897,7 +14457,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14908,7 +14468,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14919,7 +14479,7 @@
 			)
 		)
 		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14930,7 +14490,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 371.602 39.37 0)
+			(at 360.172 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14941,7 +14501,7 @@
 			)
 		)
 		(property "voltage" "50V"
-			(at 371.602 35.306 0)
+			(at 360.172 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14952,7 +14512,7 @@
 			)
 		)
 		(property "dielectric" "X7R"
-			(at 371.602 37.338 0)
+			(at 360.172 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14963,7 +14523,7 @@
 			)
 		)
 		(property "tolerance" "10%"
-			(at 371.602 33.274 0)
+			(at 360.172 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14974,7 +14534,7 @@
 			)
 		)
 		(property "part_uid" "RP-01BJ9Y-KRGF41"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14985,7 +14545,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14996,7 +14556,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R71E104KE14D"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15007,7 +14567,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15018,7 +14578,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15029,7 +14589,7 @@
 			)
 		)
 		(property "temp_coefficient" "X7R"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15040,7 +14600,7 @@
 			)
 		)
 		(property "operating_temp_max" "+125C"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15051,7 +14611,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15062,7 +14622,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15073,7 +14633,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15084,7 +14644,7 @@
 			)
 		)
 		(property "capacitance" "100n"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15095,7 +14655,7 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15106,7 +14666,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15117,7 +14677,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15128,7 +14688,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15139,7 +14699,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15150,7 +14710,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15161,7 +14721,7 @@
 			)
 		)
 		(property "Series" "Murata GCM"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15172,7 +14732,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15183,7 +14743,7 @@
 			)
 		)
 		(property "Standard" "Flight"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15194,7 +14754,7 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 369.57 34.29 0)
+			(at 358.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15437,7 +14997,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16146,7 +15706,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "31cd6824-efdf-4aad-8bb9-3036fd40a03c")
 		(property "Reference" "C1"
@@ -16171,7 +15731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 58.1152 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16486,7 +16046,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -17547,7 +17107,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -17665,7 +17225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 104.14 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -18109,7 +17669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 104.14 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -19035,7 +18595,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 72.39 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -19046,7 +18606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 72.39 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19416,7 +18976,7 @@
 	)
 	(symbol
 		(lib_id "SSI_Passives_v2:C_100nF_0402_50V_X7R")
-		(at 359.41 34.29 0)
+		(at 347.98 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19426,7 +18986,7 @@
 		(dnp no)
 		(uuid "6e8f0de9-5ccc-4d3a-ad9f-1be4253e53b2")
 		(property "Reference" "C25"
-			(at 361.442 29.21 0)
+			(at 350.012 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19437,7 +18997,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 361.442 31.242 0)
+			(at 350.012 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19448,7 +19008,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19459,7 +19019,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19470,7 +19030,7 @@
 			)
 		)
 		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19481,7 +19041,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 361.442 39.37 0)
+			(at 350.012 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19492,7 +19052,7 @@
 			)
 		)
 		(property "voltage" "50V"
-			(at 361.442 35.306 0)
+			(at 350.012 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19503,7 +19063,7 @@
 			)
 		)
 		(property "dielectric" "X7R"
-			(at 361.442 37.338 0)
+			(at 350.012 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19514,7 +19074,7 @@
 			)
 		)
 		(property "tolerance" "10%"
-			(at 361.442 33.274 0)
+			(at 350.012 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19525,7 +19085,7 @@
 			)
 		)
 		(property "part_uid" "RP-01BJ9Y-KRGF41"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19536,7 +19096,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19547,7 +19107,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R71E104KE14D"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19558,7 +19118,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19569,7 +19129,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19580,7 +19140,7 @@
 			)
 		)
 		(property "temp_coefficient" "X7R"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19591,7 +19151,7 @@
 			)
 		)
 		(property "operating_temp_max" "+125C"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19602,7 +19162,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19613,7 +19173,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19624,7 +19184,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19635,7 +19195,7 @@
 			)
 		)
 		(property "capacitance" "100n"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19646,7 +19206,7 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19657,7 +19217,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19668,7 +19228,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19679,7 +19239,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19690,7 +19250,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19701,7 +19261,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19712,7 +19272,7 @@
 			)
 		)
 		(property "Series" "Murata GCM"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19723,7 +19283,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19734,7 +19294,7 @@
 			)
 		)
 		(property "Standard" "Flight"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19745,7 +19305,7 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 359.41 34.29 0)
+			(at 347.98 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21160,7 +20720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ssi_IC:SON127P600X500X90-9N"
+		(property "Footprint" "MR25H40MDF:SON127P500X600X90-9N"
 			(at 72.39 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -21859,7 +21419,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 129.54 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -22688,7 +22248,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 72.39 97.028 90)
 			(hide yes)
 			(show_name no)
@@ -22699,7 +22259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 72.39 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -23754,7 +23314,7 @@
 	)
 	(symbol
 		(lib_id "SSI_Passives_v2:C_100nF_0402_50V_X7R")
-		(at 349.25 34.29 0)
+		(at 337.82 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23764,7 +23324,7 @@
 		(dnp no)
 		(uuid "a2a06e02-cb09-4c37-a502-00fc4ddbd495")
 		(property "Reference" "C24"
-			(at 351.282 29.21 0)
+			(at 339.852 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23775,7 +23335,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 351.282 31.242 0)
+			(at 339.852 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23786,7 +23346,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23797,7 +23357,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23808,7 +23368,7 @@
 			)
 		)
 		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23819,7 +23379,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 351.282 39.37 0)
+			(at 339.852 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23830,7 +23390,7 @@
 			)
 		)
 		(property "voltage" "50V"
-			(at 351.282 35.306 0)
+			(at 339.852 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23841,7 +23401,7 @@
 			)
 		)
 		(property "dielectric" "X7R"
-			(at 351.282 37.338 0)
+			(at 339.852 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23852,7 +23412,7 @@
 			)
 		)
 		(property "tolerance" "10%"
-			(at 351.282 33.274 0)
+			(at 339.852 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23863,7 +23423,7 @@
 			)
 		)
 		(property "part_uid" "RP-01BJ9Y-KRGF41"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23874,7 +23434,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23885,7 +23445,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R71E104KE14D"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23896,7 +23456,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23907,7 +23467,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23918,7 +23478,7 @@
 			)
 		)
 		(property "temp_coefficient" "X7R"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23929,7 +23489,7 @@
 			)
 		)
 		(property "operating_temp_max" "+125C"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23940,7 +23500,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23951,7 +23511,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23962,7 +23522,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23973,7 +23533,7 @@
 			)
 		)
 		(property "capacitance" "100n"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23984,7 +23544,7 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23995,7 +23555,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24006,7 +23566,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24017,7 +23577,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24028,7 +23588,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24039,7 +23599,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24050,7 +23610,7 @@
 			)
 		)
 		(property "Series" "Murata GCM"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24061,7 +23621,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24072,7 +23632,7 @@
 			)
 		)
 		(property "Standard" "Flight"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24083,7 +23643,7 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 349.25 34.29 0)
+			(at 337.82 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24763,7 +24323,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -25382,7 +24942,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 379.73 40.64 0)
+		(at 368.3 40.64 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -25393,7 +24953,7 @@
 		(dnp no)
 		(uuid "ccf149ce-be51-4c42-ba2c-0cd8aaf1e389")
 		(property "Reference" "#PWR048"
-			(at 379.73 46.99 0)
+			(at 368.3 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25404,7 +24964,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 379.73 44.577 0)
+			(at 368.3 44.577 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -25414,7 +24974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 379.73 40.64 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25425,7 +24985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 379.73 40.64 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25436,7 +24996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 379.73 40.64 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26819,7 +26379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "IND_AOTA-B201610S_2p0x1p6x1p0_ABR"
+		(property "Footprint" "SSI_Passives_V2:AOTAB201610S3R3101T"
 			(at 193.04 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -27133,7 +26693,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro-Minature"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 105.41 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27451,7 +27011,7 @@
 	)
 	(symbol
 		(lib_id "SSI_Passives_v2:C_100nF_0402_50V_X7R")
-		(at 379.73 34.29 0)
+		(at 368.3 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27461,7 +27021,7 @@
 		(dnp no)
 		(uuid "e3a6d93c-ffe5-4aaf-85e9-be8eb746305f")
 		(property "Reference" "C27"
-			(at 381.762 29.21 0)
+			(at 370.332 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27472,7 +27032,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 381.762 31.242 0)
+			(at 370.332 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27483,7 +27043,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27494,7 +27054,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM155R71H104KE02D"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27505,7 +27065,7 @@
 			)
 		)
 		(property "Description" "Capacitor 100nF 10% 50V X7R 0402 MLCC, Murata GCM155R71H104KE02D (Flight, CL-000001)"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27516,7 +27076,7 @@
 			)
 		)
 		(property "package" "M1005"
-			(at 381.762 39.37 0)
+			(at 370.332 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27527,7 +27087,7 @@
 			)
 		)
 		(property "voltage" "50V"
-			(at 381.762 35.306 0)
+			(at 370.332 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27538,7 +27098,7 @@
 			)
 		)
 		(property "dielectric" "X7R"
-			(at 381.762 37.338 0)
+			(at 370.332 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27549,7 +27109,7 @@
 			)
 		)
 		(property "tolerance" "10%"
-			(at 381.762 33.274 0)
+			(at 370.332 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27560,7 +27120,7 @@
 			)
 		)
 		(property "part_uid" "RP-01BJ9Y-KRGF41"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27571,7 +27131,7 @@
 			)
 		)
 		(property "manufacturer" "Murata"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27582,7 +27142,7 @@
 			)
 		)
 		(property "manufacturer_pn" "GRM155R71E104KE14D"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27593,7 +27153,7 @@
 			)
 		)
 		(property "packaging" "180mm paper taping"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27604,7 +27164,7 @@
 			)
 		)
 		(property "packaging_qty" "10000"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27615,7 +27175,7 @@
 			)
 		)
 		(property "temp_coefficient" "X7R"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27626,7 +27186,7 @@
 			)
 		)
 		(property "operating_temp_max" "+125C"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27637,7 +27197,7 @@
 			)
 		)
 		(property "operating_temp_min" "-55C"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27648,7 +27208,7 @@
 			)
 		)
 		(property "material" "Ceramic"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27659,7 +27219,7 @@
 			)
 		)
 		(property "size" "1.0x0.5x0.5mm"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27670,7 +27230,7 @@
 			)
 		)
 		(property "capacitance" "100n"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27681,7 +27241,7 @@
 			)
 		)
 		(property "z_height_nom" "0.5mm"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27692,7 +27252,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27703,7 +27263,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27714,7 +27274,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27725,7 +27285,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27736,7 +27296,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27747,7 +27307,7 @@
 			)
 		)
 		(property "Series" "Murata GCM"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27758,7 +27318,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27769,7 +27329,7 @@
 			)
 		)
 		(property "Standard" "Flight"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27780,7 +27340,7 @@
 			)
 		)
 		(property "Value Series" "E24"
-			(at 379.73 34.29 0)
+			(at 368.3 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

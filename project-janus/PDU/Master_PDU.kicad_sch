@@ -621,7 +621,7 @@
 		)
 	)
 	(sheet
-		(at 96.52 138.43)
+		(at 107.95 134.62)
 		(size 59.69 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -637,7 +637,7 @@
 		)
 		(uuid "7e1980f8-5e8d-483e-aa01-06f66f22e78d")
 		(property "Sheetname" "PSMS"
-			(at 96.52 137.7184 0)
+			(at 107.95 133.9084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -648,7 +648,7 @@
 			)
 		)
 		(property "Sheetfile" "psms/schematics/psms_sch.kicad_sch"
-			(at 96.52 175.8446 0)
+			(at 107.95 172.0346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -656,6 +656,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "3.3V" bidirectional
+			(at 107.95 137.16 180)
+			(uuid "559fe7f4-b8ba-4850-878b-c657f1e07fec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3.3V" bidirectional
+			(at 107.95 139.7 180)
+			(uuid "16133fbf-0ab5-48b5-b247-ba81e3dbd150")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3.3V" bidirectional
+			(at 107.95 142.24 180)
+			(uuid "6d72bbac-39aa-4179-9b24-b5a0043b07e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PSMS_ADC" bidirectional
+			(at 107.95 144.78 180)
+			(uuid "0adcb6d6-2b0c-4b8b-ac7a-f99c0a7d40d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT_RAW" bidirectional
+			(at 107.95 147.32 180)
+			(uuid "4ff03f5d-ecff-488f-96e4-d4107dd65088")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
