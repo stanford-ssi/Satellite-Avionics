@@ -13,6 +13,18 @@ From the controller’s `firmware/` directory, with the compiler on `PATH`:
 
 This produces `build/bleps_wheel.bin`, `build/bleps_wheel.elf` and `build/mram_programmer.elf`. The normal build fetches can2040 v1.7.0, which is GPLv3. Configure the vehicle bitrate and wheel node with `-DROTOR_CAN_BITRATE=500000 -DROTOR_CAN_NODE_ID=0`, replacing those defaults as needed. For a build without CAN, pass `-DROTOR_USE_CAN2040=OFF`. To compile just the programmer, pass `-DROTOR_PROGRAMMER_ONLY=ON`. [can2040](https://github.com/KevinOConnor/can2040/tree/v1.7.0)
 
+## C++ image and host tests
+
+The C image `bleps_wheel` remains the default and is the one to program. A C++ port of the same firmware is in `src/control`, `src/hw`, `src/drive` and `src/app`. To build it as well, add `-DROTOR_BUILD_CPP=ON` to the configure line above; `cmake --build build` then also produces `build/bleps_wheel_cpp.bin` and `build/bleps_wheel_cpp.elf`. Without that option the target exists but is built only on request, with `cmake --build build --target bleps_wheel_cpp`. `-DROTOR_USE_CAN2040=OFF` applies to both images.
+
+Neither image has run on hardware. The only evidence that the C++ port behaves like the C is the host golden-master test, which runs each firmware against a simulated board, motor and CAN bus and compares every external effect with traces recorded from the C. It needs `/usr/bin/clang`, CMake and Ninja, not the Pico toolchain. From `firmware/`:
+
+    tests/run.sh --regen       # once after cloning: record the traces from the reference C
+    tests/run.sh               # reference C, 41 scenarios
+    tests/run.sh --dut cxx     # C++ port, same scenarios and traces
+
+Each prints one line per scenario and exits 0 only if every trace matches. Build output goes to `$FINERTIA_TEST_BUILD`, by default under `$TMPDIR`. `tests/README.md` describes the model, the scenarios, coverage and what the comparison does not cover, such as real interrupt timing and the target's floating-point code generation.
+
 ## First programming and recovery
 
 1. Leave J2.1 motor VBATT disconnected. Supply regulated 3.3 V to J2.5 with return to J2.2 or J2.4. This is the Mk 1.1 pinout; Mk 1.0 had 3.3 V on J2.4 and ground on J2.5. With logic power off and the motor detached, solder-bridge the normally open rear JP1 (marked WD) to inhibit the external watchdog. Seat a TC2030-CTX-NL cable on J1 on the rear of the bare board. Use the normal Cortex orientation from the cable drawing. The fixture contacts are numbered as follows. [Tag-Connect cable drawing](https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf)

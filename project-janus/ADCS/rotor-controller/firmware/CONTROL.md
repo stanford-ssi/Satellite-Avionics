@@ -15,7 +15,7 @@ Every payload begins with one opcode. Multibyte fields are little-endian. Length
 | `02` | 1 | Read the latest inline phase-current ADC samples while running. |
 | `10` | 1 | Disarm and coast. Acknowledge a latched fault after its cause has cleared. |
 | `11` | 2 | Arm with confirmation byte `A5`. The shaft must be stopped with a valid Hall state and committed configuration. |
-| `12` | 3 | Command signed integer rpm as `int16`, within the configured speed ceiling and the absolute ±3,000 rpm limit. Zero disarms and coasts. |
+| `12` | 3 | Command signed integer rpm as `int16`, within the configured speed ceiling and the absolute ±4,000 rpm limit. Zero disarms and coasts. |
 | `20` | 1 | Begin a fresh configuration while disarmed. This removes permission to arm until the next successful commit. |
 | `21` | 8 | Set a pair of Hall boundaries. Supply pair index `0`, `1`, or `2`, then two records of `uint8 state, uint16 angle`. |
 | `22` | 6 | Set one gain or limit. Supply parameter index followed by four bytes of IEEE 754 binary32. |
@@ -30,7 +30,7 @@ Hall A is state bit 0, B is bit 1, and C is bit 2. Enter all six legal states in
 | 2 | Speed-loop proportional gain, ampere per rpm |
 | 3 | Speed-loop integral gain, ampere per rpm-second |
 | 4 | Phase peak current limit in amperes, at most 0.100 A |
-| 5 | Speed ceiling in rpm, at most 3,000 rpm |
+| 5 | Speed ceiling in rpm, at most 4,000 rpm |
 
 Set positive, bench-validated gains. Begin with the shaft guarded, a low speed ceiling and current limit, and a current-limited motor supply with known reverse-current behavior. The ARM command calibrates the inline ADC zero with the bridge asleep after the Hall signals have been quiet. Validate both phase current signs and gain against an external measurement, including while PWM is running. Verify the Hall angle and running current at low speed and limit before raising them. The PCB temperature does not establish winding temperature or the tested motor's safe current limit.
 

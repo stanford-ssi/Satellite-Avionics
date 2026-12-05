@@ -4,7 +4,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#define DRIVE_MAX_RPM 3000.0f
+#define DRIVE_MAX_RPM 4000.0f
 #define DRIVE_MAX_PHASE_PEAK_A 0.100f
 #define DRIVE_COMMAND_LEASE_MS 250
 
