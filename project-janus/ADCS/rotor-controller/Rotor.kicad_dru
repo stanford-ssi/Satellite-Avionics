@@ -1,12 +1,16 @@
 (version 1)
 
+# Fabrication limits are JLCPCB's published capabilities for multilayer 1 oz boards
+# (https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-04). The board-wide
+# minimums are in Board Setup; the rules below add the limits Board Setup cannot express.
+
 (rule "Tag-Connect contact keepout clearance"
-    (layer "B.Cu")
+    (layer "F.Cu")
     (condition "A.Type == 'Pad' && A.memberOfFootprint('J1') && (B.Type == 'Track' || B.Type == 'Via' || B.Type == 'Zone')")
     (constraint clearance (min 0.508mm)))
 
 (rule "Tag-Connect contact field"
-    (layer "B.Cu")
+    (layer "F.Cu")
     (condition "A.intersectsArea('Tag-Connect contact keepout')")
     (constraint disallow track via))
 
@@ -19,20 +23,65 @@
     (condition "A.Type == 'Track' && A.NetName != '+3V3' && A.NetName != 'VBATT' && A.NetName != '/Motor control/VCORE'")
     (constraint disallow track))
 
-(rule "Set component-side ground pour back from CAN traces"
-    (layer "F.Cu")
-    (condition "A.Type == 'Zone' && A.NetName == 'GND' && B.Type == 'Track' && (B.NetName == '/CAN and housekeeping/CAN_H' || B.NetName == '/CAN and housekeeping/CAN_L')")
-    (constraint clearance (min 0.40mm)))
-
 (rule "Keep ordinary routing at 0.13 mm minimum"
     (condition "A.Type == 'Track' && A.NetName != '/CAN and housekeeping/CAN_H' && A.NetName != '/CAN and housekeeping/CAN_L'")
     (constraint track_width (min 0.13mm)))
 
-(rule "CAN differential geometry on L1"
-    (layer "F.Cu")
-    (condition "A.NetName == '/CAN and housekeeping/CAN_H' || A.NetName == '/CAN and housekeeping/CAN_L'")
-    (constraint track_width (min 0.115mm) (opt 0.115mm) (max 0.115mm)))
+# CAN pair: 120 ohm differential on an outer layer over the adjacent ground plane, from
+# JLCPCB's impedance calculator for JLC06161H-2116A (0.1064 mm tracks, 0.400 mm apart,
+# read 2026-12-04). L1 over L2 and L6 over L5 have the same 0.1164 mm prepreg.
+(rule "CAN differential geometry on L1 and L6"
+    (layer outer)
+    (condition "A.Type == 'Track' && (A.NetName == '/CAN and housekeeping/CAN_H' || A.NetName == '/CAN and housekeeping/CAN_L')")
+    (constraint track_width (min 0.1064mm) (opt 0.1064mm) (max 0.1064mm)))
+
+(rule "Keep CAN off L3"
+    (layer "In2.Cu")
+    (condition "A.Type == 'Track' && (A.NetName == '/CAN and housekeeping/CAN_H' || A.NetName == '/CAN and housekeeping/CAN_L')")
+    (constraint disallow track))
+
+(rule "Set outer-layer ground pour back from CAN traces"
+    (layer outer)
+    (condition "A.Type == 'Zone' && A.NetName == 'GND' && B.Type == 'Track' && (B.NetName == '/CAN and housekeeping/CAN_H' || B.NetName == '/CAN and housekeeping/CAN_L')")
+    (constraint clearance (min 0.40mm)))
 
 (rule "Keep RP2350 switch node and filtered analog supply on top"
     (condition "(A.NetName == 'Net-(U1-VREG_AVDD)' || A.NetName == 'Net-(U1-VREG_LX)') && (A.Type == 'Via' || (A.Type == 'Track' && A.Layer != 'F.Cu'))")
     (constraint disallow track via))
+
+# JLCPCB: SMD pad to pad, different nets, 0.15 mm.
+(rule "JLCPCB pad to pad"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+    (constraint clearance (min 0.15mm)))
+
+# JLCPCB: through vias only on the standard process.
+(rule "Through vias only"
+    (constraint disallow blind_via buried_via micro_via))
+
+# JLCPCB: non-plated hole to track 0.2 mm. 0.25 mm kept from Mk 1.1.
+(rule "Non-plated hole to copper"
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+    (constraint hole_clearance (min 0.25mm)))
+
+# The board has no plated component holes. These three guard a later through-hole part
+# and take JLCPCB's recommended values: plated hole to track 0.35 mm (minimum 0.28 mm,
+# 0.3 mm on inner layers), annular ring 0.20 mm (minimum 0.15 mm), pad hole to hole 0.45 mm.
+# They have not been exercised.
+(rule "Plated pad hole to copper"
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+    (constraint hole_clearance (min 0.35mm)))
+
+(rule "Plated pad annular ring"
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+    (constraint annular_width (min 0.20mm)))
+
+(rule "Pad hole to pad hole"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+    (constraint hole_to_hole (min 0.45mm)))
+
+# JLCPCB: pad to legend 0.15 mm. Board Setup's silk clearance covers legend to legend
+# and legend to board edge only, so the pad limit is a rule.
+(rule "JLCPCB pad to legend"
+    (severity warning)
+    (condition "A.Type == 'Pad'")
+    (constraint silk_clearance (min 0.15mm)))

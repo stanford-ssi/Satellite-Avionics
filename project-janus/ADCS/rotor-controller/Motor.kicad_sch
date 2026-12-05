@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "Motor drive and rotor feedback")
-		(date "2026-11-27")
-		(rev "Mk 1.1")
+		(date "2026-12-03")
+		(rev "Mk 1.2")
 		(company "Stanford Student Space Initiative")
 		(comment 1 "Bleps spacecraft | ADCS")
 	)
@@ -607,7 +607,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MotorParts:DRV8311PQRRWRQ1"
+		(symbol "MotorParts:DRV8311HRRWR"
 			(pin_names
 				(offset 0.9)
 			)
@@ -626,7 +626,7 @@
 					)
 				)
 			)
-			(property "Value" "DRV8311PQRRWRQ1"
+			(property "Value" "DRV8311HRRWR"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -636,7 +636,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:Texas_RRW0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm"
+			(property "Footprint" "RotorPackages:Texas_RRW0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -647,7 +647,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8311.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -658,7 +658,7 @@
 					)
 				)
 			)
-			(property "Description" "Three-phase motor driver with tSPI duty registers and three low-side current-sense outputs"
+			(property "Description" "Three-phase motor driver, hardware interface: INHx/INLx PWM inputs, GAIN, SLEW and MODE straps, three low-side current-sense outputs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -669,7 +669,29 @@
 					)
 				)
 			)
-			(symbol "DRV8311PQRRWRQ1_1_1"
+			(property "MPN" "DRV8311HRRWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.15 1.15)
+					)
+				)
+			)
+			(symbol "DRV8311HRRWR_1_1"
 				(rectangle
 					(start -30.48 31.75)
 					(end 30.48 -31.75)
@@ -897,10 +919,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -34.29 -21.59 0)
+				(pin input line
+					(at -34.29 11.43 0)
 					(length 3.81)
-					(name "NC"
+					(name "INHC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -916,9 +938,9 @@
 					)
 				)
 				(pin input line
-					(at 21.59 -35.56 90)
+					(at -34.29 16.51 0)
 					(length 3.81)
-					(name "AD1"
+					(name "INHB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -934,9 +956,9 @@
 					)
 				)
 				(pin input line
-					(at 12.7 -35.56 90)
+					(at -34.29 21.59 0)
 					(length 3.81)
-					(name "AD0"
+					(name "INHA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -987,10 +1009,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -34.29 -26.67 0)
+				(pin input line
+					(at -34.29 3.81 0)
 					(length 3.81)
-					(name "NC"
+					(name "INLA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1006,9 +1028,9 @@
 					)
 				)
 				(pin input line
-					(at -34.29 -3.81 0)
+					(at -34.29 -1.27 0)
 					(length 3.81)
-					(name "PWM_SYNC"
+					(name "INLB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1024,9 +1046,9 @@
 					)
 				)
 				(pin input line
-					(at -34.29 6.35 0)
+					(at -34.29 -6.35 0)
 					(length 3.81)
-					(name "~{SCS}"
+					(name "INLC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1041,10 +1063,10 @@
 						)
 					)
 				)
-				(pin tri_state line
-					(at -34.29 11.43 0)
+				(pin input line
+					(at 34.29 20.32 180)
 					(length 3.81)
-					(name "SDO"
+					(name "GAIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1060,9 +1082,9 @@
 					)
 				)
 				(pin input line
-					(at -34.29 16.51 0)
+					(at 12.7 -35.56 90)
 					(length 3.81)
-					(name "SDI"
+					(name "SLEW"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1078,9 +1100,9 @@
 					)
 				)
 				(pin input line
-					(at -34.29 21.59 0)
+					(at 34.29 22.86 180)
 					(length 3.81)
-					(name "SCLK"
+					(name "MODE"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1779,6 +1801,17 @@
 		)
 		(uuid "d73cb493-d4f3-427c-8dae-b79cb6c60160")
 	)
+	(text "The RP2350 generates the three PWM signals (INHA to INHC)."
+		(exclude_from_sim no)
+		(at 73.66 154.94 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "163f7ea7-ef71-46e8-a69e-82071dc6bf10")
+	)
 	(text "2610T006B motor drive"
 		(exclude_from_sim no)
 		(at 66.04 36.83 0)
@@ -1791,7 +1824,7 @@
 		)
 		(uuid "1d246000-2547-50b5-8aba-e1430f876998")
 	)
-	(text "Phase B"
+	(text "Phase C"
 		(exclude_from_sim no)
 		(at 274.32 123.19 0)
 		(effects
@@ -1803,7 +1836,18 @@
 		)
 		(uuid "26e94f00-fc67-540b-a56f-da4c46df7ab9")
 	)
-	(text "Phase C low-side cross-check"
+	(text "DRV_OUT_EN low sets INLA to INLC low: outputs Hi-Z (coast)."
+		(exclude_from_sim no)
+		(at 73.66 158.75 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "2e0c76ff-eb96-4225-9437-d1b9318698a6")
+	)
+	(text "Phase B low-side cross-check"
 		(exclude_from_sim no)
 		(at 198.12 134.62 0)
 		(effects
@@ -1827,7 +1871,7 @@
 		)
 		(uuid "336e5c73-f2db-52a1-94be-b28d89b858f4")
 	)
-	(text "C25 to pin 8, C26 to pin 7."
+	(text "C25 and C53 at pin 8, C26 at pin 7. C24 at the power entry."
 		(exclude_from_sim no)
 		(at 105.41 49.53 0)
 		(effects
@@ -1838,7 +1882,18 @@
 		)
 		(uuid "3a5319e8-6932-519f-8fd9-bbba2e9bbee8")
 	)
-	(text "Bus-voltage sense, 0.130 V/V.  2.9 kΩ source, no capacitor."
+	(text "SLEW: 0 Ω gives 35 V/µs, 47 kΩ gives 75 V/µs, open gives 180 V/µs."
+		(exclude_from_sim no)
+		(at 175.26 163.83 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "400b1f30-bda1-4fd9-b10b-3a5b6f446def")
+	)
+	(text "Bus-voltage sense, 0.0266 V/V: 8.4 V reads 0.22 V."
 		(exclude_from_sim no)
 		(at 73.66 86.36 0)
 		(effects
@@ -1872,7 +1927,7 @@
 		)
 		(uuid "4febff73-09fd-5282-8de8-4c974264bd25")
 	)
-	(text "C36 to C38 are not fitted. Their pads under J3 are the Hall probe points. Fit 1 nF if Hall edges glitch."
+	(text "C36 to C38 are not fitted. Their pads, on the shaft face west of J3, are the Hall probe points. Fit 1 nF if Hall edges glitch."
 		(exclude_from_sim no)
 		(at 71.12 190.5 0)
 		(effects
@@ -1895,17 +1950,6 @@
 		)
 		(uuid "5a2ed351-d2ea-5441-ab8f-cdad9f4be431")
 	)
-	(text "tSPI address 0"
-		(exclude_from_sim no)
-		(at 163.83 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "611f2563-e341-53e6-be67-dfbf3897965e")
-	)
 	(text "3 mA gives 15 mV at the ADC input (0.100 Ω × 50 V/V). Use Kelvin taps at each shunt."
 		(exclude_from_sim no)
 		(at 274.32 55.88 0)
@@ -1917,7 +1961,18 @@
 		)
 		(uuid "72ab7394-4373-5cd1-80ca-b928eb78639d")
 	)
-	(text "8.4 V reads 1.10 V, 24 V reads 3.13 V."
+	(text "U7 pull-downs (160 to 200 kΩ) hold this during RP2350 reset."
+		(exclude_from_sim no)
+		(at 73.66 162.56 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "7652849b-9008-4c12-8fb2-af9d79d00b7c")
+	)
+	(text "GP29 under 0.5 V to 18 V with 3.3 V off.  C52 at U1."
 		(exclude_from_sim no)
 		(at 73.66 90.17 0)
 		(effects
@@ -1928,6 +1983,17 @@
 		)
 		(uuid "8a3d9a2a-3125-4103-99f2-5e25786d6bea")
 	)
+	(text "MODE and GAIN tied to AVDD: 3x PWM, 5 A OCP, CSA gain 2 V/A."
+		(exclude_from_sim no)
+		(at 73.66 166.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "ce7ff746-95ab-4b4c-b178-8f2474433cca")
+	)
 	(junction
 		(at 140.97 232.41)
 		(diameter 0)
@@ -1935,10 +2001,16 @@
 		(uuid "0163aa83-0d0d-4742-8276-bb449e335873")
 	)
 	(junction
-		(at 123.19 55.88)
+		(at 196.85 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "103ab44f-e419-54b3-862d-1b60237a8715")
+		(uuid "0489da6e-a7ea-4778-9d6f-c45e645c23e4")
+	)
+	(junction
+		(at 119.38 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "056abac5-c58b-453d-87ea-27f96a49e4ee")
 	)
 	(junction
 		(at 335.28 99.06)
@@ -1957,12 +2029,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22d9f20c-850e-52f2-98ab-28bee9c3c5df")
-	)
-	(junction
-		(at 110.49 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23be9449-019c-52d8-a49f-29a6ddfdc535")
 	)
 	(junction
 		(at 318.77 129.54)
@@ -2001,6 +2067,12 @@
 		(uuid "791ed5d5-e2cf-50f5-acd9-bf3ed75756b8")
 	)
 	(junction
+		(at 119.38 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d54e48f-bc15-4e89-a496-bc4452569225")
+	)
+	(junction
 		(at 85.09 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2013,16 +2085,10 @@
 		(uuid "825788f5-092f-5574-ae03-c4bc3c31860a")
 	)
 	(junction
-		(at 171.45 160.02)
+		(at 196.85 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "847a0131-95c1-50f2-8e4f-5fd18f271b71")
-	)
-	(junction
-		(at 97.79 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "870589b3-b52f-5f9c-8b20-99a6972c1ba6")
+		(uuid "8a374a2a-52b2-486e-9f97-9cf052916140")
 	)
 	(junction
 		(at 318.77 68.58)
@@ -2055,12 +2121,6 @@
 		(uuid "b38e99a8-63d2-5c82-99ea-3ce7eaa1fc7e")
 	)
 	(junction
-		(at 110.49 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b59cab1c-6546-5d78-9c9a-284f1e08ee3c")
-	)
-	(junction
 		(at 284.48 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2077,6 +2137,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b96c9e95-7fa3-5124-87e8-06de0686f0a3")
+	)
+	(junction
+		(at 78.74 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdb436b2-d59e-4336-97a1-f09a8ce4e317")
 	)
 	(junction
 		(at 148.59 160.02)
@@ -2133,20 +2199,12 @@
 		(uuid "fe04fde8-a04f-5869-85c9-1d7f86b7e702")
 	)
 	(no_connect
-		(at 124.46 138.43)
-		(uuid "428bd3c9-221e-5f2d-8767-b5d0b8a1e3ce")
-	)
-	(no_connect
 		(at 193.04 132.08)
 		(uuid "82e1e2b8-1224-542a-b377-381c8c63441a")
 	)
 	(no_connect
-		(at 193.04 137.16)
+		(at 193.04 142.24)
 		(uuid "ccd5101e-21d4-570e-a2b6-47256623f1d3")
-	)
-	(no_connect
-		(at 124.46 143.51)
-		(uuid "df288830-c9c1-5df1-a239-72779474bf2f")
 	)
 	(wire
 		(pts
@@ -2160,6 +2218,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 67.31) (xy 78.74 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "007d585b-e0d0-4f0d-9262-9fd14a15edeb")
+	)
+	(wire
+		(pts
 			(xy 123.19 195.58) (xy 133.35 195.58)
 		)
 		(stroke
@@ -2167,6 +2235,26 @@
 			(type default)
 		)
 		(uuid "026997a3-e204-5df1-9b49-6d7906fd226b")
+	)
+	(wire
+		(pts
+			(xy 109.22 113.03) (xy 119.38 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a9d55c-2a83-40e3-aa22-ae450cbf8a72")
+	)
+	(wire
+		(pts
+			(xy 171.45 152.4) (xy 171.45 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0489b265-7f76-4630-8c0c-3e01928d6853")
 	)
 	(wire
 		(pts
@@ -2190,23 +2278,13 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 69.85) (xy 123.19 74.93)
+			(xy 193.04 91.44) (xy 196.85 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "095bef9f-703c-5c44-b438-48f65efcbc38")
-	)
-	(wire
-		(pts
-			(xy 110.49 69.85) (xy 110.49 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18fbf4ab-bee2-58d8-a775-7f2701c2a6fb")
+		(uuid "0834249f-0e90-4730-8a91-2b8b6620ef4e")
 	)
 	(wire
 		(pts
@@ -2240,16 +2318,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 55.88) (xy 110.49 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe95758-26e0-49ea-82d3-7a36eaae199b")
-	)
-	(wire
-		(pts
 			(xy 133.35 226.06) (xy 133.35 232.41)
 		)
 		(stroke
@@ -2260,6 +2328,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 67.31) (xy 85.09 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21b54ca5-8b97-4435-87b0-a8d9b021851c")
+	)
+	(wire
+		(pts
 			(xy 284.48 157.48) (xy 299.72 157.48)
 		)
 		(stroke
@@ -2267,16 +2345,6 @@
 			(type default)
 		)
 		(uuid "240c3e12-9a7a-589a-9d05-a42eecde9d1e")
-	)
-	(wire
-		(pts
-			(xy 318.77 78.74) (xy 313.69 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26410d91-51a0-5425-8d4d-1a1a601a275a")
 	)
 	(wire
 		(pts
@@ -2340,6 +2408,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 76.2) (xy 78.74 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e6ea24-2a53-4ac9-9bf8-3d2c3c6735a8")
+	)
+	(wire
+		(pts
 			(xy 93.98 201.93) (xy 133.35 201.93)
 		)
 		(stroke
@@ -2347,6 +2425,16 @@
 			(type default)
 		)
 		(uuid "3475d2fd-8e0c-5841-87d4-4f7272d3db81")
+	)
+	(wire
+		(pts
+			(xy 196.85 91.44) (xy 196.85 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "349b6e49-099c-49db-b654-fb7836f305af")
 	)
 	(wire
 		(pts
@@ -2380,23 +2468,13 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 55.88) (xy 97.79 55.88)
+			(xy 171.45 162.56) (xy 171.45 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "385c019c-ed8c-4fa1-9345-cd40c3a704bc")
-	)
-	(wire
-		(pts
-			(xy 171.45 160.02) (xy 180.34 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39287f10-68aa-5889-86d9-2e8b9b8e9aa8")
+		(uuid "392407d2-5b3a-48f9-aa05-6484f952e239")
 	)
 	(wire
 		(pts
@@ -2407,36 +2485,6 @@
 			(type default)
 		)
 		(uuid "3c8dee64-97b3-56ff-a334-80b3ff754d3a")
-	)
-	(wire
-		(pts
-			(xy 97.79 55.88) (xy 97.79 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d68b001-4e55-5432-a8f0-8ed8f6998b1c")
-	)
-	(wire
-		(pts
-			(xy 110.49 74.93) (xy 110.49 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ff527f6-246b-5abe-8f0d-28733a355d6c")
-	)
-	(wire
-		(pts
-			(xy 97.79 69.85) (xy 97.79 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40d7ba76-7771-5327-913a-3ffdbbc516b5")
 	)
 	(wire
 		(pts
@@ -2480,6 +2528,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 118.11) (xy 119.38 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "474ec6db-2485-4069-af8e-6ed81afdf4e1")
+	)
+	(wire
+		(pts
 			(xy 193.04 111.76) (xy 203.2 111.76)
 		)
 		(stroke
@@ -2487,16 +2545,6 @@
 			(type default)
 		)
 		(uuid "481b54bf-a7a5-59ee-bf39-1c488b11f32f")
-	)
-	(wire
-		(pts
-			(xy 180.34 152.4) (xy 180.34 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48460ce8-26ae-5fe7-9689-1b40db61123a")
 	)
 	(wire
 		(pts
@@ -2570,6 +2618,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 118.11) (xy 124.46 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52dbf098-d100-407f-94bf-b70a177efdf0")
+	)
+	(wire
+		(pts
 			(xy 133.35 201.93) (xy 149.86 201.93)
 		)
 		(stroke
@@ -2577,16 +2635,6 @@
 			(type default)
 		)
 		(uuid "53eb5e54-1e9a-57bd-a2e4-c7e0c40f43db")
-	)
-	(wire
-		(pts
-			(xy 193.04 91.44) (xy 210.82 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "560948ac-17b4-4efd-9f5b-28eeff9b257e")
 	)
 	(wire
 		(pts
@@ -2710,16 +2758,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 55.88) (xy 123.19 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ee96583-6502-4423-8e93-dceb1ea52e7d")
-	)
-	(wire
-		(pts
 			(xy 148.59 160.02) (xy 158.75 160.02)
 		)
 		(stroke
@@ -2777,6 +2815,16 @@
 			(type default)
 		)
 		(uuid "67a8b25d-3005-5fe4-9b98-62b586f62419")
+	)
+	(wire
+		(pts
+			(xy 196.85 93.98) (xy 196.85 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6824ee01-86c3-4df1-9721-060368e6845c")
 	)
 	(wire
 		(pts
@@ -2840,6 +2888,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 91.44) (xy 210.82 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78cffc55-f47e-4cde-a773-b792ae8d8794")
+	)
+	(wire
+		(pts
 			(xy 212.09 142.24) (xy 226.06 142.24)
 		)
 		(stroke
@@ -2900,6 +2958,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 113.03) (xy 119.38 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88b09020-2712-4576-83d8-b9b5eb1af655")
+	)
+	(wire
+		(pts
 			(xy 180.34 58.42) (xy 180.34 81.28)
 		)
 		(stroke
@@ -2930,16 +2998,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 120.65) (xy 124.46 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ba2f034-87a0-5e60-8de5-ae8c919ae292")
-	)
-	(wire
-		(pts
 			(xy 233.68 100.33) (xy 233.68 102.87)
 		)
 		(stroke
@@ -2947,16 +3005,6 @@
 			(type default)
 		)
 		(uuid "8c2613fa-650f-5f73-b9df-c18eb97d53b7")
-	)
-	(wire
-		(pts
-			(xy 97.79 74.93) (xy 110.49 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c35511d-228d-450d-9147-25a4608f9acd")
 	)
 	(wire
 		(pts
@@ -3010,7 +3058,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 78.74) (xy 306.07 78.74)
+			(xy 300.99 78.74) (xy 313.69 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3030,7 +3078,7 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 78.74) (xy 306.07 90.17)
+			(xy 306.07 83.82) (xy 306.07 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3097,6 +3145,36 @@
 			(type default)
 		)
 		(uuid "9d9c87fe-5b8c-59d9-a002-cc7a58285265")
+	)
+	(wire
+		(pts
+			(xy 119.38 113.03) (xy 124.46 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e14e979-0120-47d4-b6f4-4eccb400cc10")
+	)
+	(wire
+		(pts
+			(xy 193.04 93.98) (xy 196.85 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a13b188a-0986-44f1-ab38-f3f40ded56df")
+	)
+	(wire
+		(pts
+			(xy 193.04 96.52) (xy 196.85 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2dd0feb-7f6e-40a2-a94b-c7cbef345ec5")
 	)
 	(wire
 		(pts
@@ -3180,16 +3258,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 152.4) (xy 171.45 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1433554-55c2-5703-84b3-011d9c678fd0")
-	)
-	(wire
-		(pts
 			(xy 309.88 111.76) (xy 313.69 111.76)
 		)
 		(stroke
@@ -3230,33 +3298,13 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 74.93) (xy 123.19 74.93)
+			(xy 119.38 123.19) (xy 124.46 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bd86e7fb-c135-4888-87de-9f09056ad4ca")
-	)
-	(wire
-		(pts
-			(xy 109.22 110.49) (xy 124.46 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be308de9-0871-5319-9425-494d8347939b")
-	)
-	(wire
-		(pts
-			(xy 158.75 160.02) (xy 171.45 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c07f78ff-50da-5cd4-870b-ee76f59d2783")
+		(uuid "ba2ec548-5002-4058-b1d2-485275ea26a7")
 	)
 	(wire
 		(pts
@@ -3300,16 +3348,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 55.88) (xy 110.49 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4e37b58-bf8d-524d-b263-22a95296e763")
-	)
-	(wire
-		(pts
 			(xy 320.04 99.06) (xy 323.85 99.06)
 		)
 		(stroke
@@ -3330,7 +3368,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 142.24) (xy 204.47 142.24)
+			(xy 196.85 142.24) (xy 204.47 142.24)
 		)
 		(stroke
 			(width 0)
@@ -3390,7 +3428,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 67.31) (xy 85.09 67.31)
+			(xy 73.66 67.31) (xy 78.74 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3530,16 +3568,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 55.88) (xy 135.89 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f80a0259-9368-48ff-9f96-c389410c72d8")
-	)
-	(wire
-		(pts
 			(xy 210.82 91.44) (xy 210.82 73.66)
 		)
 		(stroke
@@ -3550,23 +3578,13 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 68.58) (xy 318.77 78.74)
+			(xy 318.77 68.58) (xy 318.77 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fe3bf08e-c4cd-5cd7-81a8-7c08b9ad249a")
-	)
-	(wire
-		(pts
-			(xy 123.19 55.88) (xy 123.19 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffdaedcb-3897-5dea-bb3a-aeeffbc7509d")
 	)
 	(label "PHASE_A_SW"
 		(at 274.32 68.58 0)
@@ -3578,7 +3596,7 @@
 		)
 		(uuid "1b4847fa-f8ac-5978-9ea6-1adc2fb0d5d5")
 	)
-	(label "PHASE_B_SW"
+	(label "PHASE_C_SW"
 		(at 274.32 129.54 0)
 		(effects
 			(font
@@ -3598,8 +3616,8 @@
 		)
 		(uuid "61b6cac0-0f2e-5f90-bd02-1bfb5793a3a9")
 	)
-	(label "CSA_C"
-		(at 195.58 142.24 0)
+	(label "CSA_B"
+		(at 198.12 142.24 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -3618,8 +3636,8 @@
 		)
 		(uuid "7899866a-f537-5f09-96e0-206b3882b622")
 	)
-	(label "PHASE_B_SW"
-		(at 203.2 116.84 0)
+	(label "PHASE_C_SW"
+		(at 203.2 121.92 0)
 		(effects
 			(font
 				(size 1.15 1.15)
@@ -3648,6 +3666,17 @@
 			(justify left)
 		)
 		(uuid "01343c15-0318-57b3-a061-32ef4709af1c")
+	)
+	(hierarchical_label "DRV_OUT_EN"
+		(shape input)
+		(at 109.22 113.03 180)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify right)
+		)
+		(uuid "03bbf922-cffe-4114-a3ea-9726c3fc83b7")
 	)
 	(hierarchical_label "HALL_A"
 		(shape output)
@@ -3715,18 +3744,7 @@
 		)
 		(uuid "56aab569-7d2e-43e5-aaf9-b9ba4363a1d8")
 	)
-	(hierarchical_label "DRV_CS_N"
-		(shape input)
-		(at 109.22 110.49 180)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify right)
-		)
-		(uuid "57793a6c-9f19-5ad5-9f04-a770d328fe7d")
-	)
-	(hierarchical_label "DRV_SDI"
+	(hierarchical_label "DRV_INHB"
 		(shape input)
 		(at 109.22 100.33 180)
 		(effects
@@ -3759,20 +3777,9 @@
 		)
 		(uuid "8bd8d8e8-f293-5c04-9f24-70ee17bcc841")
 	)
-	(hierarchical_label "DRV_SYNC"
-		(shape input)
-		(at 109.22 120.65 180)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify right)
-		)
-		(uuid "97de6254-8aa2-56a1-9f92-9138a62f14d7")
-	)
-	(hierarchical_label "PHASE_C"
+	(hierarchical_label "PHASE_B"
 		(shape output)
-		(at 203.2 121.92 0)
+		(at 203.2 116.84 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -3781,7 +3788,7 @@
 		)
 		(uuid "ba97c567-5fec-5f05-b4fe-28c9ead276dd")
 	)
-	(hierarchical_label "ISENSE_C"
+	(hierarchical_label "ISENSE_B"
 		(shape output)
 		(at 247.65 142.24 0)
 		(effects
@@ -3792,7 +3799,7 @@
 		)
 		(uuid "be4a88d6-71fc-5f33-b283-2fd319ef2a20")
 	)
-	(hierarchical_label "ISENSE_B"
+	(hierarchical_label "ISENSE_C"
 		(shape output)
 		(at 341.63 160.02 0)
 		(effects
@@ -3803,7 +3810,7 @@
 		)
 		(uuid "c5e926b5-b889-5209-9376-b79a1f656c47")
 	)
-	(hierarchical_label "PHASE_B"
+	(hierarchical_label "PHASE_C"
 		(shape output)
 		(at 331.47 129.54 0)
 		(effects
@@ -3814,8 +3821,8 @@
 		)
 		(uuid "dd443f29-eaed-5254-bfbf-59c16530553e")
 	)
-	(hierarchical_label "DRV_SDO"
-		(shape output)
+	(hierarchical_label "DRV_INHC"
+		(shape input)
 		(at 109.22 105.41 180)
 		(effects
 			(font
@@ -3847,7 +3854,7 @@
 		)
 		(uuid "ec514801-8a60-5b39-8c4d-8525d4a00667")
 	)
-	(hierarchical_label "DRV_SCLK"
+	(hierarchical_label "DRV_INHA"
 		(shape input)
 		(at 109.22 95.25 180)
 		(effects
@@ -3956,7 +3963,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3k"
+		(property "Value" "2k"
 			(at 85.09 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3966,7 +3973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 85.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3977,7 +3984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 85.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3998,7 +4005,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K30FKED"
+		(property "MPN" "TNPW04022K00BEED"
 			(at 85.09 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4142,7 +4149,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 119.38 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -4153,7 +4160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 119.38 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -4174,7 +4181,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K30FKED"
+		(property "MPN" "TNPW04023K30BEED"
 			(at 119.38 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -4320,7 +4327,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 284.48 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -4434,7 +4441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 335.28 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4445,7 +4452,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H220JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
 			(at 335.28 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4466,7 +4473,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H220JA16D"
+		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
 			(at 335.28 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4477,7 +4484,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 335.28 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4624,7 +4631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 140.97 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -4635,7 +4642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H102JT0Y0F_C338101.pdf"
 			(at 140.97 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4663,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H102JA16D"
+		(property "MPN" "CGA2B2C0G1H102JT0Y0F"
 			(at 140.97 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -4667,7 +4674,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 140.97 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -4966,7 +4973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5165,7 +5172,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 119.38 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -5186,7 +5193,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K30FKED"
+		(property "MPN" "TNPW04023K30BEED"
 			(at 119.38 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -5256,7 +5263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 140.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -5267,7 +5274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H102JT0Y0F_C338101.pdf"
 			(at 140.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -5288,7 +5295,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H102JA16D"
+		(property "MPN" "CGA2B2C0G1H102JT0Y0F"
 			(at 140.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -5299,7 +5306,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 140.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -5368,7 +5375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 153.67 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -5379,7 +5386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 153.67 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -5400,7 +5407,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402100RFKED"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 153.67 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -5638,7 +5645,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 97.79 66.04 0)
+		(at 95.25 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5648,7 +5655,7 @@
 		(dnp no)
 		(uuid "6ce524ab-6cc2-59e2-ae15-a57163c8a1af")
 		(property "Reference" "C24"
-			(at 100.711 64.389 0)
+			(at 98.171 64.389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5659,7 +5666,7 @@
 			)
 		)
 		(property "Value" "22µ"
-			(at 100.711 67.3735 0)
+			(at 98.171 67.3735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5670,7 +5677,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:KEMET_T521_3528_B_DensityC"
-			(at 97.79 66.04 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5681,7 +5688,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/T521B226M025ATE100"
-			(at 97.79 66.04 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5692,7 +5699,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 97.79 66.04 0)
+			(at 95.25 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5702,7 +5709,7 @@
 			)
 		)
 		(property "MPN" "T521B226M025ATE100"
-			(at 97.79 66.04 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5713,7 +5720,7 @@
 			)
 		)
 		(property "Manufacturer" "KEMET"
-			(at 97.79 66.04 0)
+			(at 95.25 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5724,7 +5731,7 @@
 			)
 		)
 		(property "Voltage" "25 V"
-			(at 100.711 69.223 0)
+			(at 98.171 69.223 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5858,7 +5865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 114.3 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5869,7 +5876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 114.3 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5890,7 +5897,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K30FKED"
+		(property "MPN" "TNPW04023K30BEED"
 			(at 114.3 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5958,7 +5965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 119.38 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -5969,7 +5976,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 119.38 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -5990,7 +5997,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K30FKED"
+		(property "MPN" "TNPW04023K30BEED"
 			(at 119.38 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -6191,7 +6198,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 233.68 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6202,7 +6209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 233.68 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6223,7 +6230,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04025K10FKED"
+		(property "MPN" "TNPW04025K10BEED"
 			(at 233.68 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6338,7 +6345,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 110.49 66.04 0)
+		(at 115.57 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6348,7 +6355,7 @@
 		(dnp no)
 		(uuid "853d2bb3-b072-5d07-bca5-8100a2308287")
 		(property "Reference" "C25"
-			(at 113.411 64.389 0)
+			(at 118.491 64.389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6359,7 +6366,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 113.411 67.3735 0)
+			(at 118.491 67.3735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6369,8 +6376,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 110.49 66.04 0)
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
+			(at 115.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6381,7 +6388,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM155R71H104KE02D"
-			(at 110.49 66.04 0)
+			(at 115.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6392,7 +6399,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 66.04 0)
+			(at 115.57 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6402,7 +6409,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 110.49 66.04 0)
+			(at 115.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6413,7 +6420,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 110.49 66.04 0)
+			(at 115.57 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +6431,7 @@
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 113.411 69.223 0)
+			(at 118.491 69.223 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6481,7 +6488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 327.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6492,7 +6499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 327.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6513,7 +6520,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402330RFKED"
+		(property "MPN" "TNPW0402330RBEED"
 			(at 327.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6552,7 +6559,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 123.19 66.04 0)
+		(at 125.73 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6562,7 +6569,7 @@
 		(dnp no)
 		(uuid "8c2d0e5c-2366-508a-9ca8-ae8cdda4898d")
 		(property "Reference" "C26"
-			(at 126.111 64.389 0)
+			(at 128.651 64.389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6573,7 +6580,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 126.111 67.3735 0)
+			(at 128.651 67.3735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6583,8 +6590,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 123.19 66.04 0)
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
+			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6595,7 +6602,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM155R71H104KE02D"
-			(at 123.19 66.04 0)
+			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +6613,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 66.04 0)
+			(at 125.73 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6616,7 +6623,7 @@
 			)
 		)
 		(property "MPN" "GCM155R71H104KE02D"
-			(at 123.19 66.04 0)
+			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6627,7 +6634,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 123.19 66.04 0)
+			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6638,7 +6645,7 @@
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 126.111 69.223 0)
+			(at 128.651 69.223 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6849,7 +6856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 335.28 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6860,7 +6867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H220JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
 			(at 335.28 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6881,7 +6888,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H220JA16D"
+		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
 			(at 335.28 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6892,7 +6899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 335.28 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6972,7 +6979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 153.67 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -6993,7 +7000,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402100RFKED"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 153.67 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -7025,6 +7032,82 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8d4ebfb-464d-48e9-991a-e96587c84eb1")
+		(property "Reference" "#PWR0362"
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff3ea5d4-b945-4acd-976c-782bfa474ffd")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0362")
 					(unit 1)
 				)
 			)
@@ -7063,7 +7146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 284.48 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7298,6 +7381,221 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 78.74 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b23c2a52-d15f-4cf9-95f7-32ca7ffd8959")
+		(property "Reference" "C52"
+			(at 75.819 70.739 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3.3n"
+			(at 75.819 73.7235 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
+			(at 78.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B2X7R1H332K050BA"
+			(at 78.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA2B2X7R1H332K050BA"
+			(at 78.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 78.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 75.819 75.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "1"
+			(uuid "b8c8fbc9-25b8-4092-bfe7-bf773efd1188")
+		)
+		(pin "2"
+			(uuid "c2d2ae37-a708-41d0-bcb0-00785d52da09")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b29e37f2-c51f-4e34-9f73-7a7b673ff3fb")
+		(property "Reference" "R25"
+			(at 174.244 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.11 1.11)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 171.45 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.86 0.86)
+				)
+			)
+		)
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW040247K0BEED"
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 171.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "350aed04-a0d3-4da3-9a11-ede12ced603b")
+		)
+		(pin "2"
+			(uuid "cf53eae8-ce03-4955-8e41-4f25b375cdfc")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 193.04 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -7441,7 +7739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7452,7 +7750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7473,7 +7771,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402330RFKED"
+		(property "MPN" "TNPW0402330RBEED"
 			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7684,7 +7982,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2µ"
+		(property "Value" "4.7µ"
 			(at 223.901 85.1535 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7695,7 +7993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7706,7 +8004,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GRM188R71C225KE15D"
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AC"
 			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7727,7 +8025,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71C225KE15D"
+		(property "MPN" "C2012X7R1H475K125AC"
 			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7738,7 +8036,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 220.98 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7749,7 +8047,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16 V"
+		(property "Voltage" "50 V"
 			(at 223.901 87.004 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7885,7 +8183,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
 			(at 78.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8151,7 +8449,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "73.2k"
 			(at 85.09 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +8459,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 85.09 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8172,7 +8470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 85.09 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8193,7 +8491,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW040222K0FKED"
+		(property "MPN" "TNPW040273K2BEED"
 			(at 85.09 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8263,7 +8561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 140.97 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8274,7 +8572,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H102JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H102JT0Y0F_C338101.pdf"
 			(at 140.97 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8295,7 +8593,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H102JA16D"
+		(property "MPN" "CGA2B2C0G1H102JT0Y0F"
 			(at 140.97 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8306,7 +8604,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 140.97 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -8478,7 +8776,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 110.49 77.47 0)
+		(at 115.57 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8488,7 +8786,7 @@
 		(dnp no)
 		(uuid "d7037532-6fbc-5a72-ad5e-1f3f802eeef8")
 		(property "Reference" "#PWR0302"
-			(at 110.49 77.47 0)
+			(at 115.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8499,7 +8797,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 81.788 0)
+			(at 115.57 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8509,7 +8807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 77.47 0)
+			(at 115.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8520,7 +8818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 77.47 0)
+			(at 115.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8531,7 +8829,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 77.47 0)
+			(at 115.57 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8583,7 +8881,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 327.66 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8594,7 +8892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 327.66 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8615,7 +8913,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402330RFKED"
+		(property "MPN" "TNPW0402330RBEED"
 			(at 327.66 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8653,7 +8951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorParts:DRV8311PQRRWRQ1")
+		(lib_id "MotorParts:DRV8311HRRWR")
 		(at 158.75 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -8674,7 +8972,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DRV8311PQRRWRQ1"
+		(property "Value" "DRV8311HRRWR"
 			(at 190.5 85.471 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8696,7 +8994,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8311-q1.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8311.pdf"
 			(at 158.75 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8717,7 +9015,7 @@
 				)
 			)
 		)
-		(property "MPN" "DRV8311PQRRWRQ1"
+		(property "MPN" "DRV8311HRRWR"
 			(at 158.75 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8856,7 +9154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8867,7 +9165,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-us/pim/details/?partNum=GCM1555C1H220JA16D"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8888,7 +9186,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H220JA16D"
+		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8899,7 +9197,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9166,6 +9464,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 171.45 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8ed2e6f-0886-4bc2-95aa-d1e78564d916")
+		(property "Reference" "#PWR0361"
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.45 169.418 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0d4a6de-770e-4103-b19d-9f8265cd33ac")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "#PWR0361")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 153.67 201.93 90)
 		(unit 1)
@@ -9207,7 +9581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 153.67 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -9228,7 +9602,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW0402100RFKED"
+		(property "MPN" "TNPW0402100RBEED"
 			(at 153.67 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -9340,5 +9714,388 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 105.41 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8babade4-23d3-48d9-8bd0-2b7cb77632ac")
+		(property "Reference" "C53"
+			(at 108.331 64.389 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 108.331 67.3735 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7S1E106K125AE"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "25 V"
+			(at 108.331 69.223 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1280f9b5-434d-4d88-b9b4-0454b644f6ca")
+		)
+		(pin "2"
+			(uuid "30d7cb48-cd0b-445e-9bd4-a979eb912a32")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 85.09 55.88) (xy 95.25 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc98b869-8341-4f44-96b3-5b602a90369c")
+	)
+	(wire
+		(pts
+			(xy 95.25 55.88) (xy 105.41 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8617c573-26d3-4ca0-8ada-6e65100cc7a5")
+	)
+	(wire
+		(pts
+			(xy 95.25 74.93) (xy 105.41 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef403179-aefd-40d5-ab6e-32949d4a9163")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 115.57 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "524275b1-7860-4adf-b567-8c44af5527a9")
+	)
+	(wire
+		(pts
+			(xy 105.41 74.93) (xy 115.57 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0335023-df00-4c67-a8cd-f67b07c730de")
+	)
+	(wire
+		(pts
+			(xy 115.57 55.88) (xy 125.73 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f146ba3-b8de-4f46-bab2-760082a1f585")
+	)
+	(wire
+		(pts
+			(xy 115.57 74.93) (xy 125.73 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3773df73-9603-48dd-a07c-ce752032bcaf")
+	)
+	(wire
+		(pts
+			(xy 125.73 55.88) (xy 135.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e636c8d-9305-435e-9def-aa160dddd14e")
+	)
+	(wire
+		(pts
+			(xy 95.25 55.88) (xy 95.25 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58afdf80-95f0-4bdc-a6f8-0c1d3a186517")
+	)
+	(wire
+		(pts
+			(xy 95.25 69.85) (xy 95.25 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e25e207a-5fb2-4de6-adec-0a88883fcf6f")
+	)
+	(junction
+		(at 95.25 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7028050-30c5-47bc-a335-7cb2b74ba55b")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 105.41 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7efed179-9ccd-4f5c-99ea-b47ab0779ecf")
+	)
+	(wire
+		(pts
+			(xy 105.41 69.85) (xy 105.41 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dfa1ecc-8ac5-4aef-9271-ebc94d206ab5")
+	)
+	(junction
+		(at 105.41 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54bffaba-01d9-453b-944d-54e491a776b5")
+	)
+	(wire
+		(pts
+			(xy 115.57 55.88) (xy 115.57 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69929bd0-7ec9-4f8a-ac84-bf003f6f78a0")
+	)
+	(wire
+		(pts
+			(xy 115.57 69.85) (xy 115.57 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2418d708-0a51-4bed-a1b3-e032be81f9c0")
+	)
+	(junction
+		(at 115.57 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b823fc2b-1234-497e-97d9-79f5e543853b")
+	)
+	(wire
+		(pts
+			(xy 125.73 55.88) (xy 125.73 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8e7154-79a8-4820-bbea-4e25be181253")
+	)
+	(wire
+		(pts
+			(xy 125.73 69.85) (xy 125.73 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e05609e-786a-472b-8506-61385e893124")
+	)
+	(junction
+		(at 125.73 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee8b21f0-32bb-42f1-a0b3-d5ccf74ad7a9")
+	)
+	(wire
+		(pts
+			(xy 115.57 74.93) (xy 115.57 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8065987-a6e0-4946-affd-ef83cbce464c")
+	)
+	(junction
+		(at 105.41 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ab5156f-0cb9-4e98-bbb3-a175cbbff86d")
+	)
+	(junction
+		(at 115.57 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97890b62-0d4e-4698-a4e4-7b85e7beb5ba")
+	)
+	(wire
+		(pts
+			(xy 193.04 137.16) (xy 196.85 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82505285-917e-481a-8328-f3cfe0a842c0")
+	)
+	(wire
+		(pts
+			(xy 196.85 137.16) (xy 196.85 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1728697f-a562-43b5-96e0-f3870ba836d9")
+	)
+	(wire
+		(pts
+			(xy 306.07 83.82) (xy 318.77 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de8fd6c2-e280-445b-92b7-b04e230c8d35")
+	)
+	(text "U8 inputs are reversed for"
+		(exclude_from_sim no)
+		(at 321.31 78.74 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "a4e47ac2-37be-4fbd-9476-20d2886673b4")
+	)
+	(text "placement: ISENSE_A falls"
+		(exclude_from_sim no)
+		(at 321.31 82.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "5a8e0d98-0870-43f7-acbb-fe7dece0018a")
+	)
+	(text "as current leaves OUTA."
+		(exclude_from_sim no)
+		(at 321.31 86.36 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "b988aa35-affc-4182-bb62-ef5c06e67e3c")
 	)
 )

@@ -540,6 +540,336 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "CGA2B2C0G1H150J050BA"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 2.65 1.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15p"
+			(at 2.65 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B2C0G1H150J050BA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V C0G, ±5%"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MPN" "CGA2B2C0G1H150J050BA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 2.65 -1.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.82 0.82)
+					(color 13 111 120 1)
+				)
+				(justify left)
+			)
+		)
+		(symbol "CGA2B2C0G1H150J050BA_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CGA2B2C0G1H150J050BA_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "CRCW040210K0FKED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.25 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+			)
+		)
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "10 kΩ 1% thick-film resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V, 0.063 W at 70 °C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MPN" "CRCW040210K0FKED"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(symbol "CRCW040210K0FKED_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CRCW040210K0FKED_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "GCM1555C1H150FA16D"
 		(pin_numbers
 			(hide yes)
@@ -574,7 +904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -763,7 +1093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -952,7 +1282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1485,14 +1815,14 @@
 			(pin bidirectional line
 				(at 6.35 -157.48 90)
 				(length 3.81)
-				(name "GPIO0"
+				(name "GPIO16"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "2"
+				(number "27"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1503,14 +1833,14 @@
 			(pin bidirectional line
 				(at 8.89 -157.48 90)
 				(length 3.81)
-				(name "GPIO1"
+				(name "GPIO17"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "3"
+				(number "28"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1521,14 +1851,14 @@
 			(pin bidirectional line
 				(at -3.81 -11.43 0)
 				(length 3.81)
-				(name "GPIO2"
+				(name "GPIO12"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "4"
+				(number "16"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1539,14 +1869,14 @@
 			(pin bidirectional line
 				(at -3.81 -15.24 0)
 				(length 3.81)
-				(name "GPIO3"
+				(name "GPIO13"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "5"
+				(number "17"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1575,14 +1905,14 @@
 			(pin bidirectional line
 				(at -3.81 -24.13 0)
 				(length 3.81)
-				(name "GPIO4"
+				(name "GPIO10"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "7"
+				(number "14"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1593,14 +1923,14 @@
 			(pin bidirectional line
 				(at -3.81 -27.94 0)
 				(length 3.81)
-				(name "GPIO5"
+				(name "GPIO11"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "8"
+				(number "15"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1611,14 +1941,14 @@
 			(pin bidirectional line
 				(at -3.81 -35.56 0)
 				(length 3.81)
-				(name "GPIO6"
+				(name "GPIO9"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "9"
+				(number "13"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1629,14 +1959,14 @@
 			(pin bidirectional line
 				(at 11.43 -157.48 90)
 				(length 3.81)
-				(name "GPIO7"
+				(name "GPIO18"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "10"
+				(number "29"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1666,6 +1996,78 @@
 			(pin bidirectional line
 				(at 13.97 -157.48 90)
 				(length 3.81)
+				(name "GPIO19"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 0.92 0.92)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 16.51 -157.48 90)
+				(length 3.81)
+				(name "GPIO21"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 0.92 0.92)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 54.61 -44.45 180)
+				(length 3.81)
+				(name "GPIO6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.92 0.92)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 54.61 -48.26 180)
+				(length 3.81)
+				(name "GPIO7"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.92 0.92)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 54.61 -52.07 180)
+				(length 3.81)
 				(name "GPIO8"
 					(effects
 						(font
@@ -1682,88 +2084,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at 16.51 -157.48 90)
-				(length 3.81)
-				(name "GPIO9"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 0.92 0.92)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 54.61 -44.45 180)
-				(length 3.81)
-				(name "GPIO10"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 0.92 0.92)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 54.61 -48.26 180)
-				(length 3.81)
-				(name "GPIO11"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "15"
-					(effects
-						(font
-							(size 0.92 0.92)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 54.61 -52.07 180)
-				(length 3.81)
-				(name "GPIO12"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 0.92 0.92)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at 19.05 -157.48 90)
 				(length 3.81)
-				(name "GPIO13"
+				(name "GPIO22"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "17"
+				(number "34"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1938,14 +2268,14 @@
 			(pin bidirectional line
 				(at 54.61 -11.43 180)
 				(length 3.81)
-				(name "GPIO16"
+				(name "GPIO0"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "27"
+				(number "2"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1956,14 +2286,14 @@
 			(pin bidirectional line
 				(at 54.61 -15.24 180)
 				(length 3.81)
-				(name "GPIO17"
+				(name "GPIO1"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "28"
+				(number "3"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -1974,14 +2304,14 @@
 			(pin bidirectional line
 				(at 54.61 -19.05 180)
 				(length 3.81)
-				(name "GPIO18"
+				(name "GPIO2"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "29"
+				(number "4"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -2011,14 +2341,14 @@
 			(pin bidirectional line
 				(at 54.61 -22.86 180)
 				(length 3.81)
-				(name "GPIO19"
+				(name "GPIO3"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "31"
+				(number "5"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -2047,14 +2377,14 @@
 			(pin bidirectional line
 				(at 54.61 -31.75 180)
 				(length 3.81)
-				(name "GPIO21"
+				(name "GPIO4"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "33"
+				(number "7"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -2065,14 +2395,14 @@
 			(pin bidirectional line
 				(at 54.61 -35.56 180)
 				(length 3.81)
-				(name "GPIO22"
+				(name "GPIO5"
 					(effects
 						(font
 							(size 1.05 1.05)
 						)
 					)
 				)
-				(number "34"
+				(number "8"
 					(effects
 						(font
 							(size 0.92 0.92)
@@ -2725,6 +3055,158 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "TNPW040210K0BEED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.25 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.85 0.85)
+				)
+			)
+		)
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V, ±0.1%"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "MPN" "TNPW040210K0BEED"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(symbol "TNPW040210K0BEED_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TNPW040210K0BEED_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "TNPW04021K00BEED"
 		(pin_numbers
 			(hide yes)
@@ -2758,7 +3240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2769,7 +3251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2921,7 +3403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2932,7 +3414,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3095,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpwe3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,155 +3696,4 @@
 		)
 		(embedded_fonts no)
 	)
- (symbol "CRCW040210K0FKED"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "R"
-			(at 2.25 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 0 0 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.85 0.85)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "10 kΩ 1% thick-film resistor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" "50 V, 0.063 W at 70 °C"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "MPN" "CRCW040210K0FKED"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(symbol "CRCW040210K0FKED_0_1"
-			(rectangle
-				(start -1.016 -2.54)
-				(end 1.016 2.54)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "CRCW040210K0FKED_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 1.27)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 1.27)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	))
+)
