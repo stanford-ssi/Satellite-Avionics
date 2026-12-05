@@ -1,0 +1,380 @@
+{
+  "board": "Rotor.kicad_pcb",
+  "schematic": "Rotor.kicad_sch",
+  "advisory": [],
+  "advisory_reason": "No check is advisory for Mk 1.2. team_parts was advisory for Mk 1.1, whose bill of materials predates the team lists.",
+  "weak_joins": {
+    "min_overlap_mm2": 0.004,
+    "basis": "The Mk 1.0 defect was a 0.0002 mm^2 via-to-pad touch. A 0.13 mm track ending on a pad overlaps it by about 0.017 mm^2, so 0.004 separates the two cases."
+  },
+  "keepouts": {
+    "min_intrusion_mm2": 0.0001
+  },
+  "return_vias": {
+    "max_distance_mm": 1.0,
+    "basis": "Team practice set on 2026-11-27: a ground via beside every signal via that changes reference plane. 1.0 mm is the reporting threshold used in the Mk 1.1 review, not a derived limit.",
+    "ground_nets": [
+      "GND"
+    ],
+    "supply_nets": [
+      "\\+3V3",
+      "VBATT",
+      "/Motor control/VCORE",
+      "Net-\\(U1-VREG_.*\\)",
+      "/Three-phase bridge/DRV_AVDD",
+      "/Three-phase bridge/DRV_CP",
+      "\\+3V3_AON",
+      "/Logic power/.*",
+      "Net-\\(U10-.*\\)"
+    ],
+    "layer_reference": {
+      "F.Cu": "In1.Cu",
+      "In2.Cu": "In1.Cu",
+      "In3.Cu": "In4.Cu",
+      "B.Cu": "In4.Cu"
+    },
+    "layer_reference_basis": "JLC06161H-2116A: L1 and L3 are 0.116 and 0.130 mm from the L2 ground plane, L6 and L4 are 0.116 and 0.130 mm from the L5 ground plane, and L3 to L4 is 0.933 mm.",
+    "fast_nets": [
+      ".*(SCLK|SCK|SDI|SDO|SD0|SD1|SYNC|SWCLK|SWDIO|CAN_TX|CAN_RX|TMP_SCL|TMP_SDA|PWM|INH|INL).*"
+    ],
+    "waivers": [],
+    "fast_nets_basis": "Clocks, the data that moves with them, PWM and logic-level CAN. Chip selects, static lines, Hall and phase nets are reported but do not fail the check. CAN_H and CAN_L are a differential pair and are reported only."
+  },
+  "track_loops": {
+    "basis": "River's routing rule of 2026-12-04, after Mk 1.1: one connection from a pad to its net, and no second track back to the same trunk. A loop that is meant, such as two tracks sharing a current between two vias, is waived here by net and a point inside it, with the reason.",
+    "waivers": []
+  },
+  "path_width": {
+    "basis": "A regression guard, not an ampacity limit. The supply reaches the bridge through one route, and an added via or keep-out can narrow it without any KiCad error. Mk 1.1 measures 0.90 mm with this script; the limit is set just below that.",
+    "paths": [
+      {
+        "net": "VBATT",
+        "from": "J2.3",
+        "to": [
+          "U7.7",
+          "U7.8"
+        ],
+        "min_width_mm": 0.8,
+        "search_max_mm": 4.0
+      }
+    ]
+  },
+  "cap_voltage": {
+    "ref_pattern": "C\\d+",
+    "max_fraction_of_rating": 0.6,
+    "basis": "CL-000001 (team capacitor standard): 'check peak voltage against the 60% derating limit', read here as peak voltage no more than 60 % of the rated voltage.",
+    "net_voltage": [
+      [
+        "GND",
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        "VBATT",
+        [
+          0,
+          15.0
+        ]
+      ],
+      [
+        "\\+3V3",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "/Motor control/VCORE",
+        [
+          0,
+          1.3
+        ]
+      ],
+      [
+        "Net-\\(U1-VREG_AVDD\\)",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "Net-\\(U1-XIN\\)|Net-\\(C4-Pad1\\)",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "/Motor control/ISENSE_.",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "/Three-phase bridge/DRV_AVDD",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "/Three-phase bridge/HALL_RAW_.",
+        [
+          0,
+          3.6
+        ]
+      ],
+      [
+        "\\+3V3_AON",
+        [
+          0,
+          3.4
+        ]
+      ],
+      [
+        "Net-\\(U10-VREG5\\)",
+        [
+          0,
+          5.7
+        ]
+      ],
+      [
+        "Net-\\(U10-SS\\)",
+        [
+          0,
+          5.7
+        ]
+      ],
+      [
+        "/Logic power/REG_EN",
+        [
+          0,
+          3.4
+        ]
+      ],
+      [
+        "/Motor control/VM_SENSE",
+        [
+          0,
+          0.4
+        ]
+      ],
+      [
+        "/Logic power/FB",
+        [
+          0,
+          0.8
+        ]
+      ]
+    ],
+    "net_voltage_basis": "VBATT: upper end of the D1 clamp range in DESIGN.md (13 to 15 V while braking). 3.3 V nets: 3.6 V, the upper supply limit of the 3.3 V parts. VCORE: RP2350 core supply, 1.1 V nominal. +3V3_AON: TPS70933 output, 3.3 V +/- 1 % (TI SBVS186H, section 6.5, DC output accuracy for outputs of 3.3 V and above). U10 VREG5: 5.7 V maximum (TI SLVSA14E, VREG5 output voltage). U10 SS: the data sheet gives no pin voltage, so the VREG5 maximum is used as a bound. REG_EN: pulled up to +3V3_AON through R32. VM_SENSE: 2.00/75.2 of VBATT, 0.40 V at 15 V. FB: the regulator holds it at 0.765 V (TI SLVSA14E, VFB threshold, 0.779 V maximum).",
+    "pair_voltage": {
+      "/Three-phase bridge/DRV_CP|VBATT": 5.6,
+      "/Logic power/SW|Net-(U10-VBST)": 5.7
+    },
+    "pair_voltage_basis": "TI SLVSFN2B (DRV8311): charge pump regulator voltage, VCP with respect to VM, 5.6 V maximum. TI SLVSA14E (TPS54226): the bootstrap capacitor charges from VREG5, 5.7 V maximum."
+  },
+  "heights": {
+    "motor_face_layer": "B.Cu",
+    "gap_mm": 2.5,
+    "min_clearance_mm": 0.5,
+    "basis": "DESIGN.md gives 2.5 mm between the motor flange and the board. The 0.5 mm clearance is an assumption until the spacer and flange tolerances are checked.",
+    "ignore_refs": [
+      "J1",
+      "JP\\d+",
+      "TP\\d+",
+      "H\\d+",
+      "FID\\d+"
+    ],
+    "ignore_basis": "Bare contacts, solder jumpers, test pads, holes and fiducials: no body above the board.",
+    "footprint_height_mm": [
+      [
+        "Capacitor_SMD:C_0402_1005Metric",
+        0.55
+      ],
+      [
+        "RotorPackages:C_0402_1005Metric_NoSilk",
+        0.55
+      ],
+      [
+        "Resistor_SMD:R_0402_1005Metric",
+        0.4
+      ],
+      [
+        "RotorPackages:R_0402_1005Metric_NoSilk",
+        0.4
+      ],
+      [
+        "Capacitor_SMD:C_0603_1608Metric",
+        0.9
+      ],
+      [
+        "Capacitor_SMD:C_0805_2012Metric",
+        1.45
+      ],
+      [
+        "Capacitor_SMD:C_1206_3216Metric",
+        1.8
+      ],
+      [
+        "RotorPackages:Vishay_WSL0603_1608Metric",
+        0.54
+      ],
+      [
+        "RotorPackages:Texas_RRW0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm",
+        0.8
+      ],
+      [
+        "RotorMCU:MR25H40MDF",
+        0.9
+      ],
+      [
+        "RotorPackages:TI_DDF0008A_SOT-23-8_2.9x1.6mm_P0.65mm",
+        1.1
+      ],
+      [
+        "RotorBus:TPS3435_DDF",
+        1.1
+      ],
+      [
+        "RotorPackages:TI_DCK0003A_SC-70-3",
+        1.1
+      ],
+      [
+        "Package_TO_SOT_SMD:SOT-23-5",
+        1.45
+      ],
+      [
+        "RotorPackages:TI_DBV0006A_SOT-23-6",
+        1.45
+      ],
+      [
+        "RotorPackages:TI_DCN0008A_SOT-23-8_2.9x1.6mm_P0.65mm",
+        1.45
+      ],
+      [
+        "Diode_SMD:D_PowerDI-123",
+        1.0
+      ],
+      [
+        "Diode_SMD:D_SOD-323",
+        1.14
+      ]
+    ],
+    "height_basis": "Maximum body height. Read from the package drawings: WQFN RRW0024A 0.8 mm (TI SLVSFN2B), SOT-23-THIN DDF0008A 1.1 mm (TI TPS3435-Q1 data sheet; the INA241 uses the same DDF0008A outline), SC-70 DCK0003A 1.1 mm (TLV803E), SOT-23 DBV0005A and DBV0006A 1.45 mm (TPS709, TMP100-Q1), WSL0603 0.016 +/- 0.005 in, 0.53 mm (Vishay 30100, dimensions table). 0402 parts: Murata GCM155 0.5 +/- 0.05 mm, Vishay 0402 chip resistor 0.35 +/- 0.05 mm. PowerDI 123 1.00 mm (Diodes Incorporated DS30516 Rev. 11-2, package outline dimension A). SOD-323 1.14 mm (Bourns CDSOD323-TxxC sheet REV. 04/23, product dimensions). MR25H40 small-flag DFN 0.90 mm (Everspin MR20H40 / MR25H40 Revision 12.6, Figure 18, dimension C, 0.80 to 0.90 mm, read as the body thickness). Not yet read from a data sheet: the SOT-23-8 DCN outline (1.45 mm taken as the SOT-23 family maximum) and the larger capacitors, where the nominal thickness comes from the part-number code (CGA3E3 '080' 0.80 mm, C2012 '125' 1.25 mm, GRM31C 1.6 mm) and the tolerance added (0.1, 0.2 and 0.2 mm) is an assumption. Confirm these before fabrication."
+  },
+  "team_parts": {
+    "ref_pattern": "[CRL]\\d+",
+    "lists": [
+      "../../../component_library/kicad-libraries/SSI_Passives/csv/c_flight.csv",
+      "../../../component_library/kicad-libraries/SSI_Passives/csv/r_flight.csv",
+      "../../../component_library/kicad-libraries/SSI_Passives/csv/l_power.csv"
+    ],
+    "exceptions": {
+      "R20": "current shunt; the lists have no shunt family",
+      "R21": "current shunt; the lists have no shunt family",
+      "R24": "unfitted CAN termination option; the lists have no 120 ohm part",
+      "C5": "RP2350 supply capacitor, 4.7 uF in 0402; the lists have no 4.7 uF in 0402",
+      "C6": "RP2350 supply capacitor, 4.7 uF in 0402; the lists have no 4.7 uF in 0402",
+      "C7": "RP2350 supply capacitor, 4.7 uF in 0402; the lists have no 4.7 uF in 0402",
+      "C18": "RP2350 supply capacitor, 4.7 uF in 0402; the lists have no 4.7 uF in 0402",
+      "C24": "polymer tantalum bulk capacitor on VBATT; the lists are ceramic only",
+      "R36": "bleed from CHASSIS to GND, 10 megohm; the lists stop at 1 megohm"
+    },
+    "standard_mpns": [
+      "GCM155R71H104KE02D",
+      "CGA3E3X7R1H105K080AB",
+      "C2012X7R1H475K125AC",
+      "C2012X7S1E106K125AE",
+      "GRM31CC71E226ME15L"
+    ],
+    "standard_mpns_basis": "Team capacitor standard as given on 2026-12-03 (100 nF 0402, 1 uF 0603, 4.7 uF 0805, 10 uF 0805, 22 uF 1206). These are not yet in the csv lists on this branch.",
+    "symbol_libraries": [
+      "../../../component_library/kicad-libraries/SSI_Passives_v2/SSI_Passives_v2.kicad_sym"
+    ],
+    "symbol_libraries_basis": "Part numbers in the team symbol library count as team parts; it holds values (33 ohm, 47 k, 73.2 k, 3.3 nF, 15 pF, the 3.3 uH inductors) that the csv lists do not."
+  },
+  "doc_numbers": {
+    "constants": {
+      "rotor_inertia_kgm2": 7.9e-07,
+      "back_emf_mV_per_rpm": 0.922,
+      "pole_pairs": 2
+    },
+    "constants_basis": "Faulhaber 2610T006B data sheet: rotor inertia 7.9 g cm^2, back-EMF constant 0.922 mV/rpm, four-pole rotor.",
+    "speed_limit": {
+      "file": "firmware/src/drive.h",
+      "regex": "DRIVE_MAX_RPM\\s+([\\d.]+)f"
+    },
+    "claims": [
+      {
+        "file": "firmware/src/control/drive_config.h",
+        "regex": "drive_max_rpm = ([\\d.]+)f",
+        "value": "max_rpm",
+        "tol": 0
+      },
+      {
+        "file": "firmware/tests/reference/drive.h",
+        "regex": "DRIVE_MAX_RPM\\s+([\\d.]+)f",
+        "value": "max_rpm",
+        "tol": 0
+      },
+      {
+        "file": "firmware/CONTROL.md",
+        "regex": "absolute .([\\d,]+) rpm limit",
+        "value": "max_rpm",
+        "tol": 0
+      },
+      {
+        "file": "firmware/CONTROL.md",
+        "regex": "Speed ceiling in rpm, at most ([\\d,]+) rpm",
+        "value": "max_rpm",
+        "tol": 0
+      },
+      {
+        "file": "README.md",
+        "regex": "up to (\\d+) rpm, [\\d.]+ mN.m.s",
+        "value": "max_rpm",
+        "tol": 0
+      },
+      {
+        "file": "README.md",
+        "regex": "up to \\d+ rpm, ([\\d.]+) mN.m.s",
+        "value": "momentum_mNms",
+        "tol": 0.005
+      },
+      {
+        "file": "DESIGN.md",
+        "regex": "carries ([\\d.]+) mN.m.s of angular momentum",
+        "value": "momentum_mNms",
+        "tol": 0.005
+      },
+      {
+        "file": "DESIGN.md",
+        "regex": "([\\d.]+) mJ at \\d+ rpm",
+        "value": "energy_mJ",
+        "tol": 0.01
+      },
+      {
+        "file": "DESIGN.md",
+        "regex": "([\\d.]+) Hz electrical",
+        "value": "electrical_Hz",
+        "tol": 0.01
+      },
+      {
+        "file": "DESIGN.md",
+        "regex": "(\\d+) Hall edges/s",
+        "value": "hall_edges_per_s",
+        "tol": 0
+      },
+      {
+        "file": "DESIGN.md",
+        "regex": "([\\d.]+) V in that convention",
+        "value": "back_emf_V",
+        "tol": 0.005
+      }
+    ]
+  }
+}
