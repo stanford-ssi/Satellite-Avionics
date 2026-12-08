@@ -2309,9 +2309,9 @@
 		)
 		(uuid "47707ae6-dc4a-5a19-bd10-b8ae2f771c71")
 	)
-	(text "D3 clamps the output if it swings below ground, as on the PDU regulator."
+	(text "D3 clamps the output if it swings below ground (taken from PDU)"
 		(exclude_from_sim no)
-		(at 138.43 116.84 0)
+		(at 138.176 114.554 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -2364,7 +2364,7 @@
 		)
 		(uuid "aae3ab28-0e11-56f8-b0b3-ec740f2d51d9")
 	)
-	(text "Always-on 3.3 V for the watchdog"
+	(text "Watchdog\n"
 		(exclude_from_sim no)
 		(at 289.56 104.14 0)
 		(effects
@@ -2386,17 +2386,6 @@
 			(justify left)
 		)
 		(uuid "dc9d960e-d74b-56c9-96cf-faaa65ce9717")
-	)
-	(text "Values follow the team PDU 3.3 V regulator."
-		(exclude_from_sim no)
-		(at 138.43 114.3 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "e41d448c-cd04-5e7a-80af-b217f13e77bc")
 	)
 	(text "Enable and power cycle"
 		(exclude_from_sim no)
@@ -2446,12 +2435,6 @@
 		(uuid "3931cb54-3a2b-5817-8811-c1a16a9b73ed")
 	)
 	(junction
-		(at 262.89 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44795701-5fea-591e-bceb-b51ff6b4434b")
-	)
-	(junction
 		(at 237.49 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2482,6 +2465,12 @@
 		(uuid "7d3cad92-f9ed-5874-a787-ef8b1ec83a6d")
 	)
 	(junction
+		(at 262.89 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ba91cf6-c5ff-44d9-a30c-d973c2635114")
+	)
+	(junction
 		(at 181.61 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2494,10 +2483,22 @@
 		(uuid "bc82445f-3542-5b2b-89b9-a27a265c6077")
 	)
 	(junction
+		(at 232.41 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be0b4e56-b8f8-4b5f-902d-1d5c7a62e7e4")
+	)
+	(junction
 		(at 252.73 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8b0ba94-98b8-51e9-8abf-9cb2d2ade7a3")
+	)
+	(junction
+		(at 271.78 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9f9b792-a191-47b0-bc3f-a2c8e0ae3240")
 	)
 	(junction
 		(at 302.26 142.24)
@@ -2574,6 +2575,16 @@
 			(type default)
 		)
 		(uuid "16ff4b6c-5d53-579b-8312-ad42ad53ae6b")
+	)
+	(wire
+		(pts
+			(xy 222.25 148.59) (xy 232.41 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19e8e885-4d70-4048-a7d8-689b6263ca8a")
 	)
 	(wire
 		(pts
@@ -2694,6 +2705,16 @@
 			(type default)
 		)
 		(uuid "7e6ce8e9-f25a-5002-886c-83d42fcc9755")
+	)
+	(wire
+		(pts
+			(xy 232.41 140.97) (xy 237.49 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "868b3fa9-b8a9-4428-b004-6a05ad99e814")
 	)
 	(wire
 		(pts
@@ -2867,7 +2888,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 135.89) (xy 270.51 135.89)
+			(xy 262.89 135.89) (xy 271.78 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3129,7 +3150,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 270.51 151.13 0)
+		(at 271.78 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3139,7 +3160,7 @@
 		(dnp no)
 		(uuid "0c74d708-ac7c-58f2-980f-ad4ab28f8d85")
 		(property "Reference" "#PWR0520"
-			(at 270.51 151.13 0)
+			(at 271.78 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3150,7 +3171,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 270.51 155.45 0)
+			(at 271.78 155.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3160,7 +3181,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 151.13 0)
+			(at 271.78 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3171,7 +3192,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 151.13 0)
+			(at 271.78 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,7 +3203,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 270.51 151.13 0)
+			(at 271.78 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4629,6 +4650,82 @@
 		)
 	)
 	(symbol
+		(lib_id "RotorPower:+3V3_AON")
+		(at 100.33 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7498a6b9-6c54-4514-bfbc-cae2ec81cafe")
+		(property "Reference" "#PWR0513"
+			(at 100.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "+3V3_AON"
+			(at 100.33 135.001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "465b09c4-3693-407b-af34-22caa42b4fb6")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/1721f3f6-aa8d-46b8-9360-704c5f839bb7"
+					(reference "#PWR0513")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 252.73 143.51 0)
 		(unit 1)
@@ -5342,8 +5439,123 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 232.41 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b48245ac-2dd0-4224-be35-3b07fe1c48d5")
+		(property "Reference" "C54"
+			(at 235.331 143.129 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22p"
+			(at 235.331 146.1135 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
+			(at 232.41 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
+			(at 232.41 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "22 pF 50 V C0G 0402 MLCC, optional feed-forward (SLVSA14E Table 1)"
+			(at 232.41 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
+			(at 232.41 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 232.41 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "50 V"
+			(at 235.331 147.963 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "8fb7960f-3998-4d3a-96a8-43f728c8661d")
+		)
+		(pin "2"
+			(uuid "3f964e52-0b18-4117-b0a2-608fa2444b97")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/1721f3f6-aa8d-46b8-9360-704c5f839bb7"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
-		(at 270.51 135.89 0)
+		(at 271.78 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5353,7 +5565,7 @@
 		(dnp no)
 		(uuid "b804b7b2-2876-5edf-9665-5643232eb76a")
 		(property "Reference" "#PWR0511"
-			(at 270.51 135.89 0)
+			(at 271.78 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5576,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 270.51 131.191 0)
+			(at 271.78 131.191 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5374,7 +5586,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 135.89 0)
+			(at 271.78 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,7 +5597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 135.89 0)
+			(at 271.78 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,7 +5608,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 270.51 135.89 0)
+			(at 271.78 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5521,7 +5733,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 270.51 139.7 0)
+		(at 271.78 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5531,7 +5743,7 @@
 		(dnp no)
 		(uuid "c66108b1-09bf-50ab-88f7-1e90a4f28b22")
 		(property "Reference" "R35"
-			(at 273.304 139.7 0)
+			(at 273.558 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5542,7 +5754,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 270.51 139.7 90)
+			(at 271.78 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5552,7 +5764,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
-			(at 270.51 139.7 0)
+			(at 271.78 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5563,7 +5775,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
-			(at 270.51 139.7 0)
+			(at 271.78 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5574,7 +5786,7 @@
 			)
 		)
 		(property "Description" "4.7 kΩ 0.1 % 25 ppm/K 0402 thin film"
-			(at 270.51 139.7 0)
+			(at 271.78 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5585,7 +5797,7 @@
 			)
 		)
 		(property "MPN" "TNPW04024K70BEED"
-			(at 270.51 139.7 0)
+			(at 271.78 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,7 +5808,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 270.51 139.7 0)
+			(at 271.78 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +6251,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 270.51 147.32 90)
+		(at 271.78 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6049,7 +6261,7 @@
 		(dnp no)
 		(uuid "d8731575-3763-5bf3-bda7-d13bc815d14c")
 		(property "Reference" "D2"
-			(at 273.304 146.05 90)
+			(at 274.574 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6060,7 +6272,7 @@
 			)
 		)
 		(property "Value" "green"
-			(at 273.304 148.59 90)
+			(at 274.574 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6071,7 +6283,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:LED_Kingbright_APHHS1005_1.0x0.5mm"
-			(at 270.51 147.32 0)
+			(at 271.78 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6082,7 +6294,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005CGCK.pdf"
-			(at 270.51 147.32 0)
+			(at 271.78 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6093,7 +6305,7 @@
 			)
 		)
 		(property "Description" "Green 570 nm chip LED, 1.0 x 0.5 mm (0402), 3.3 V rail indicator"
-			(at 270.51 147.32 0)
+			(at 271.78 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6104,7 +6316,7 @@
 			)
 		)
 		(property "MPN" "APHHS1005CGCK"
-			(at 270.51 147.32 0)
+			(at 271.78 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6115,7 +6327,7 @@
 			)
 		)
 		(property "Manufacturer" "Kingbright"
-			(at 270.51 147.32 0)
+			(at 271.78 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6774,223 +6986,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "RotorPower:+3V3_AON")
-		(at 100.33 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7498a6b9-6c54-4514-bfbc-cae2ec81cafe")
-		(property "Reference" "#PWR0513"
-			(at 100.33 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Value" "+3V3_AON"
-			(at 100.33 135.001 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "465b09c4-3693-407b-af34-22caa42b4fb6")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/1721f3f6-aa8d-46b8-9360-704c5f839bb7"
-					(reference "#PWR0513")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 232.41 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "b48245ac-2dd0-4224-be35-3b07fe1c48d5")
-		(property "Reference" "C54"
-			(at 235.331 143.129 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22p"
-			(at 235.331 146.1135 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "22 pF 50 V C0G 0402 MLCC, optional feed-forward (SLVSA14E Table 1)"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TDK"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Voltage" "50 V"
-			(at 235.331 147.963 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-					(color 112 89 120 1)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "8fb7960f-3998-4d3a-96a8-43f728c8661d")
-		)
-		(pin "2"
-			(uuid "3f964e52-0b18-4117-b0a2-608fa2444b97")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/1721f3f6-aa8d-46b8-9360-704c5f839bb7"
-					(reference "C54")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 222.25 148.59) (xy 232.41 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19e8e885-4d70-4048-a7d8-689b6263ca8a")
-	)
-	(junction
-		(at 232.41 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be0b4e56-b8f8-4b5f-902d-1d5c7a62e7e4")
-	)
-	(wire
-		(pts
-			(xy 232.41 140.97) (xy 237.49 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "868b3fa9-b8a9-4428-b004-6a05ad99e814")
 	)
 	(symbol
 		(lib_id "power:+3V3")

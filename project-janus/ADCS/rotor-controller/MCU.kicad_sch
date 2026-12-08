@@ -315,6 +315,265 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_SparkFun-PowerSymbol:VSW"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VSW"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VOUT\""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VSW_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VSW_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "VSW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RotorMCU:ABM8-272-T3"
 			(pin_names
 				(offset 1.016)
@@ -1785,16 +2044,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 6.35 -157.48 90)
+					(at 54.61 -11.43 180)
 					(length 3.81)
-					(name "GPIO16"
+					(name "GPIO0"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "27"
+					(number "2"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1803,16 +2062,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 8.89 -157.48 90)
+					(at 54.61 -15.24 180)
 					(length 3.81)
-					(name "GPIO17"
+					(name "GPIO1"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "28"
+					(number "3"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1821,16 +2080,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -3.81 -11.43 0)
+					(at 54.61 -19.05 180)
 					(length 3.81)
-					(name "GPIO12"
+					(name "GPIO2"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "16"
+					(number "4"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1839,16 +2098,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -3.81 -15.24 0)
+					(at 54.61 -22.86 180)
 					(length 3.81)
-					(name "GPIO13"
+					(name "GPIO3"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "17"
+					(number "5"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1867,6 +2126,133 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 54.61 -31.75 180)
+					(length 3.81)
+					(name "GPIO4"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 54.61 -35.56 180)
+					(length 3.81)
+					(name "GPIO5"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 54.61 -44.45 180)
+					(length 3.81)
+					(name "GPIO6"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 54.61 -48.26 180)
+					(length 3.81)
+					(name "GPIO7"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -130.81 0)
+					(length 3.81)
+					(hide yes)
+					(name "IOVDD"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 54.61 -52.07 180)
+					(length 3.81)
+					(name "GPIO8"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.92 0.92)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -3.81 -35.56 0)
+					(length 3.81)
+					(name "GPIO9"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "13"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1911,16 +2297,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -3.81 -35.56 0)
+					(at -3.81 -11.43 0)
 					(length 3.81)
-					(name "GPIO9"
+					(name "GPIO12"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "13"
+					(number "16"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -1929,143 +2315,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 11.43 -157.48 90)
+					(at -3.81 -15.24 0)
 					(length 3.81)
-					(name "GPIO18"
+					(name "GPIO13"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "29"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -130.81 0)
-					(length 3.81)
-					(hide yes)
-					(name "IOVDD"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 13.97 -157.48 90)
-					(length 3.81)
-					(name "GPIO19"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 16.51 -157.48 90)
-					(length 3.81)
-					(name "GPIO21"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 54.61 -44.45 180)
-					(length 3.81)
-					(name "GPIO6"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 54.61 -48.26 180)
-					(length 3.81)
-					(name "GPIO7"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 54.61 -52.07 180)
-					(length 3.81)
-					(name "GPIO8"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 0.92 0.92)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 19.05 -157.48 90)
-					(length 3.81)
-					(name "GPIO22"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "34"
+					(number "17"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2238,16 +2497,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -11.43 180)
+					(at 6.35 -157.48 90)
 					(length 3.81)
-					(name "GPIO0"
+					(name "GPIO16"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "2"
+					(number "27"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2256,16 +2515,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -15.24 180)
+					(at 8.89 -157.48 90)
 					(length 3.81)
-					(name "GPIO1"
+					(name "GPIO17"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "3"
+					(number "28"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2274,16 +2533,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -19.05 180)
+					(at 11.43 -157.48 90)
 					(length 3.81)
-					(name "GPIO2"
+					(name "GPIO18"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "4"
+					(number "29"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2311,16 +2570,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -22.86 180)
+					(at 13.97 -157.48 90)
 					(length 3.81)
-					(name "GPIO3"
+					(name "GPIO19"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "5"
+					(number "31"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2347,16 +2606,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -31.75 180)
+					(at 16.51 -157.48 90)
 					(length 3.81)
-					(name "GPIO4"
+					(name "GPIO21"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "7"
+					(number "33"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -2365,16 +2624,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 54.61 -35.56 180)
+					(at 19.05 -157.48 90)
 					(length 3.81)
-					(name "GPIO5"
+					(name "GPIO22"
 						(effects
 							(font
 								(size 1.05 1.05)
 							)
 						)
 					)
-					(number "8"
+					(number "34"
 						(effects
 							(font
 								(size 0.92 0.92)
@@ -3505,6 +3764,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "RotorPower:+3V3_AON"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3_AON"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3_AON\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_AON_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_AON_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -3874,268 +4272,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "RotorPower:+3V3_AON"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3_AON"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3_AON\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_AON_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_AON_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 57.15 167.64)
@@ -4149,9 +4285,21 @@
 		)
 		(uuid "3304a8bd-9610-5eda-8206-88119e75eb35")
 	)
+	(rectangle
+		(start 320.04 85.09)
+		(end 414.02 162.56)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "878b125b-c5c7-4353-bb66-a6e7c69def57")
+	)
 	(text "11"
 		(exclude_from_sim no)
-		(at 81.28 222.25 0)
+		(at 82.042 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4162,7 +4310,7 @@
 	)
 	(text "44"
 		(exclude_from_sim no)
-		(at 157.48 222.25 0)
+		(at 158.242 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4184,7 +4332,7 @@
 	)
 	(text "45"
 		(exclude_from_sim no)
-		(at 172.72 222.25 0)
+		(at 173.482 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4195,7 +4343,7 @@
 	)
 	(text "R2 holds RUN high; J1 can pull it low. No supervisor (E13).\nMRAM needs 400 µs from 3.0 V before its first read: measure at bring-up."
 		(exclude_from_sim no)
-		(at 70.612 66.548 0)
+		(at 89.916 66.294 0)
 		(effects
 			(font
 				(size 1.08 1.08)
@@ -4204,9 +4352,20 @@
 		)
 		(uuid "2ba603df-15ed-537b-ba8c-c7917518c692")
 	)
+	(text "TP5 to TP8 are on the shaft face.  TP9 to TP14 are on the motor face,"
+		(exclude_from_sim no)
+		(at 323.85 87.63 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "33a720e1-f5df-4392-8768-c1d411b77422")
+	)
 	(text "512 KiB  •  03h serial read  •  SCK ≤40 MHz  •  CS high ≥40 ns."
 		(exclude_from_sim no)
-		(at 59.69 142.24 0)
+		(at 87.122 141.986 0)
 		(effects
 			(font
 				(size 1.03 1.03)
@@ -4217,7 +4376,7 @@
 	)
 	(text "1"
 		(exclude_from_sim no)
-		(at 66.04 222.25 0)
+		(at 66.802 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4228,7 +4387,7 @@
 	)
 	(text "53, 54"
 		(exclude_from_sim no)
-		(at 142.24 222.25 0)
+		(at 143.002 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4239,7 +4398,7 @@
 	)
 	(text "39"
 		(exclude_from_sim no)
-		(at 247.65 222.25 0)
+		(at 248.666 222.758 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4262,7 +4421,7 @@
 	)
 	(text "20"
 		(exclude_from_sim no)
-		(at 96.52 222.25 0)
+		(at 97.282 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4271,9 +4430,21 @@
 		)
 		(uuid "501932c9-b2cc-5cb3-867b-7d03c9a39744")
 	)
+	(text "Test pads"
+		(exclude_from_sim no)
+		(at 323.85 83.82 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c74b725-6623-4430-8e8f-0c388674abd7")
+	)
 	(text "30"
 		(exclude_from_sim no)
-		(at 111.76 222.25 0)
+		(at 112.522 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4295,7 +4466,7 @@
 	)
 	(text "6"
 		(exclude_from_sim no)
-		(at 217.17 222.25 0)
+		(at 220.472 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4306,7 +4477,7 @@
 	)
 	(text "12 MHz reference"
 		(exclude_from_sim no)
-		(at 142.494 135.89 0)
+		(at 150.114 135.89 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -4318,7 +4489,7 @@
 	)
 	(text "Serial boot memory"
 		(exclude_from_sim no)
-		(at 63.246 104.14 0)
+		(at 103.632 96.52 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -4342,7 +4513,7 @@
 	)
 	(text "1"
 		(exclude_from_sim no)
-		(at 187.96 222.25 0)
+		(at 188.722 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4353,7 +4524,7 @@
 	)
 	(text "38"
 		(exclude_from_sim no)
-		(at 127 222.25 0)
+		(at 127.762 224.028 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4364,7 +4535,7 @@
 	)
 	(text "Reset"
 		(exclude_from_sim no)
-		(at 70.612 62.484 0)
+		(at 89.916 62.23 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -4373,6 +4544,17 @@
 			(justify left bottom)
 		)
 		(uuid "bf322a0b-a66d-5f9a-8205-40eaf9ff69b4")
+	)
+	(text "for bench work before the motor is fitted.  All are bare 1.0 mm pads."
+		(exclude_from_sim no)
+		(at 323.85 90.17 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0768dd4-7f07-4713-9bcd-a97eb658ff1b")
 	)
 	(text "Motor controller"
 		(exclude_from_sim no)
@@ -4400,7 +4582,7 @@
 	)
 	(text "23"
 		(exclude_from_sim no)
-		(at 232.41 222.25 0)
+		(at 233.426 222.758 0)
 		(effects
 			(font
 				(size 1.07 1.07)
@@ -4422,16 +4604,16 @@
 		(uuid "09ecb76c-f7c2-5d93-a2d4-91234b3346d6")
 	)
 	(junction
+		(at 163.83 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b875648-3010-46fd-95a0-2b3c191e3e12")
+	)
+	(junction
 		(at 97.79 237.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38a71021-f3e8-543e-9a58-c0913696428a")
-	)
-	(junction
-		(at 153.67 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b38ebaa-4d24-51bd-9eb1-9c4b484d6585")
 	)
 	(junction
 		(at 95.25 129.54)
@@ -4494,16 +4676,10 @@
 		(uuid "5b0522e4-6b18-5c5d-8df8-f3ac376fb932")
 	)
 	(junction
-		(at 157.48 81.28)
+		(at 271.78 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "61acf1f1-cc62-5795-b9c7-6cb75c29d2cf")
-	)
-	(junction
-		(at 233.68 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "83d74366-2e46-5769-8fbd-0126759f998c")
+		(uuid "78df5afb-9486-4dd9-b454-febb36eff23a")
 	)
 	(junction
 		(at 180.34 171.45)
@@ -4522,12 +4698,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9348c5fe-207c-501e-bdc5-16bf589e35a9")
-	)
-	(junction
-		(at 271.78 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "93554fd4-9bfa-4d0b-972b-e282bce4c16c")
 	)
 	(junction
 		(at 158.75 237.49)
@@ -4560,16 +4730,34 @@
 		(uuid "c853ee55-8315-52db-a0b0-b5d5b6158996")
 	)
 	(junction
+		(at 218.44 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf70dcff-9a8b-4154-bc32-470ca9279c8d")
+	)
+	(junction
 		(at 173.99 224.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d78fccba-24e4-5e5b-b422-ed6d264b5b9b")
 	)
 	(junction
+		(at 140.97 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7d037ea-3432-4b81-b1d0-c701d22e8770")
+	)
+	(junction
 		(at 143.51 224.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db498538-d033-50c0-aa36-c132fb6bc0b6")
+	)
+	(junction
+		(at 233.68 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddc4220e-12e9-4577-bb6a-0a54428b8b8b")
 	)
 	(junction
 		(at 233.68 237.49)
@@ -4759,7 +4947,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 110.49) (xy 153.67 110.49)
+			(xy 134.62 110.49) (xy 140.97 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4786,6 +4974,16 @@
 			(type default)
 		)
 		(uuid "13c5a77c-d422-5cc5-9f7a-077ee3fc2877")
+	)
+	(wire
+		(pts
+			(xy 327.66 101.6) (xy 331.47 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "144694c9-6835-4ce8-94dd-d926dd668a6c")
 	)
 	(wire
 		(pts
@@ -4819,6 +5017,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 149.86) (xy 264.16 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cbb8f78-66b7-4776-84fc-fd4986349ec4")
+	)
+	(wire
+		(pts
 			(xy 97.79 224.79) (xy 113.03 224.79)
 		)
 		(stroke
@@ -4839,6 +5047,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 137.16) (xy 327.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "204c850f-799d-4c88-8b54-b70a2ad0361d")
+	)
+	(wire
+		(pts
 			(xy 179.07 97.79) (xy 189.23 97.79)
 		)
 		(stroke
@@ -4846,6 +5064,16 @@
 			(type default)
 		)
 		(uuid "2078e595-317c-5862-a74b-848c6bb14ae9")
+	)
+	(wire
+		(pts
+			(xy 358.14 101.6) (xy 361.95 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23430db9-5085-4fe4-96e7-873b9d1f4322")
 	)
 	(wire
 		(pts
@@ -4886,16 +5114,6 @@
 			(type default)
 		)
 		(uuid "2f00f2a8-70a9-5958-b616-10b6dc44c2e8")
-	)
-	(wire
-		(pts
-			(xy 157.48 81.28) (xy 189.23 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3042615b-fef6-592c-a5d7-b334fb53d238")
 	)
 	(wire
 		(pts
@@ -4969,6 +5187,26 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 110.49) (xy 189.23 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38188c22-e6bc-48dc-8527-1ce48a8b62a6")
+	)
+	(wire
+		(pts
+			(xy 388.62 101.6) (xy 392.43 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7120f9-fe58-4ab6-b91f-3472b0cfc25d")
+	)
+	(wire
+		(pts
 			(xy 247.65 173.99) (xy 260.35 173.99)
 		)
 		(stroke
@@ -4999,7 +5237,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 77.47) (xy 157.48 81.28)
+			(xy 163.83 77.47) (xy 163.83 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5179,6 +5417,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 137.16) (xy 361.95 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60596499-1c75-4610-8e56-35d1fe7ffaba")
+	)
+	(wire
+		(pts
 			(xy 261.62 149.86) (xy 264.16 149.86)
 		)
 		(stroke
@@ -5199,13 +5447,13 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 224.79) (xy 218.44 227.33)
+			(xy 163.83 81.28) (xy 189.23 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70ebc91a-6d39-5225-9bc3-f803e0bc9b4d")
+		(uuid "71abb36b-89f3-4957-a027-5aa77eca3c90")
 	)
 	(wire
 		(pts
@@ -5226,6 +5474,16 @@
 			(type default)
 		)
 		(uuid "75638821-6815-5995-b13c-68c38dd86d2b")
+	)
+	(wire
+		(pts
+			(xy 218.44 224.79) (xy 233.68 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761814b5-fb27-4040-b7a3-2da13493fcdf")
 	)
 	(wire
 		(pts
@@ -5269,7 +5527,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 106.68) (xy 153.67 110.49)
+			(xy 140.97 106.68) (xy 140.97 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5296,16 +5554,6 @@
 			(type default)
 		)
 		(uuid "7da8f3cb-95e6-5aca-a707-47c36278dcca")
-	)
-	(wire
-		(pts
-			(xy 218.44 224.79) (xy 233.68 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ee5cf94-da8e-5d2d-84eb-62659a179cad")
 	)
 	(wire
 		(pts
@@ -5439,16 +5687,6 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 149.86) (xy 271.78 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fc40660-79d4-40c5-bbec-c5d10a61d70b")
-	)
-	(wire
-		(pts
 			(xy 177.8 153.67) (xy 189.23 153.67)
 		)
 		(stroke
@@ -5456,6 +5694,16 @@
 			(type default)
 		)
 		(uuid "905dd37d-654f-5306-83cf-42478f4d3e77")
+	)
+	(wire
+		(pts
+			(xy 218.44 224.79) (xy 218.44 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d9b7f9-e819-44e4-838b-74c31ef2f09b")
 	)
 	(wire
 		(pts
@@ -5476,6 +5724,16 @@
 			(type default)
 		)
 		(uuid "971990b9-5792-5ca8-a7b6-50db71c1fd93")
+	)
+	(wire
+		(pts
+			(xy 327.66 154.94) (xy 340.36 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a2c04e0-1eff-4deb-9e92-93c2ebab6666")
 	)
 	(wire
 		(pts
@@ -5586,6 +5844,16 @@
 			(type default)
 		)
 		(uuid "b4c3765c-28dd-530f-995c-addd86818113")
+	)
+	(wire
+		(pts
+			(xy 388.62 137.16) (xy 392.43 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4d935f1-8078-44f1-b90e-8e10dba02d36")
 	)
 	(wire
 		(pts
@@ -5759,16 +6027,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 110.49) (xy 189.23 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d85afa94-17a1-5e23-bf66-e6f5618df86f")
-	)
-	(wire
-		(pts
 			(xy 233.68 234.95) (xy 233.68 237.49)
 		)
 		(stroke
@@ -5819,6 +6077,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 119.38) (xy 361.95 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e72a52be-b07c-489a-8288-63a19ebc6ada")
+	)
+	(wire
+		(pts
 			(xy 82.55 224.79) (xy 97.79 224.79)
 		)
 		(stroke
@@ -5829,7 +6097,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 81.28) (xy 157.48 81.28)
+			(xy 153.67 81.28) (xy 163.83 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5846,6 +6114,16 @@
 			(type default)
 		)
 		(uuid "f134f4e5-5169-4db2-8d7f-18d041b2ff6a")
+	)
+	(wire
+		(pts
+			(xy 327.66 119.38) (xy 340.36 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f33a902f-74c4-49d7-8843-1dfe0df5e872")
 	)
 	(wire
 		(pts
@@ -5889,6 +6167,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.62 119.38) (xy 392.43 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fab0e3b3-644a-4ac1-8a72-7f23ce85206d")
+	)
+	(wire
+		(pts
 			(xy 247.65 121.92) (xy 255.27 121.92)
 		)
 		(stroke
@@ -5896,6 +6184,16 @@
 			(type default)
 		)
 		(uuid "fca11de9-51e2-4443-8fb2-63790add7159")
+	)
+	(label "VCORE"
+		(at 340.36 154.94 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2edacd9c-4793-4388-b4e5-087adc61b70a")
 	)
 	(label "RUN_N"
 		(at 72.39 179.07 0)
@@ -5917,16 +6215,6 @@
 		)
 		(uuid "508f54b2-512e-5bf1-a222-5c48848a648b")
 	)
-	(label "VCORE"
-		(at 264.16 149.86 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e18e629-baa5-5468-b012-661144c3f0a6")
-	)
 	(label "SWCLK"
 		(at 109.22 179.07 0)
 		(effects
@@ -5938,7 +6226,7 @@
 		(uuid "9419e755-147f-5537-9104-26bdeffd85d9")
 	)
 	(label "RUN_N"
-		(at 139.7 81.28 0)
+		(at 153.67 81.28 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5956,16 +6244,6 @@
 			(justify left bottom)
 		)
 		(uuid "a7f1ca84-48e1-5caf-adef-59fee25192b0")
-	)
-	(label "VCORE"
-		(at 218.44 224.79 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "bfbcbd41-337a-50b8-b117-446d2f26f817")
 	)
 	(label "SWDIO"
 		(at 109.22 176.53 0)
@@ -5998,6 +6276,17 @@
 			(justify left)
 		)
 		(uuid "05392ca5-bd5e-5fdc-95d7-7f1a8b541790")
+	)
+	(hierarchical_label "DRV_INHB"
+		(shape output)
+		(at 361.95 119.38 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "0e0666c6-97fc-46ea-8c2a-c9789504f071")
 	)
 	(hierarchical_label "TMP_SDA"
 		(shape bidirectional)
@@ -6076,6 +6365,28 @@
 		)
 		(uuid "5ac2d89a-44df-5d02-a8c2-9ba150fc45f5")
 	)
+	(hierarchical_label "WDI"
+		(shape output)
+		(at 331.47 101.6 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "62f4bd99-638f-4625-8b93-d6dc5eac73b6")
+	)
+	(hierarchical_label "DRV_INHA"
+		(shape output)
+		(at 361.95 101.6 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "8ea9df43-066d-4cdb-a6fe-bf1ed01ae5ad")
+	)
 	(hierarchical_label "ISENSE_A"
 		(shape input)
 		(at 254 97.79 0)
@@ -6087,6 +6398,17 @@
 		)
 		(uuid "8f58fe5d-8745-593e-ab2b-4bd880407951")
 	)
+	(hierarchical_label "DRV_WAKE"
+		(shape output)
+		(at 392.43 119.38 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "97114cde-fa9a-4937-91f1-70beba78a31f")
+	)
 	(hierarchical_label "DRV_INHA"
 		(shape output)
 		(at 254 55.88 0)
@@ -6097,6 +6419,17 @@
 			(justify left)
 		)
 		(uuid "a89272ef-4fe7-5337-8d1c-e45178025158")
+	)
+	(hierarchical_label "DRV_OUT_EN"
+		(shape output)
+		(at 392.43 101.6 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "aa88f370-95ca-46a2-ada0-8a44f51f3e9c")
 	)
 	(hierarchical_label "CAN_TX"
 		(shape output)
@@ -6119,6 +6452,28 @@
 			(justify right)
 		)
 		(uuid "b6d65d35-a304-4b05-9240-eb5bb773154c")
+	)
+	(hierarchical_label "DRV_FAULT_N"
+		(shape input)
+		(at 392.43 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "b9207961-914f-4aec-a57c-ab7c9e132b91")
+	)
+	(hierarchical_label "DRV_INHC"
+		(shape output)
+		(at 361.95 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "c4ca3634-bf42-4208-98e8-ea22263a4e49")
 	)
 	(hierarchical_label "ISENSE_C"
 		(shape input)
@@ -6174,6 +6529,84 @@
 			(justify left)
 		)
 		(uuid "ed3d4603-28af-5cd8-a470-b98513b0d004")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 327.66 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "063f5dc1-4b29-415e-a552-f212bc950d9b")
+		(property "Reference" "TP5"
+			(at 329.565 97.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WDI"
+			(at 329.565 99.314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 327.66 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, watchdog input at the processor"
+			(at 327.66 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78a10d7a-9713-4b42-a113-b5bcfadf37b1")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RotorMCU:GCM155R71H104KE02D")
@@ -6752,6 +7185,160 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
 					(reference "#PWR1114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RotorPower:+3V3_AON")
+		(at 340.36 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2abda47d-6d71-4d21-8d28-7a285fa11d98")
+		(property "Reference" "#PWR1127"
+			(at 340.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "+3V3_AON"
+			(at 340.36 114.681 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53fbd9cc-b8c2-4cf7-96f3-43a406d3e195")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "#PWR1127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:VSW")
+		(at 271.78 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c30af1e-bb1b-4ab8-baff-6bd478420191")
+		(property "Reference" "#PWR06"
+			(at 271.78 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCORE"
+			(at 271.78 146.05 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VOUT\""
+			(at 271.78 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f5c0360-bfaf-456c-b6c5-eb3b9d3b5d74")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7662,6 +8249,239 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 388.62 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4d053a65-ddaa-41e8-84a0-247e6e4f30ff")
+		(property "Reference" "TP14"
+			(at 390.525 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FAULT_N"
+			(at 390.525 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 388.62 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge nFAULT (motor face)"
+			(at 388.62 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3cee224a-0b42-4ed7-9896-abf78f574301")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 327.66 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4ee59b90-fa43-40de-a252-5c98de1f7a25")
+		(property "Reference" "TP7"
+			(at 329.565 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 329.565 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 327.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, ground beside the 3.3 V pad"
+			(at 327.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04c3c208-6143-4f81-b7a0-4708e09f2bfb")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 327.66 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56430d98-dc17-47c1-b369-f3ab2f15f342")
+		(property "Reference" "#PWR1126"
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 327.66 144.272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47d17f54-ed9b-4e82-a576-547d0272f805")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "#PWR1126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 189.23 237.49 0)
 		(unit 1)
@@ -7733,6 +8553,240 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
 					(reference "#PWR1124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 358.14 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6301cda5-5929-45c9-9473-5744bedb3639")
+		(property "Reference" "TP10"
+			(at 360.045 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INHB"
+			(at 360.045 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 358.14 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge input INHB (motor face)"
+			(at 358.14 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d752472f-5e02-4b71-8335-d8a5280e21dd")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 327.66 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "66af9fb6-02d0-48b2-af20-409f62f3c3ac")
+		(property "Reference" "TP6"
+			(at 329.565 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AON"
+			(at 329.565 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 327.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, always-on 3.3 V"
+			(at 327.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bedcd4d6-6abc-4464-badb-e7728ddbf37e")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:VSW")
+		(at 218.44 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66e38634-e49c-4254-ab3d-5dd22966b9cf")
+		(property "Reference" "#PWR013"
+			(at 218.44 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCORE"
+			(at 218.44 220.98 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VOUT\""
+			(at 218.44 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39945f55-1132-4480-8e7a-c33edbb90021")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7970,6 +9024,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 358.14 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6b4b0471-b86a-465d-a24e-b6d72af56775")
+		(property "Reference" "TP11"
+			(at 360.045 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INHC"
+			(at 360.045 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 358.14 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge input INHC (motor face)"
+			(at 358.14 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72eb614d-fbe6-4412-bad0-0d57d350adef")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RotorMCU:GCM155R71H104KE02D")
 		(at 67.31 231.14 0)
 		(unit 1)
@@ -8108,7 +9240,7 @@
 	)
 	(symbol
 		(lib_id "RotorMCU:TNPW040210K0BEED")
-		(at 157.48 73.66 0)
+		(at 163.83 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8118,7 +9250,7 @@
 		(dnp no)
 		(uuid "708dd1e0-058c-5c4a-af24-1e3875992bd4")
 		(property "Reference" "R2"
-			(at 160.02 72.39 0)
+			(at 166.37 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8129,7 +9261,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 157.48 73.66 90)
+			(at 163.83 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8139,7 +9271,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +9282,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +9293,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8172,7 +9304,7 @@
 			)
 		)
 		(property "Rating" "50 V, ±0.1%"
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,7 +9315,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8194,7 +9326,7 @@
 			)
 		)
 		(property "MPN" "TNPW040210K0BEED"
-			(at 157.48 73.66 0)
+			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9174,7 +10306,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 271.78 149.86 0)
+		(at 264.16 157.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9184,7 +10316,7 @@
 		(dnp no)
 		(uuid "ab0f1f88-b091-5a2b-a806-f3888eada02f")
 		(property "Reference" "#FLG1118"
-			(at 271.78 149.86 0)
+			(at 264.16 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9195,7 +10327,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 271.78 149.86 0)
+			(at 264.16 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9206,7 +10338,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 149.86 0)
+			(at 264.16 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,7 +10349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 149.86 0)
+			(at 264.16 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9228,7 +10360,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 271.78 149.86 0)
+			(at 264.16 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9251,8 +10383,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 358.14 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b2a39f6c-62b2-4266-8d23-0876f70b4ccd")
+		(property "Reference" "TP9"
+			(at 360.045 97.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INHA"
+			(at 360.045 99.314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 358.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge input INHA (motor face)"
+			(at 358.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05315363-8303-49eb-9116-e0b775bc541d")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RotorMCU:TNPW040210K0BEED")
-		(at 153.67 102.87 0)
+		(at 140.97 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9262,7 +10472,7 @@
 		(dnp no)
 		(uuid "b6d66742-4a84-52ab-81eb-3290bf4345ad")
 		(property "Reference" "R1"
-			(at 156.21 101.6 0)
+			(at 143.51 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9273,7 +10483,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 153.67 102.87 90)
+			(at 140.97 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9283,7 +10493,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9294,7 +10504,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9305,7 +10515,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9316,7 +10526,7 @@
 			)
 		)
 		(property "Rating" "50 V, ±0.1%"
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9327,7 +10537,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9338,7 +10548,7 @@
 			)
 		)
 		(property "MPN" "TNPW040210K0BEED"
-			(at 153.67 102.87 0)
+			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,6 +10568,84 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 388.62 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b9256db8-3f5d-4e66-84fe-cfd5c6a6fbcc")
+		(property "Reference" "TP13"
+			(at 390.525 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WAKE"
+			(at 390.525 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 388.62 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge nSLEEP (motor face)"
+			(at 388.62 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0b11421-e395-450f-868e-492209de89ab")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -9863,7 +11151,7 @@
 		(dnp no)
 		(uuid "c38f7c8d-13c5-5c11-b584-3f560dee5c90")
 		(property "Reference" "Y1"
-			(at 143.51 143.51 90)
+			(at 148.59 144.526 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9874,7 +11162,7 @@
 			)
 		)
 		(property "Value" "12 MHz"
-			(at 143.51 146.05 90)
+			(at 148.59 147.066 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10358,7 +11646,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 153.67 99.06 0)
+		(at 140.97 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10368,7 +11656,7 @@
 		(dnp no)
 		(uuid "d696fc10-133c-54d0-b5f4-661ef0dbba88")
 		(property "Reference" "#PWR1105"
-			(at 153.67 99.06 0)
+			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10379,7 +11667,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 153.67 94.742 0)
+			(at 140.97 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10389,7 +11677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 99.06 0)
+			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +11688,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 99.06 0)
+			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +11699,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 153.67 99.06 0)
+			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10428,6 +11716,84 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
 					(reference "#PWR1105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 388.62 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e50f475e-fc1a-49a2-bc84-8d4782e404e4")
+		(property "Reference" "TP12"
+			(at 390.525 97.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OUT_EN"
+			(at 390.525 99.314 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 388.62 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, bridge low-side enable (motor face)"
+			(at 388.62 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd0b2176-83d7-4655-890d-2dc5a3250773")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -10694,6 +12060,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 327.66 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e97784d1-dbe3-4791-892b-83c7b50e7ad0")
+		(property "Reference" "TP8"
+			(at 329.565 150.876 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VCORE"
+			(at 329.565 152.654 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
+			(at 327.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Bare test pad, 1.1 V core rail"
+			(at 327.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "119fc88c-c9b2-4632-8138-633fb3a10a87")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RotorMCU:AOTA-B201610S3R3-101-T")
 		(at 257.81 149.86 270)
 		(unit 1)
@@ -10895,7 +12339,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 157.48 69.85 0)
+		(at 163.83 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10905,7 +12349,7 @@
 		(dnp no)
 		(uuid "ee478b1a-bfc6-55b0-b4cd-6e0d60cc5800")
 		(property "Reference" "#PWR1104"
-			(at 157.48 69.85 0)
+			(at 163.83 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10916,7 +12360,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 157.48 65.532 0)
+			(at 163.83 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10926,7 +12370,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 69.85 0)
+			(at 163.83 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10937,7 +12381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 69.85 0)
+			(at 163.83 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10948,7 +12392,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 157.48 69.85 0)
+			(at 163.83 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11555,1171 +12999,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 327.66 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "063f5dc1-4b29-415e-a552-f212bc950d9b")
-		(property "Reference" "TP5"
-			(at 329.565 97.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "WDI"
-			(at 329.565 99.314 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 327.66 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, watchdog input at the processor"
-			(at 327.66 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78a10d7a-9713-4b42-a113-b5bcfadf37b1")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 327.66 101.6) (xy 331.47 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "144694c9-6835-4ce8-94dd-d926dd668a6c")
-	)
-	(hierarchical_label "WDI"
-		(shape output)
-		(at 331.47 101.6 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "62f4bd99-638f-4625-8b93-d6dc5eac73b6")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 327.66 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "66af9fb6-02d0-48b2-af20-409f62f3c3ac")
-		(property "Reference" "TP6"
-			(at 329.565 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AON"
-			(at 329.565 117.094 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 327.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, always-on 3.3 V"
-			(at 327.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bedcd4d6-6abc-4464-badb-e7728ddbf37e")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 327.66 119.38) (xy 340.36 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f33a902f-74c4-49d7-8843-1dfe0df5e872")
-	)
-	(symbol
-		(lib_id "RotorPower:+3V3_AON")
-		(at 340.36 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2abda47d-6d71-4d21-8d28-7a285fa11d98")
-		(property "Reference" "#PWR1127"
-			(at 340.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Value" "+3V3_AON"
-			(at 340.36 114.681 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 340.36 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53fbd9cc-b8c2-4cf7-96f3-43a406d3e195")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "#PWR1127")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 327.66 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "4ee59b90-fa43-40de-a252-5c98de1f7a25")
-		(property "Reference" "TP7"
-			(at 329.565 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 329.565 134.874 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 327.66 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, ground beside the 3.3 V pad"
-			(at 327.66 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04c3c208-6143-4f81-b7a0-4708e09f2bfb")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 327.66 137.16) (xy 327.66 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "204c850f-799d-4c88-8b54-b70a2ad0361d")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 327.66 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "56430d98-dc17-47c1-b369-f3ab2f15f342")
-		(property "Reference" "#PWR1126"
-			(at 327.66 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 327.66 144.272 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 327.66 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 327.66 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47d17f54-ed9b-4e82-a576-547d0272f805")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "#PWR1126")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 327.66 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "e97784d1-dbe3-4791-892b-83c7b50e7ad0")
-		(property "Reference" "TP8"
-			(at 329.565 150.876 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VCORE"
-			(at 329.565 152.654 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 327.66 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, 1.1 V core rail"
-			(at 327.66 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "119fc88c-c9b2-4632-8138-633fb3a10a87")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 327.66 154.94) (xy 340.36 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a2c04e0-1eff-4deb-9e92-93c2ebab6666")
-	)
-	(label "VCORE"
-		(at 340.36 154.94 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2edacd9c-4793-4388-b4e5-087adc61b70a")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 358.14 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "b2a39f6c-62b2-4266-8d23-0876f70b4ccd")
-		(property "Reference" "TP9"
-			(at 360.045 97.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "INHA"
-			(at 360.045 99.314 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 358.14 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 358.14 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge input INHA (motor face)"
-			(at 358.14 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05315363-8303-49eb-9116-e0b775bc541d")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 358.14 101.6) (xy 361.95 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23430db9-5085-4fe4-96e7-873b9d1f4322")
-	)
-	(hierarchical_label "DRV_INHA"
-		(shape output)
-		(at 361.95 101.6 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "8ea9df43-066d-4cdb-a6fe-bf1ed01ae5ad")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 358.14 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "6301cda5-5929-45c9-9473-5744bedb3639")
-		(property "Reference" "TP10"
-			(at 360.045 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "INHB"
-			(at 360.045 117.094 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 358.14 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 358.14 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge input INHB (motor face)"
-			(at 358.14 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d752472f-5e02-4b71-8335-d8a5280e21dd")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 358.14 119.38) (xy 361.95 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e72a52be-b07c-489a-8288-63a19ebc6ada")
-	)
-	(hierarchical_label "DRV_INHB"
-		(shape output)
-		(at 361.95 119.38 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "0e0666c6-97fc-46ea-8c2a-c9789504f071")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 358.14 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "6b4b0471-b86a-465d-a24e-b6d72af56775")
-		(property "Reference" "TP11"
-			(at 360.045 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "INHC"
-			(at 360.045 134.874 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 358.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 358.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge input INHC (motor face)"
-			(at 358.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72eb614d-fbe6-4412-bad0-0d57d350adef")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 358.14 137.16) (xy 361.95 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60596499-1c75-4610-8e56-35d1fe7ffaba")
-	)
-	(hierarchical_label "DRV_INHC"
-		(shape output)
-		(at 361.95 137.16 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "c4ca3634-bf42-4208-98e8-ea22263a4e49")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 388.62 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "e50f475e-fc1a-49a2-bc84-8d4782e404e4")
-		(property "Reference" "TP12"
-			(at 390.525 97.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "OUT_EN"
-			(at 390.525 99.314 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 388.62 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 388.62 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge low-side enable (motor face)"
-			(at 388.62 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd0b2176-83d7-4655-890d-2dc5a3250773")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 388.62 101.6) (xy 392.43 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d7120f9-fe58-4ab6-b91f-3472b0cfc25d")
-	)
-	(hierarchical_label "DRV_OUT_EN"
-		(shape output)
-		(at 392.43 101.6 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "aa88f370-95ca-46a2-ada0-8a44f51f3e9c")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 388.62 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "b9256db8-3f5d-4e66-84fe-cfd5c6a6fbcc")
-		(property "Reference" "TP13"
-			(at 390.525 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "WAKE"
-			(at 390.525 117.094 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 388.62 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 388.62 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge nSLEEP (motor face)"
-			(at 388.62 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0b11421-e395-450f-868e-492209de89ab")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 388.62 119.38) (xy 392.43 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fab0e3b3-644a-4ac1-8a72-7f23ce85206d")
-	)
-	(hierarchical_label "DRV_WAKE"
-		(shape output)
-		(at 392.43 119.38 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "97114cde-fa9a-4937-91f1-70beba78a31f")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 388.62 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "4d053a65-ddaa-41e8-84a0-247e6e4f30ff")
-		(property "Reference" "TP14"
-			(at 390.525 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "FAULT_N"
-			(at 390.525 134.874 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RotorPackages:TestPad_D1.0mm"
-			(at 388.62 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 388.62 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" "Bare test pad, bridge nFAULT (motor face)"
-			(at 388.62 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cee224a-0b42-4ed7-9896-abf78f574301")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/c3db3bf2-110a-4f83-bced-bcb1b506ee70"
-					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 388.62 137.16) (xy 392.43 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4d935f1-8078-44f1-b90e-8e10dba02d36")
-	)
-	(hierarchical_label "DRV_FAULT_N"
-		(shape input)
-		(at 392.43 137.16 0)
-		(effects
-			(font
-				(size 1.2 1.2)
-			)
-			(justify left)
-		)
-		(uuid "b9207961-914f-4aec-a57c-ab7c9e132b91")
-	)
-	(text "Test pads"
-		(exclude_from_sim no)
-		(at 323.85 83.82 0)
-		(effects
-			(font
-				(size 1.65 1.65)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "5c74b725-6623-4430-8e8f-0c388674abd7")
-	)
-	(text "TP5 to TP8 are on the shaft face.  TP9 to TP14 are on the motor face,"
-		(exclude_from_sim no)
-		(at 323.85 87.63 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "33a720e1-f5df-4392-8768-c1d411b77422")
-	)
-	(text "for bench work before the motor is fitted.  All are bare 1.0 mm pads."
-		(exclude_from_sim no)
-		(at 323.85 90.17 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0768dd4-7f07-4713-9bcd-a97eb658ff1b")
-	)
-	(rectangle
-		(start 320.04 85.09)
-		(end 414.02 162.56)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "878b125b-c5c7-4353-bb66-a6e7c69def57")
 	)
 )

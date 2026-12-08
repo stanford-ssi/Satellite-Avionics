@@ -1,0 +1,21 @@
+KiCad 10.0.0 Python, 2026-12-07
+review/supply_path.py Rotor.kicad_pcb --probe In3.Cu 111.27 97.54 --probe In3.Cu 112.46 97.35 --probe In3.Cu 106.24 109.08 --plot In3.Cu review/Finertia-Mk1.2-vbatt-path.png
+
+VBATT from J2.3 to U7.7, U7.8 on Rotor.kicad_pcb
+  grid 0.025 mm, 177905 unknowns, 9 vias on the net, barrel plating 18 um (assumed)
+  resistance 16.49 mohm at 20 C, 20.70 mohm at 85 C
+  at 0.383 A: drop 6.3 mV, dissipation 2.42 mW (20 C); 7.9 mV, 3.04 mW (85 C)
+  at 1.210 A: drop 20.0 mV, dissipation 24.14 mW (20 C); 25.1 mV, 30.31 mW (85 C)
+  share of the resistance, by where the power is dissipated
+    F.Cu      0.02 mohm  (35.0 um copper, 18.8 mm^2 on the path)
+    In3.Cu   15.42 mohm  (15.2 um copper, 87.2 mm^2 on the path)
+    B.Cu      0.19 mohm  (35.0 um copper, 5.8 mm^2 on the path)
+    vias      0.86 mohm
+  within 0.50 mm of (111.27, 97.54) on In3.Cu: 0.26 mohm; at 1.21 A and 85 C 0.49 mW, largest cell current density 84 A/mm^2
+    conducted through this layer's copper alone out to 2 mm, that is a rise of about 0.02 K
+  within 0.50 mm of (112.46, 97.35) on In3.Cu: 0.15 mohm; at 1.21 A and 85 C 0.28 mW, largest cell current density 66 A/mm^2
+    conducted through this layer's copper alone out to 2 mm, that is a rise of about 0.01 K
+  within 0.50 mm of (106.24, 109.08) on In3.Cu: 1.44 mohm; at 1.21 A and 85 C 2.65 mW, largest cell current density 187 A/mm^2
+    conducted through this layer's copper alone out to 2 mm, that is a rise of about 0.10 K
+  with every clearance hole in the net's copper filled: 15.51 mohm at 20 C (0.98 mohm less)
+  wrote review/Finertia-Mk1.2-vbatt-path.png

@@ -1983,6 +1983,308 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDPWR"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "JP2 is a bench link to +3V3. Leave it open."
 		(exclude_from_sim no)
@@ -1997,7 +2299,7 @@
 	)
 	(text "Use 2.5 mm standoffs between the board and the motor shaft face."
 		(exclude_from_sim no)
-		(at 22.86 209.55 0)
+		(at 23.368 225.044 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -2037,6 +2339,17 @@
 			(justify left)
 		)
 		(uuid "4cb6816d-9a1d-425c-a337-8fdb8c10f049")
+	)
+	(text "E14, 2026-12-04: J3's lands are in ribbon order, wire 1 at the east end.\nLeg A (INHA, OUTA, R20, U8, ISENSE_A) drives motor phase C, wire 1.\nLeg C (INHC, OUTC, R21, U9, ISENSE_C) drives motor phase A, wire 3.\nLeg B drives phase B, wire 2.\nNet names follow the bridge leg. J3's pin names follow the motor."
+		(exclude_from_sim no)
+		(at 337.82 149.86 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+			)
+			(justify left top)
+		)
+		(uuid "652a2eb2-a1f7-5444-b539-38e53b2a5b37")
 	)
 	(text "D1: 13 V clamp for an opened supply path"
 		(exclude_from_sim no)
@@ -2107,7 +2420,7 @@
 	)
 	(text "H1 to H4 are plated and on CHASSIS. D4 and R36 are the only path from CHASSIS to GND."
 		(exclude_from_sim no)
-		(at 22.86 215.9 0)
+		(at 23.368 231.394 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -2130,7 +2443,7 @@
 	)
 	(text "Shaft-face mount"
 		(exclude_from_sim no)
-		(at 22.86 195.58 0)
+		(at 22.86 211.836 0)
 		(effects
 			(font
 				(size 2.1 2.1)
@@ -2150,17 +2463,6 @@
 			(justify left)
 		)
 		(uuid "e8442b60-fb0c-5222-a894-72d0ec495e68")
-	)
-	(text "E14, 2026-12-04: J3's lands are in ribbon order, wire 1 at the east end.\nLeg A (INHA, OUTA, R20, U8, ISENSE_A) drives motor phase C, wire 1.\nLeg C (INHC, OUTC, R21, U9, ISENSE_C) drives motor phase A, wire 3.\nLeg B drives phase B, wire 2.\nNet names follow the bridge leg. J3's pin names follow the motor."
-		(exclude_from_sim no)
-		(at 337.82 149.86 0)
-		(effects
-			(font
-				(size 1.28 1.28)
-			)
-			(justify left top)
-		)
-		(uuid "652a2eb2-a1f7-5444-b539-38e53b2a5b37")
 	)
 	(text "8-wire motor ribbon"
 		(exclude_from_sim no)
@@ -2187,7 +2489,7 @@
 	)
 	(text "26 × 26 mm flange  •  Ø6.4 mm pilot clearance  •  4 × Ø2.2 mm on Ø30 mm"
 		(exclude_from_sim no)
-		(at 22.86 203.2 0)
+		(at 23.368 218.694 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -2197,31 +2499,37 @@
 		(uuid "f722a0f8-8bb5-553e-9dcf-738e0a563d17")
 	)
 	(junction
-		(at 35.56 227.33)
+		(at 35.56 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04a837fa-2202-55a1-b67f-de9c968c8bf1")
 	)
 	(junction
-		(at 76.2 227.33)
+		(at 76.2 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08b1fafe-dea1-5863-a821-387a6a6e7bf8")
 	)
 	(junction
-		(at 50.8 227.33)
+		(at 50.8 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0b18127f-b06c-50bc-8343-4d4308f14a4e")
 	)
 	(junction
-		(at 60.96 227.33)
+		(at 87.63 243.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1dbe015c-c68e-44de-9e33-259cf1927ad5")
+	)
+	(junction
+		(at 60.96 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "840ebaaf-f5b3-5291-a08f-5026bcf6ce70")
 	)
 	(junction
-		(at 68.58 234.95)
+		(at 68.58 251.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa373a3a-4480-5e95-85f3-efcac4982aa8")
@@ -2233,7 +2541,7 @@
 		(uuid "d206110f-cc28-5b78-b010-15db8430c23f")
 	)
 	(junction
-		(at 43.18 227.33)
+		(at 43.18 243.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f786e0c2-362b-5ffe-b8c1-3665779ef618")
@@ -2260,7 +2568,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 227.33) (xy 43.18 227.33)
+			(xy 35.56 243.84) (xy 43.18 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2270,7 +2578,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 234.95) (xy 68.58 234.95)
+			(xy 60.96 251.46) (xy 68.58 251.46)
 		)
 		(stroke
 			(width 0)
@@ -2320,7 +2628,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 227.33) (xy 35.56 227.33)
+			(xy 27.94 243.84) (xy 35.56 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2360,7 +2668,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 234.95) (xy 68.58 237.49)
+			(xy 68.58 251.46) (xy 68.58 254)
 		)
 		(stroke
 			(width 0)
@@ -2390,7 +2698,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 227.33) (xy 60.96 227.33)
+			(xy 50.8 243.84) (xy 60.96 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2430,7 +2738,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 227.33) (xy 83.82 227.33)
+			(xy 76.2 243.84) (xy 87.63 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2450,7 +2758,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 227.33) (xy 76.2 227.33)
+			(xy 60.96 243.84) (xy 76.2 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2460,7 +2768,17 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 234.95) (xy 76.2 234.95)
+			(xy 87.63 243.84) (xy 87.63 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58a9ea7a-f52f-4291-bca7-a3e54fa17994")
+	)
+	(wire
+		(pts
+			(xy 68.58 251.46) (xy 76.2 251.46)
 		)
 		(stroke
 			(width 0)
@@ -2630,7 +2948,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 227.33) (xy 50.8 227.33)
+			(xy 43.18 243.84) (xy 50.8 243.84)
 		)
 		(stroke
 			(width 0)
@@ -2788,32 +3106,9 @@
 		)
 		(uuid "feac6c3b-78ce-5c2d-a3d4-48dcb23026eb")
 	)
-	(global_label "CHASSIS"
-		(shape passive)
-		(at 83.82 227.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ddd8ba33-460a-55b9-97a0-8f892251dba2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 50.8 224.79 0)
+		(at 50.8 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2823,7 +3118,7 @@
 		(dnp no)
 		(uuid "07c8117b-3f02-551e-bb27-7d9d62acedee")
 		(property "Reference" "H4"
-			(at 50.8 219.71 0)
+			(at 50.8 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2833,7 +3128,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 50.8 221.615 0)
+			(at 50.8 238.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2844,7 +3139,7 @@
 			)
 		)
 		(property "Footprint" "RotorMechanical:MountingHole_M2_2.2mm_Land3.8mm"
-			(at 50.8 224.79 0)
+			(at 50.8 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2855,7 +3150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 224.79 0)
+			(at 50.8 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,7 +3161,7 @@
 			)
 		)
 		(property "Description" "Plated M2 mounting hole, 2.2 mm hole in a 3.8 mm land, on CHASSIS"
-			(at 50.8 224.79 0)
+			(at 50.8 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3043,7 +3338,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 237.49 0)
+		(at 68.58 254 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3053,7 +3348,7 @@
 		(dnp no)
 		(uuid "33f19407-9627-5ec0-9ccb-b68507e5fae7")
 		(property "Reference" "#PWR012"
-			(at 68.58 237.49 0)
+			(at 68.58 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3064,7 +3359,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 241.3 0)
+			(at 68.58 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3074,7 +3369,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 237.49 0)
+			(at 68.58 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3085,7 +3380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 237.49 0)
+			(at 68.58 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3096,7 +3391,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 237.49 0)
+			(at 68.58 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,7 +3415,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 27.94 224.79 0)
+		(at 27.94 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3130,7 +3425,7 @@
 		(dnp no)
 		(uuid "35e088b2-7e39-5b34-be19-04430a1a72ce")
 		(property "Reference" "H1"
-			(at 27.94 219.71 0)
+			(at 27.94 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3140,7 +3435,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 27.94 221.615 0)
+			(at 27.94 238.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3151,7 +3446,7 @@
 			)
 		)
 		(property "Footprint" "RotorMechanical:MountingHole_M2_2.2mm_Land3.8mm"
-			(at 27.94 224.79 0)
+			(at 27.94 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3162,7 +3457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 224.79 0)
+			(at 27.94 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3173,7 +3468,7 @@
 			)
 		)
 		(property "Description" "Plated M2 mounting hole, 2.2 mm hole in a 3.8 mm land, on CHASSIS"
-			(at 27.94 224.79 0)
+			(at 27.94 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3190,6 +3485,84 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 87.63 247.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40141022-f082-4a65-be22-b383e80cbac2")
+		(property "Reference" "#PWR02"
+			(at 87.63 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHASSIS"
+			(at 87.503 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 87.63 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "158e034c-5955-45cb-beca-5704e4757798")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -3460,7 +3833,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 35.56 224.79 0)
+		(at 35.56 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3470,7 +3843,7 @@
 		(dnp no)
 		(uuid "6192c2b1-89a6-5d2b-bbd0-1e69c3d91897")
 		(property "Reference" "H2"
-			(at 35.56 219.71 0)
+			(at 35.56 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3480,7 +3853,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 35.56 221.615 0)
+			(at 35.56 238.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3491,7 +3864,7 @@
 			)
 		)
 		(property "Footprint" "RotorMechanical:MountingHole_M2_2.2mm_Land3.8mm"
-			(at 35.56 224.79 0)
+			(at 35.56 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3502,7 +3875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 224.79 0)
+			(at 35.56 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3513,7 +3886,7 @@
 			)
 		)
 		(property "Description" "Plated M2 mounting hole, 2.2 mm hole in a 3.8 mm land, on CHASSIS"
-			(at 35.56 224.79 0)
+			(at 35.56 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3530,6 +3903,82 @@
 			(project "Rotor"
 				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 87.63 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73d817a3-8532-4210-9ab9-2b745a996419")
+		(property "Reference" "#FLG01"
+			(at 87.63 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 87.63 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7c8d90c-05e0-4547-b648-de82e8c16608")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -3685,7 +4134,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 60.96 231.14 270)
+		(at 60.96 247.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3695,7 +4144,7 @@
 		(dnp no)
 		(uuid "8c0d8984-a7f9-56cf-a80d-9f5dce984a00")
 		(property "Reference" "D4"
-			(at 63.5 229.87 90)
+			(at 63.5 246.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3706,7 +4155,7 @@
 			)
 		)
 		(property "Value" "24 V TVS"
-			(at 63.5 232.41 90)
+			(at 63.5 248.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3717,7 +4166,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3728,7 +4177,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxC.pdf"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +4188,7 @@
 			)
 		)
 		(property "Description" "24 V bidirectional TVS, SOD-323; clamp between CHASSIS and GND"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3750,7 +4199,7 @@
 			)
 		)
 		(property "MPN" "CDSOD323-T24C"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +4210,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +4221,7 @@
 			)
 		)
 		(property "Rating" "350 W, 8/20 us"
-			(at 60.96 231.14 0)
+			(at 60.96 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3799,7 +4248,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 43.18 224.79 0)
+		(at 43.18 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3809,7 +4258,7 @@
 		(dnp no)
 		(uuid "8e88b406-e707-5961-95bc-5b6f1ec4fdd0")
 		(property "Reference" "H3"
-			(at 43.18 219.71 0)
+			(at 43.18 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3819,7 +4268,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 43.18 221.615 0)
+			(at 43.18 238.125 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,7 +4279,7 @@
 			)
 		)
 		(property "Footprint" "RotorMechanical:MountingHole_M2_2.2mm_Land3.8mm"
-			(at 43.18 224.79 0)
+			(at 43.18 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3841,7 +4290,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 224.79 0)
+			(at 43.18 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3852,7 +4301,7 @@
 			)
 		)
 		(property "Description" "Plated M2 mounting hole, 2.2 mm hole in a 3.8 mm land, on CHASSIS"
-			(at 43.18 224.79 0)
+			(at 43.18 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,7 +4477,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 76.2 231.14 0)
+		(at 76.2 247.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4038,7 +4487,7 @@
 		(dnp no)
 		(uuid "cfb5616d-7ce3-523f-aade-5e7bd4799b18")
 		(property "Reference" "R36"
-			(at 78.994 231.14 0)
+			(at 78.994 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4049,7 +4498,7 @@
 			)
 		)
 		(property "Value" "10M"
-			(at 76.2 231.14 90)
+			(at 76.2 247.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4059,7 +4508,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
-			(at 76.2 231.14 0)
+			(at 76.2 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4070,7 +4519,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 76.2 231.14 0)
+			(at 76.2 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4081,7 +4530,7 @@
 			)
 		)
 		(property "Description" "10 MΩ 1 % 0402 thick film; bleed from CHASSIS to GND"
-			(at 76.2 231.14 0)
+			(at 76.2 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4092,7 +4541,7 @@
 			)
 		)
 		(property "MPN" "CRCW040210M0FKED"
-			(at 76.2 231.14 0)
+			(at 76.2 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4552,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 76.2 231.14 0)
+			(at 76.2 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

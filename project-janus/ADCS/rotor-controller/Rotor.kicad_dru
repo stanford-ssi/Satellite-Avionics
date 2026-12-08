@@ -20,7 +20,7 @@
 
 (rule "Reserve L4 for power distribution"
     (layer "In3.Cu")
-    (condition "A.Type == 'Track' && A.NetName != '+3V3' && A.NetName != 'VBATT' && A.NetName != '/Motor control/VCORE'")
+    (condition "A.Type == 'Track' && A.NetName != '+3V3' && A.NetName != 'VBATT' && A.NetName != 'VCORE'")
     (constraint disallow track))
 
 (rule "Keep ordinary routing at 0.13 mm minimum"

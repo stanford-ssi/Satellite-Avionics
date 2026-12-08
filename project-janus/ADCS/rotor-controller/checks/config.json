@@ -19,7 +19,7 @@
     "supply_nets": [
       "\\+3V3",
       "VBATT",
-      "/Motor control/VCORE",
+      "VCORE",
       "Net-\\(U1-VREG_.*\\)",
       "/Three-phase bridge/DRV_AVDD",
       "/Three-phase bridge/DRV_CP",
@@ -45,7 +45,7 @@
     "waivers": []
   },
   "path_width": {
-    "basis": "A regression guard, not an ampacity limit. The supply reaches the bridge through one route, and an added via or keep-out can narrow it without any KiCad error. Mk 1.1 measures 0.90 mm with this script; the limit is set just below that.",
+    "basis": "A regression guard, not an ampacity limit. The supply reaches the bridge through one route, and an added via or clearance hole can narrow it without any KiCad error. The limit is set just under the routed value: Mk 1.2 measures 0.51 mm, where the L4 pour passes between the clearance holes of in-pad ground vias. review/supply_path.py gives 16.5 mohm at 20 C from J2.3 to U7.7 and U7.8 for that copper (25 mV and 30 mW at 1.21 A and 85 C), of which the clearance holes account for 1.0 mohm; DESIGN.md has the calculation. Run it again when this check trips. Until 2026-12-07 the limit was 0.80 mm, taken from the 0.90 mm that Mk 1.1 measures, and the script then filled the clearance holes and reported 0.82 mm for Mk 1.2.",
     "paths": [
       {
         "net": "VBATT",
@@ -54,7 +54,7 @@
           "U7.7",
           "U7.8"
         ],
-        "min_width_mm": 0.8,
+        "min_width_mm": 0.5,
         "search_max_mm": 4.0
       }
     ]
@@ -86,7 +86,7 @@
         ]
       ],
       [
-        "/Motor control/VCORE",
+        "VCORE",
         [
           0,
           1.3
@@ -213,11 +213,11 @@
       ],
       [
         "Capacitor_SMD:C_0805_2012Metric",
-        1.45
+        1.5
       ],
       [
         "Capacitor_SMD:C_1206_3216Metric",
-        1.8
+        1.9
       ],
       [
         "RotorPackages:Vishay_WSL0603_1608Metric",
@@ -264,7 +264,7 @@
         1.14
       ]
     ],
-    "height_basis": "Maximum body height. Read from the package drawings: WQFN RRW0024A 0.8 mm (TI SLVSFN2B), SOT-23-THIN DDF0008A 1.1 mm (TI TPS3435-Q1 data sheet; the INA241 uses the same DDF0008A outline), SC-70 DCK0003A 1.1 mm (TLV803E), SOT-23 DBV0005A and DBV0006A 1.45 mm (TPS709, TMP100-Q1), WSL0603 0.016 +/- 0.005 in, 0.53 mm (Vishay 30100, dimensions table). 0402 parts: Murata GCM155 0.5 +/- 0.05 mm, Vishay 0402 chip resistor 0.35 +/- 0.05 mm. PowerDI 123 1.00 mm (Diodes Incorporated DS30516 Rev. 11-2, package outline dimension A). SOD-323 1.14 mm (Bourns CDSOD323-TxxC sheet REV. 04/23, product dimensions). MR25H40 small-flag DFN 0.90 mm (Everspin MR20H40 / MR25H40 Revision 12.6, Figure 18, dimension C, 0.80 to 0.90 mm, read as the body thickness). Not yet read from a data sheet: the SOT-23-8 DCN outline (1.45 mm taken as the SOT-23 family maximum) and the larger capacitors, where the nominal thickness comes from the part-number code (CGA3E3 '080' 0.80 mm, C2012 '125' 1.25 mm, GRM31C 1.6 mm) and the tolerance added (0.1, 0.2 and 0.2 mm) is an assumption. Confirm these before fabrication."
+    "height_basis": "Maximum body height. Read from the package drawings: WQFN RRW0024A 0.8 mm (TI SLVSFN2B), SOT-23-THIN DDF0008A 1.1 mm (TI TPS3435-Q1 data sheet; the INA241 uses the same DDF0008A outline), SC-70 DCK0003A 1.1 mm (TLV803E), SOT-23 DBV0005A and DBV0006A 1.45 mm (TPS709, TMP100-Q1), WSL0603 0.016 +/- 0.005 in, 0.53 mm (Vishay 30100, dimensions table). 0402 parts: Murata GCM155 0.5 +/- 0.05 mm, Vishay 0402 chip resistor 0.35 +/- 0.05 mm. PowerDI 123 1.00 mm (Diodes Incorporated DS30516 Rev. 11-2, package outline dimension A). SOD-323 1.14 mm (Bourns CDSOD323-TxxC sheet REV. 04/23, product dimensions). MR25H40 small-flag DFN 0.90 mm (Everspin MR20H40 / MR25H40 Revision 12.6, Figure 18, dimension C, 0.80 to 0.90 mm, read as the body thickness). 1206: Murata GRM31CC71E226ME15, T 1.6 +/- 0.3 mm, 1.90 mm maximum (reference sheet GRM31CC71E226ME15-01A, specifications as of 4 November 2021, Type & Dimension; read 2026-12-07). 0805: TDK C2012X7R1H475K125AC, T 1.25 +0.25/-0.15 mm, and C2012X7S1E106K125AE, T 1.25 +0.25/-0.20 mm, 1.50 mm maximum for both (TDK product sheets, Dimensions; read 2026-12-07). The table held 1.80 and 1.45 mm for these until 2026-12-07, from the part-number code plus an assumed 0.2 mm. Not yet read from a data sheet: the SOT-23-8 DCN outline (1.45 mm taken as the SOT-23 family maximum) and the 0603 capacitor, where the nominal thickness comes from the part-number code (CGA3E3 '080', 0.80 mm) and the 0.1 mm added is an assumption. Confirm these before fabrication. These are body heights: solder under the terminations, tilt, board bow and the spacer tolerance are not in the table and come out of min_clearance_mm, which is this project's assumption."
   },
   "team_parts": {
     "ref_pattern": "[CRL]\\d+",

@@ -1849,7 +1849,7 @@
 	)
 	(text "Phase B low-side cross-check"
 		(exclude_from_sim no)
-		(at 198.12 134.62 0)
+		(at 198.12 128.778 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -1884,7 +1884,7 @@
 	)
 	(text "SLEW: 0 Ω gives 35 V/µs, 47 kΩ gives 75 V/µs, open gives 180 V/µs."
 		(exclude_from_sim no)
-		(at 175.26 163.83 0)
+		(at 179.832 159.004 0)
 		(effects
 			(font
 				(size 1 1)
@@ -1906,7 +1906,7 @@
 	)
 	(text "3.3 V Hall supply and pull-ups (AN 163, Table 4)."
 		(exclude_from_sim no)
-		(at 71.12 185.42 0)
+		(at 71.12 184.658 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -1929,7 +1929,7 @@
 	)
 	(text "C36 to C38 are not fitted. Their pads, on the shaft face west of J3, are the Hall probe points. Fit 1 nF if Hall edges glitch."
 		(exclude_from_sim no)
-		(at 71.12 190.5 0)
+		(at 71.12 187.96 0)
 		(effects
 			(font
 				(size 1 1)
@@ -1949,6 +1949,17 @@
 			(justify left)
 		)
 		(uuid "5a2ed351-d2ea-5441-ab8f-cdad9f4be431")
+	)
+	(text "placement: ISENSE_A falls"
+		(exclude_from_sim no)
+		(at 321.31 82.55 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "5a8e0d98-0870-43f7-acbb-fe7dece0018a")
 	)
 	(text "3 mA gives 15 mV at the ADC input (0.100 Ω × 50 V/V). Use Kelvin taps at each shunt."
 		(exclude_from_sim no)
@@ -1983,6 +1994,28 @@
 		)
 		(uuid "8a3d9a2a-3125-4103-99f2-5e25786d6bea")
 	)
+	(text "U8 inputs are reversed for"
+		(exclude_from_sim no)
+		(at 321.31 78.74 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "a4e47ac2-37be-4fbd-9476-20d2886673b4")
+	)
+	(text "as current leaves OUTA."
+		(exclude_from_sim no)
+		(at 321.31 86.36 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "b988aa35-affc-4182-bb62-ef5c06e67e3c")
+	)
 	(text "MODE and GAIN tied to AVDD: 3x PWM, 5 A OCP, CSA gain 2 V/A."
 		(exclude_from_sim no)
 		(at 73.66 166.37 0)
@@ -2011,6 +2044,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "056abac5-c58b-453d-87ea-27f96a49e4ee")
+	)
+	(junction
+		(at 105.41 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ab5156f-0cb9-4e98-bbb3-a175cbbff86d")
 	)
 	(junction
 		(at 335.28 99.06)
@@ -2055,13 +2094,19 @@
 		(uuid "4c898e9e-7855-5b55-9b48-1c75a90ea52d")
 	)
 	(junction
+		(at 105.41 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54bffaba-01d9-453b-944d-54e491a776b5")
+	)
+	(junction
 		(at 146.05 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77b08f8a-5ee1-5d3e-b865-44ec404cbed6")
 	)
 	(junction
-		(at 226.06 142.24)
+		(at 226.06 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "791ed5d5-e2cf-50f5-acd9-bf3ed75756b8")
@@ -2103,6 +2148,12 @@
 		(uuid "93b68a70-98d9-4165-b654-b6b48b50ca53")
 	)
 	(junction
+		(at 115.57 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97890b62-0d4e-4698-a4e4-7b85e7beb5ba")
+	)
+	(junction
 		(at 300.99 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2115,6 +2166,12 @@
 		(uuid "a3a8c5da-b798-5136-8d73-8699e9e36667")
 	)
 	(junction
+		(at 95.25 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7028050-30c5-47bc-a335-7cb2b74ba55b")
+	)
+	(junction
 		(at 335.28 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2125,6 +2182,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b745f110-4ab4-5ba1-9189-511134d838be")
+	)
+	(junction
+		(at 115.57 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b823fc2b-1234-497e-97d9-79f5e543853b")
 	)
 	(junction
 		(at 133.35 232.41)
@@ -2173,6 +2236,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec1359f7-3eff-47c1-902f-e6bbb2ff40c2")
+	)
+	(junction
+		(at 125.73 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee8b21f0-32bb-42f1-a0b3-d5ccf74ad7a9")
 	)
 	(junction
 		(at 133.35 217.17)
@@ -2318,6 +2387,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 55.88) (xy 125.73 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8e7154-79a8-4820-bbea-4e25be181253")
+	)
+	(wire
+		(pts
 			(xy 133.35 226.06) (xy 133.35 232.41)
 		)
 		(stroke
@@ -2345,6 +2424,16 @@
 			(type default)
 		)
 		(uuid "240c3e12-9a7a-589a-9d05-a42eecde9d1e")
+	)
+	(wire
+		(pts
+			(xy 115.57 69.85) (xy 115.57 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2418d708-0a51-4bed-a1b3-e032be81f9c0")
 	)
 	(wire
 		(pts
@@ -2385,6 +2474,16 @@
 			(type default)
 		)
 		(uuid "2c7acc0d-67fd-501b-b949-3bee55c99403")
+	)
+	(wire
+		(pts
+			(xy 115.57 55.88) (xy 125.73 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f146ba3-b8de-4f46-bab2-760082a1f585")
 	)
 	(wire
 		(pts
@@ -2458,6 +2557,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 74.93) (xy 125.73 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3773df73-9603-48dd-a07c-ce752032bcaf")
+	)
+	(wire
+		(pts
 			(xy 146.05 55.88) (xy 146.05 81.28)
 		)
 		(stroke
@@ -2518,7 +2627,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 142.24) (xy 226.06 146.05)
+			(xy 226.06 137.16) (xy 226.06 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2578,6 +2687,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 55.88) (xy 135.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e636c8d-9305-435e-9def-aa160dddd14e")
+	)
+	(wire
+		(pts
 			(xy 284.48 101.6) (xy 299.72 101.6)
 		)
 		(stroke
@@ -2615,6 +2734,16 @@
 			(type default)
 		)
 		(uuid "51c906dc-f3cb-5d15-abf2-b011fb9698bb")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 115.57 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "524275b1-7860-4adf-b567-8c44af5527a9")
 	)
 	(wire
 		(pts
@@ -2675,6 +2804,16 @@
 			(type default)
 		)
 		(uuid "584bb17a-47cc-576f-9d31-02e0545584f3")
+	)
+	(wire
+		(pts
+			(xy 95.25 55.88) (xy 95.25 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58afdf80-95f0-4bdc-a6f8-0c1d3a186517")
 	)
 	(wire
 		(pts
@@ -2838,6 +2977,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 55.88) (xy 115.57 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69929bd0-7ec9-4f8a-ac84-bf003f6f78a0")
+	)
+	(wire
+		(pts
 			(xy 193.04 58.42) (xy 193.04 62.23)
 		)
 		(stroke
@@ -2868,7 +3017,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 73.66) (xy 220.98 80.01)
+			(xy 220.98 81.28) (xy 220.98 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2898,13 +3047,43 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 142.24) (xy 226.06 142.24)
+			(xy 212.09 137.16) (xy 226.06 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "793795f5-b049-5cba-b682-9a330c45c6da")
+	)
+	(wire
+		(pts
+			(xy 105.41 69.85) (xy 105.41 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dfa1ecc-8ac5-4aef-9271-ebc94d206ab5")
+	)
+	(wire
+		(pts
+			(xy 125.73 69.85) (xy 125.73 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e05609e-786a-472b-8506-61385e893124")
+	)
+	(wire
+		(pts
+			(xy 105.41 55.88) (xy 105.41 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7efed179-9ccd-4f5c-99ea-b47ab0779ecf")
 	)
 	(wire
 		(pts
@@ -2915,6 +3094,16 @@
 			(type default)
 		)
 		(uuid "81c399bd-74ac-5bb7-a806-4a140afccc18")
+	)
+	(wire
+		(pts
+			(xy 193.04 137.16) (xy 204.47 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82505285-917e-481a-8328-f3cfe0a842c0")
 	)
 	(wire
 		(pts
@@ -2945,6 +3134,16 @@
 			(type default)
 		)
 		(uuid "847978ab-9b83-44b3-b451-c9219e46f0f4")
+	)
+	(wire
+		(pts
+			(xy 95.25 55.88) (xy 105.41 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8617c573-26d3-4ca0-8ada-6e65100cc7a5")
 	)
 	(wire
 		(pts
@@ -3028,7 +3227,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 87.63) (xy 220.98 91.44)
+			(xy 220.98 90.17) (xy 220.98 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3128,7 +3327,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 153.67) (xy 226.06 154.94)
+			(xy 226.06 148.59) (xy 226.06 149.86)
 		)
 		(stroke
 			(width 0)
@@ -3138,7 +3337,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 142.24) (xy 247.65 142.24)
+			(xy 226.06 137.16) (xy 247.65 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3155,6 +3354,16 @@
 			(type default)
 		)
 		(uuid "9e14e979-0120-47d4-b6f4-4eccb400cc10")
+	)
+	(wire
+		(pts
+			(xy 105.41 74.93) (xy 115.57 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0335023-df00-4c67-a8cd-f67b07c730de")
 	)
 	(wire
 		(pts
@@ -3278,7 +3487,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 73.66) (xy 220.98 73.66)
+			(xy 210.82 81.28) (xy 220.98 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3368,16 +3577,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 142.24) (xy 204.47 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cab04282-56bf-4270-88ce-72e890bb608f")
-	)
-	(wire
-		(pts
 			(xy 313.69 129.54) (xy 318.77 129.54)
 		)
 		(stroke
@@ -3415,6 +3614,16 @@
 			(type default)
 		)
 		(uuid "cc5f9856-b105-5338-aef7-598a200664b5")
+	)
+	(wire
+		(pts
+			(xy 85.09 55.88) (xy 95.25 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc98b869-8341-4f44-96b3-5b602a90369c")
 	)
 	(wire
 		(pts
@@ -3478,6 +3687,16 @@
 	)
 	(wire
 		(pts
+			(xy 306.07 83.82) (xy 318.77 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de8fd6c2-e280-445b-92b7-b04e230c8d35")
+	)
+	(wire
+		(pts
 			(xy 193.04 121.92) (xy 203.2 121.92)
 		)
 		(stroke
@@ -3508,6 +3727,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 69.85) (xy 95.25 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e25e207a-5fb2-4de6-adec-0a88883fcf6f")
+	)
+	(wire
+		(pts
 			(xy 335.28 160.02) (xy 335.28 163.83)
 		)
 		(stroke
@@ -3525,6 +3754,16 @@
 			(type default)
 		)
 		(uuid "ec80c7ce-e9d9-5206-850d-69ee70f7f4e2")
+	)
+	(wire
+		(pts
+			(xy 95.25 74.93) (xy 105.41 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef403179-aefd-40d5-ab6e-32949d4a9163")
 	)
 	(wire
 		(pts
@@ -3568,7 +3807,17 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 91.44) (xy 210.82 73.66)
+			(xy 115.57 74.93) (xy 115.57 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8065987-a6e0-4946-affd-ef83cbce464c")
+	)
+	(wire
+		(pts
+			(xy 210.82 91.44) (xy 210.82 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3617,7 +3866,7 @@
 		(uuid "61b6cac0-0f2e-5f90-bd02-1bfb5793a3a9")
 	)
 	(label "CSA_B"
-		(at 198.12 142.24 0)
+		(at 198.12 137.16 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -3627,7 +3876,7 @@
 		(uuid "72f5ab87-6f25-5547-8c1c-baba0141f458")
 	)
 	(label "DRV_AVDD"
-		(at 210.82 73.66 0)
+		(at 210.82 81.28 0)
 		(effects
 			(font
 				(size 0.9 0.9)
@@ -3790,7 +4039,7 @@
 	)
 	(hierarchical_label "ISENSE_B"
 		(shape output)
-		(at 247.65 142.24 0)
+		(at 247.65 137.16 0)
 		(effects
 			(font
 				(size 1.25 1.25)
@@ -6559,6 +6808,120 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 105.41 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8babade4-23d3-48d9-8bd0-2b7cb77632ac")
+		(property "Reference" "C53"
+			(at 108.331 64.389 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 108.331 67.3735 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7S1E106K125AE"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Voltage" "25 V"
+			(at 108.331 69.223 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+					(color 112 89 120 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1280f9b5-434d-4d88-b9b4-0454b644f6ca")
+		)
+		(pin "2"
+			(uuid "30d7cb48-cd0b-445e-9bd4-a979eb912a32")
+		)
+		(instances
+			(project "Rotor"
+				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 125.73 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -7505,7 +7868,7 @@
 		(dnp no)
 		(uuid "b29e37f2-c51f-4e34-9f73-7a7b673ff3fb")
 		(property "Reference" "R25"
-			(at 174.244 158.75 0)
+			(at 173.228 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7710,7 +8073,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 208.28 142.24 90)
+		(at 208.28 137.16 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7720,7 +8083,7 @@
 		(dnp no)
 		(uuid "b4c189c8-0507-5cea-965d-ae3fb51c77cb")
 		(property "Reference" "R19"
-			(at 208.28 139.065 90)
+			(at 208.28 133.985 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7730,7 +8093,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 208.28 142.24 90)
+			(at 208.28 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7740,7 +8103,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:R_0402_1005Metric_NoSilk"
-			(at 208.28 142.24 0)
+			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7751,7 +8114,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
-			(at 208.28 142.24 0)
+			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +8125,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 142.24 0)
+			(at 208.28 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7772,7 +8135,7 @@
 			)
 		)
 		(property "MPN" "TNPW0402330RBEED"
-			(at 208.28 142.24 0)
+			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +8146,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 208.28 142.24 0)
+			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,7 +8325,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 220.98 83.82 0)
+		(at 220.98 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7972,7 +8335,7 @@
 		(dnp no)
 		(uuid "b89354e5-d1b5-57a0-9adb-673abeb014b2")
 		(property "Reference" "C28"
-			(at 223.901 82.169 0)
+			(at 223.901 84.709 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7983,7 +8346,7 @@
 			)
 		)
 		(property "Value" "4.7µ"
-			(at 223.901 85.1535 0)
+			(at 223.901 87.6935 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7994,7 +8357,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 220.98 83.82 0)
+			(at 220.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8005,7 +8368,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AC"
-			(at 220.98 83.82 0)
+			(at 220.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,7 +8379,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 83.82 0)
+			(at 220.98 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8026,7 +8389,7 @@
 			)
 		)
 		(property "MPN" "C2012X7R1H475K125AC"
-			(at 220.98 83.82 0)
+			(at 220.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,7 +8400,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 220.98 83.82 0)
+			(at 220.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8048,7 +8411,7 @@
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 223.901 87.004 0)
+			(at 223.901 89.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9123,7 +9486,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 226.06 149.86 0)
+		(at 226.06 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9133,7 +9496,7 @@
 		(dnp no)
 		(uuid "dedc5545-cd05-508f-9597-bb23fa86bc84")
 		(property "Reference" "C32"
-			(at 228.981 148.209 0)
+			(at 228.981 143.129 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9144,7 +9507,7 @@
 			)
 		)
 		(property "Value" "22p"
-			(at 228.981 151.1935 0)
+			(at 228.981 146.1135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9155,7 +9518,7 @@
 			)
 		)
 		(property "Footprint" "RotorPackages:C_0402_1005Metric_NoSilk"
-			(at 226.06 149.86 0)
+			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9166,7 +9529,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TDK-CGA2B2C0G1H220JT0Y0F_C342943.pdf"
-			(at 226.06 149.86 0)
+			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9177,7 +9540,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 149.86 0)
+			(at 226.06 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9187,7 +9550,7 @@
 			)
 		)
 		(property "MPN" "CGA2B2C0G1H220JT0Y0F"
-			(at 226.06 149.86 0)
+			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9198,7 +9561,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 226.06 149.86 0)
+			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9209,7 +9572,7 @@
 			)
 		)
 		(property "Voltage" "50 V"
-			(at 228.981 153.043 0)
+			(at 228.981 147.963 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9389,7 +9752,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 154.94 0)
+		(at 226.06 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9399,7 +9762,7 @@
 		(dnp no)
 		(uuid "edde4ee4-a1f4-5a88-a286-7e676cff3091")
 		(property "Reference" "#PWR0323"
-			(at 226.06 154.94 0)
+			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9410,7 +9773,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 226.06 159.258 0)
+			(at 226.06 154.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9420,7 +9783,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 154.94 0)
+			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,7 +9794,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 154.94 0)
+			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9442,7 +9805,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 154.94 0)
+			(at 226.06 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9714,388 +10077,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 105.41 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8babade4-23d3-48d9-8bd0-2b7cb77632ac")
-		(property "Reference" "C53"
-			(at 108.331 64.389 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 108.331 67.3735 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 105.41 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AE"
-			(at 105.41 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C2012X7S1E106K125AE"
-			(at 105.41 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TDK"
-			(at 105.41 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Voltage" "25 V"
-			(at 108.331 69.223 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-					(color 112 89 120 1)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "1280f9b5-434d-4d88-b9b4-0454b644f6ca")
-		)
-		(pin "2"
-			(uuid "30d7cb48-cd0b-445e-9bd4-a979eb912a32")
-		)
-		(instances
-			(project "Rotor"
-				(path "/9f0db85e-0421-488c-a01b-9a143a5d11eb/11975f7e-8044-433c-80d0-84315ce8be1b"
-					(reference "C53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 85.09 55.88) (xy 95.25 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc98b869-8341-4f44-96b3-5b602a90369c")
-	)
-	(wire
-		(pts
-			(xy 95.25 55.88) (xy 105.41 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8617c573-26d3-4ca0-8ada-6e65100cc7a5")
-	)
-	(wire
-		(pts
-			(xy 95.25 74.93) (xy 105.41 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef403179-aefd-40d5-ab6e-32949d4a9163")
-	)
-	(wire
-		(pts
-			(xy 105.41 55.88) (xy 115.57 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "524275b1-7860-4adf-b567-8c44af5527a9")
-	)
-	(wire
-		(pts
-			(xy 105.41 74.93) (xy 115.57 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0335023-df00-4c67-a8cd-f67b07c730de")
-	)
-	(wire
-		(pts
-			(xy 115.57 55.88) (xy 125.73 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f146ba3-b8de-4f46-bab2-760082a1f585")
-	)
-	(wire
-		(pts
-			(xy 115.57 74.93) (xy 125.73 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3773df73-9603-48dd-a07c-ce752032bcaf")
-	)
-	(wire
-		(pts
-			(xy 125.73 55.88) (xy 135.89 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e636c8d-9305-435e-9def-aa160dddd14e")
-	)
-	(wire
-		(pts
-			(xy 95.25 55.88) (xy 95.25 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58afdf80-95f0-4bdc-a6f8-0c1d3a186517")
-	)
-	(wire
-		(pts
-			(xy 95.25 69.85) (xy 95.25 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e25e207a-5fb2-4de6-adec-0a88883fcf6f")
-	)
-	(junction
-		(at 95.25 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7028050-30c5-47bc-a335-7cb2b74ba55b")
-	)
-	(wire
-		(pts
-			(xy 105.41 55.88) (xy 105.41 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7efed179-9ccd-4f5c-99ea-b47ab0779ecf")
-	)
-	(wire
-		(pts
-			(xy 105.41 69.85) (xy 105.41 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dfa1ecc-8ac5-4aef-9271-ebc94d206ab5")
-	)
-	(junction
-		(at 105.41 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54bffaba-01d9-453b-944d-54e491a776b5")
-	)
-	(wire
-		(pts
-			(xy 115.57 55.88) (xy 115.57 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69929bd0-7ec9-4f8a-ac84-bf003f6f78a0")
-	)
-	(wire
-		(pts
-			(xy 115.57 69.85) (xy 115.57 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2418d708-0a51-4bed-a1b3-e032be81f9c0")
-	)
-	(junction
-		(at 115.57 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b823fc2b-1234-497e-97d9-79f5e543853b")
-	)
-	(wire
-		(pts
-			(xy 125.73 55.88) (xy 125.73 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b8e7154-79a8-4820-bbea-4e25be181253")
-	)
-	(wire
-		(pts
-			(xy 125.73 69.85) (xy 125.73 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e05609e-786a-472b-8506-61385e893124")
-	)
-	(junction
-		(at 125.73 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee8b21f0-32bb-42f1-a0b3-d5ccf74ad7a9")
-	)
-	(wire
-		(pts
-			(xy 115.57 74.93) (xy 115.57 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8065987-a6e0-4946-affd-ef83cbce464c")
-	)
-	(junction
-		(at 105.41 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ab5156f-0cb9-4e98-bbb3-a175cbbff86d")
-	)
-	(junction
-		(at 115.57 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97890b62-0d4e-4698-a4e4-7b85e7beb5ba")
-	)
-	(wire
-		(pts
-			(xy 193.04 137.16) (xy 196.85 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82505285-917e-481a-8328-f3cfe0a842c0")
-	)
-	(wire
-		(pts
-			(xy 196.85 137.16) (xy 196.85 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1728697f-a562-43b5-96e0-f3870ba836d9")
-	)
-	(wire
-		(pts
-			(xy 306.07 83.82) (xy 318.77 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de8fd6c2-e280-445b-92b7-b04e230c8d35")
-	)
-	(text "U8 inputs are reversed for"
-		(exclude_from_sim no)
-		(at 321.31 78.74 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "a4e47ac2-37be-4fbd-9476-20d2886673b4")
-	)
-	(text "placement: ISENSE_A falls"
-		(exclude_from_sim no)
-		(at 321.31 82.55 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "5a8e0d98-0870-43f7-acbb-fe7dece0018a")
-	)
-	(text "as current leaves OUTA."
-		(exclude_from_sim no)
-		(at 321.31 86.36 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left)
-		)
-		(uuid "b988aa35-affc-4182-bb62-ef5c06e67e3c")
 	)
 )

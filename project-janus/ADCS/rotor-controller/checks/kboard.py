@@ -159,27 +159,37 @@ class Board:
 
     # -- width of a copper path ---------------------------------------------
     def net_union(self, items, net):
-        """Union of a net's copper on each layer."""
+        """Union of a net's copper on each layer, with its holes.
+
+        BooleanAdd returns each outline with its holes. Unfracture() must not be
+        called on that result: it rebuilds a polygon from its outline alone, so
+        the clearance holes that foreign vias cut in a pour would be filled.
+        """
         u = {}
         for it in items:
             if it.net != net:
                 continue
             for l in it.layers:
                 u.setdefault(l, pcbnew.SHAPE_POLY_SET()).BooleanAdd(it.poly(l))
-        for p in u.values():
-            p.Unfracture()
-            p.Simplify()
         return u
 
     @staticmethod
     def opened(poly, width_mm):
-        """The part of a shape that a disc of the given diameter can reach."""
+        """The regions of a shape that a disc of the given diameter can travel in.
+
+        One region per connected set of disc centres. Each is grown back on its
+        own: grown together, the regions on either side of a neck narrower than
+        the disc can overlap again and would read as one.
+        """
         r = pcbnew.FromMM(width_mm / 2.0)
         p = pcbnew.SHAPE_POLY_SET(poly)
         p.Deflate(r, ROUND, ARC_ERROR)
-        if p.OutlineCount():
-            p.Inflate(r, ROUND, ARC_ERROR)
-        return [p.UnitSet(i) for i in range(p.OutlineCount())]
+        regions = []
+        for i in range(p.OutlineCount()):
+            region = p.UnitSet(i)
+            region.Inflate(r, ROUND, ARC_ERROR)
+            regions.append(region)
+        return regions
 
     # -- parts ---------------------------------------------------------------
     def parts(self):
