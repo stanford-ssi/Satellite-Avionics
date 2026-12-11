@@ -9,9 +9,9 @@ Finertia is the reaction wheel controller for the Bleps spacecraft. It is a 26 �
 
 ## Status
 
-Mk 1.2 is the revision in this tree: a schematic and a board routed on 5 December 2026. KiCad 10 reports no electrical, design-rule or schematic-parity violation and no warning. It has no fabrication archive and no firmware yet.
+Mk 1.2 is the revision in this tree: a schematic and a board routed on 5 December 2026. KiCad 10 reports no electrical, design-rule or schematic-parity violation and no warning. Its fabrication files were plotted on 11 December 2026. It has not been ordered and has no firmware yet.
 
-Mk 1.1 is the last revision with fabrication files and can be built as a bench article. Its board is `Rotor.kicad_pcb` at commit `fc06ac3`.
+Mk 1.1 has fabrication files and firmware and can be built as a bench article. Its board is `Rotor.kicad_pcb` at commit `fc06ac3`.
 
 - No board of either revision has been built, so every number here is a calculation or a data-sheet value.
 - Neither is a flight design. Nothing has been tested for radiation, vacuum, temperature or vibration.
@@ -66,7 +66,16 @@ The reasoning is in [Spacecraft bus interface](DESIGN.md#spacecraft-bus-interfac
 
 ## Building it
 
-Only Mk 1.1 can be ordered. Bare boards come from [the Mk 1.1 Gerber archive](fabrication/Finertia-Mk1.1-Gerbers-and-drill.zip): six layers, 1.6 mm, JLCPCB stackup JLC06161H-2116A, ENIG, epoxy-filled and capped vias. No bottom stencil is needed. Parts are in [the bill of materials](fabrication/Finertia-Mk1.1-BOM.csv), by manufacturer part number.
+Both revisions order as six layers, 1.6 mm, JLCPCB stackup JLC06161H-2116A, ENIG, with epoxy-filled and capped vias. Parts are listed by manufacturer part number.
+
+| | Mk 1.1 | Mk 1.2 |
+|---|---|---|
+| Bare board | [Gerbers and drill](fabrication/Finertia-Mk1.1-Gerbers-and-drill.zip) | [Gerbers and drill](fabrication/Finertia-Mk1.2-Gerbers-and-drill.zip) |
+| Parts | [Bill of materials](fabrication/Finertia-Mk1.1-BOM.csv) | [Bill of materials](fabrication/Finertia-Mk1.2-BOM.csv) |
+| Placement | [Export command](DESIGN.md#pcb-construction-and-assembly) | [Shaft face](fabrication/Finertia-Mk1.2-placement-shaft-face.pos), [motor face](fabrication/Finertia-Mk1.2-placement-motor-face.pos), [assembly drawing](fabrication/Finertia-Mk1.2-assembly.pdf) |
+| Paste stencil | Shaft face | Both faces |
+
+Mk 1.2 has not been ordered. What its files do and do not settle is in [Release state](DESIGN.md#release-state).
 
 Stake J2 to the board with epoxy before its first mating. Its solder joints are the only thing holding it. See [J2 retention](DESIGN.md#mechanical-and-harness-interface).
 
@@ -87,7 +96,7 @@ Then follow [Build and program](firmware/PROGRAMMING.md) and the [bench bring-up
 | [Block diagram](Block%20Diagram.png) | Mk 1.2, with its [Draw.io source](Block%20Diagram.drawio) |
 | [DESIGN.md](DESIGN.md) | The design record: revision notes, interface analysis, layout decisions, calculations and sources |
 | `checks/` | Scripts that check the schematic and board for defects KiCad does not report |
-| `fabrication/` | Gerber archives and the Mk 1.1 bill of materials |
+| `fabrication/` | Gerber archives, bills of materials, the Mk 1.2 placement lists, assembly drawing and pick-and-place holder, and the scripts that make them |
 | `firmware/` | Bench firmware, its host tests, the MRAM programmer and their guides |
 | `review/` | Renders, figures, check reports and calculation scripts |
 | `artwork/` | The rear legend artwork and the script that applies it |
@@ -97,7 +106,7 @@ Then follow [Build and program](firmware/PROGRAMMING.md) and the [bench bring-up
 
 - Firmware for Mk 1.2, then braking and reversal with calibration stored in the MRAM.
 - Check the motor ribbon’s wire order on a motor before ordering Mk 1.2.
-- Before a Mk 1.2 order: settle the points under [Mk 1.2 routing](DESIGN.md#mk-12-routing), confirm filled and capped vias with the fabricator, and make an assembly drawing, because the board carries no designators.
+- Before a Mk 1.2 order: settle the points under [Mk 1.2 routing](DESIGN.md#mk-12-routing), and confirm filled and capped vias and the price of the 0.20 mm vias with the fabricator.
 - On Mk 1.1 the driver generates PWM in 250 steps at 40 kHz. Compare that against 20 kHz with dither on the bench.
 - Choose the current-sense filter capacitors, C30 and C31, on the bench. The fitted 22 pF does not filter.
 - Measure the motor’s magnetic field at the MRAM. On Mk 1.2 the MRAM is on the motor face, 1.6 mm from the motor’s mounting face.
